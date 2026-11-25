@@ -1,0 +1,68 @@
+{
+  "version": 1,
+  "updatedAt": "2026-11-25T20:49:35.813Z",
+  "publisher": {
+    "name": "Partik",
+    "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEJD/cinhCzW14VYK2zJniS5mRJWs6eNRILAYUS1QLk08rOoylAlwg7iZfHgJivHUTpWSVqHIxn6E/8js8paixnA=="
+  },
+  "plugins": [
+    {
+      "id": "notes",
+      "name": "Заметки",
+      "version": "1.0.0",
+      "description": "Быстрые заметки на этом устройстве. Хранятся локально, работают без интернета.",
+      "author": "Partik",
+      "icon": "📝",
+      "permissions": [
+        "storage",
+        "notify"
+      ],
+      "apiVersion": 1,
+      "live": null,
+      "size": 1843,
+      "sha256": "85fb6c613f4be6347a254fcfa46cacec3e1acaee82e1cef13a4300c9d9b5fb95",
+      "sig": "S1sML5MhySElr+ugDSf/vREgEJ17R10Ux3VjOrKha8jfgH9PFYLEoyAs9B6ifus4Wp2U2/Y93uvI2j9GJA3rvQ==",
+      "code": "export default {\n  async activate(api) {\n    api.ui.render(await view(api));\n  },\n\n  async onAction({ action, payload, api }) {\n    const notes = (await api.storage.get('notes')) ?? [];\n    if (action === 'add' && payload?.value) {\n      notes.push({ text: String(payload.value).slice(0, 300), ts: Date.now() });\n      await api.storage.set('notes', notes);\n      api.notify('Заметка добавлена');\n    } else if (action.startsWith('delete:')) {\n      notes.splice(Number(action.split(':')[1]), 1);\n      await api.storage.set('notes', notes);\n    } else if (action === 'clear') {\n      await api.storage.set('notes', []);\n      api.notify('Все заметки удалены');\n    }\n    return { ui: view(notes) };\n  },\n};\n\nfunction view(notes) {\n  const children = [\n    { type: 'input', props: { name: 'note', placeholder: 'Что запомнить?', action: 'add', button: 'Добавить' } },\n    { type: 'divider' },\n  ];\n\n  if (!notes.length) {\n    children.push({ type: 'note', props: { text: 'Пока пусто. Заметки хранятся в папке этого плагина и никуда не уходят.' } });\n  } else {\n    notes\n      .map((note, index) => ({ note, index }))\n      .reverse()\n      .forEach(({ note, index }) => {\n        children.push({\n          type: 'row',\n          children: [\n            {\n              type: 'text',\n              props: { text: `${note.text}${note.ts ? '  ·  ' + new Date(note.ts).toLocaleDateString('ru-RU') : ''}` },\n            },\n            { type: 'button', props: { label: 'Удалить', action: `delete:${index}`, variant: 'small' } },\n          ],\n        });\n      });\n    children.push({ type: 'button', props: { label: 'Очистить всё', action: 'clear', variant: 'danger' } });\n  }\n\n  return { type: 'column', children };\n}\n"
+    },
+    {
+      "id": "site-check",
+      "name": "Проверка сайтов",
+      "version": "1.0.0",
+      "description": "Доступен ли сайт и за сколько он отвечает. Показывает, как плагин получает сетевой доступ.",
+      "author": "Partik",
+      "icon": "🌐",
+      "permissions": [
+        "storage",
+        "net",
+        "notify"
+      ],
+      "apiVersion": 1,
+      "live": null,
+      "size": 2415,
+      "sha256": "811e4d1806eb75871e73267d987da2c5463b3353d7ffe13a41c5d6e65df4f23b",
+      "sig": "zq2dKqRc8sgYnA8lJBeVlaUShFMv5HJqAxVkqoavyQujjlUNeoB1NBfyhU55OZKEFZZ+/kqmT2is5fYKv/0YfQ==",
+      "code": "export default {\n  async activate(api) {\n    api.ui.render(await view(api, await api.storage.get('last')));\n  },\n\n  async onAction({ action, payload, api }) {\n    if (action === 'check' && payload?.value) {\n      const raw = String(payload.value).trim();\n      const url = /^https?:\\/\\//i.test(raw) ? raw : `https://${raw}`;\n      let result;\n      const started = Date.now();\n      try {\n        const response = await api.http(url, { method: 'GET' });\n        result = {\n          url,\n          ok: response.ok,\n          status: response.status,\n          ms: Date.now() - started,\n        };\n        // Заголовок страницы — если он вообще есть в ответе.\n        const title = (response.body || '').match(/<title[^>]*>([^<]{1,120})<\\/title>/i);\n        if (title) result.title = title[1].trim();\n      } catch (error) {\n        result = { url, error: error.message, ms: Date.now() - started };\n      }\n      await api.storage.set('last', result);\n      api.notify(result.ok ? `Сайт отвечает: ${result.status}` : 'Сайт не ответил', result.ok ? 'info' : 'error');\n      return { ui: await view(api, result) };\n    }\n    return { ui: await view(api, await api.storage.get('last')) };\n  },\n};\n\nasync function view(api, last) {\n  const children = [\n    { type: 'input', props: { name: 'url', placeholder: 'example.com', action: 'check', button: 'Проверить' } },\n    { type: 'divider' },\n  ];\n\n  if (!last) {\n    children.push({\n      type: 'note',\n      props: { text: 'Плагин проверяет доступность сайта и время ответа. Ему выдано разрешение «интернет» — других прав у него нет.' },\n    });\n  } else if (last.error) {\n    children.push({ type: 'note', props: { tone: 'warn', text: `${last.url} — ошибка: ${last.error}` } });\n  } else {\n    children.push({\n      type: 'card',\n      props: { title: last.url, subtitle: last.title || '' },\n      children: [\n        {\n          type: 'row',\n          children: [\n            { type: 'badge', props: { text: last.ok ? `HTTP ${last.status}` : `HTTP ${last.status}`, tone: last.ok ? 'ok' : 'danger' } },\n            { type: 'badge', props: { text: `${last.ms} мс`, tone: last.ms > 1500 ? 'warn' : '' } },\n          ],\n        },\n      ],\n    });\n  }\n\n  return { type: 'column', children };\n}\n"
+    },
+    {
+      "id": "device-state",
+      "name": "Состояние устройства",
+      "version": "1.0.0",
+      "description": "Память, процессор, диск, сеть и время работы. Обновляется в реальном времени.",
+      "author": "Partik",
+      "icon": "🖥",
+      "permissions": [
+        "system"
+      ],
+      "apiVersion": 1,
+      "live": {
+        "action": "refresh",
+        "interval": 2000
+      },
+      "size": 3231,
+      "sha256": "a590e3d57daff86b3aadcb16b27379bb2ee9f612e6c707f389513f05c3d0c6f0",
+      "sig": "sw/3nnOhFdkcvIdr8/5VQ6DRJkxbhS5Ruat89sAaG8uTr4rnRhb7DQFHmHbUPUIdqsB8U/jyDtcd4PAczwLgUw==",
+      "code": "export default {\n  async activate(api) {\n    api.ui.render(await view(api));\n  },\n\n  async onAction({ api }) {\n    return { ui: await view(api) };\n  },\n};\n\nfunction bytes(value) {\n  if (!Number.isFinite(value)) return '—';\n  const units = ['Б', 'КБ', 'МБ', 'ГБ', 'ТБ'];\n  let size = value;\n  let index = 0;\n  while (size >= 1024 && index < units.length - 1) {\n    size /= 1024;\n    index++;\n  }\n  return `${size < 10 ? size.toFixed(1) : Math.round(size)} ${units[index]}`;\n}\n\nfunction uptime(seconds) {\n  const days = Math.floor(seconds / 86400);\n  const hours = Math.floor((seconds % 86400) / 3600);\n  const minutes = Math.floor((seconds % 3600) / 60);\n  if (days) return `${days} д ${hours} ч`;\n  if (hours) return `${hours} ч ${minutes} мин`;\n  return `${minutes} мин`;\n}\n\nasync function view(api) {\n  const s = await api.system();\n  const memoryTone = s.mem.usedPct > 90 ? 'danger' : s.mem.usedPct > 75 ? 'warn' : '';\n  const cpuTone = s.cpu.loadPct > 80 ? 'danger' : s.cpu.loadPct > 55 ? 'warn' : '';\n\n  return {\n    type: 'column',\n    children: [\n      {\n        type: 'row',\n        children: [\n          { type: 'metric', props: { label: 'память', value: `${s.mem.usedPct}%`, hint: `${bytes(s.mem.used)} из ${bytes(s.mem.total)}` } },\n          { type: 'metric', props: { label: 'процессор', value: `${s.cpu.loadPct}%`, hint: s.cpu.load1 > 0 ? `${s.cpu.cores} ядер · load ${s.cpu.load1}` : `${s.cpu.cores} ядер` } },\n          { type: 'metric', props: { label: 'работает', value: uptime(s.uptimeSec), hint: s.host } },\n        ],\n      },\n      {\n        type: 'card',\n        props: { title: 'Память' },\n        children: [\n          { type: 'progress', props: { value: s.mem.usedPct / 100, tone: memoryTone, label: `занято ${bytes(s.mem.used)} · свободно ${bytes(s.mem.free)}` } },\n        ],\n      },\n      s.disk\n        ? {\n            type: 'card',\n            props: { title: 'Диск' },\n            children: [\n              {\n                type: 'progress',\n                props: {\n                  value: s.disk.usedPct / 100,\n                  tone: s.disk.usedPct > 90 ? 'danger' : s.disk.usedPct > 80 ? 'warn' : '',\n                  label: `свободно ${bytes(s.disk.free)} из ${bytes(s.disk.total)}`,\n                },\n              },\n            ],\n          }\n        : null,\n      {\n        type: 'card',\n        props: { title: 'Система' },\n        children: [\n          {\n            type: 'kv',\n            props: {\n              items: [\n                { k: 'Компьютер', v: s.host },\n                { k: 'Система', v: `${s.platformLabel} ${s.release}` },\n                { k: 'Процессор', v: `${s.cpu.model}` },\n                { k: 'Сеть', v: s.net.length ? s.net.map((n) => n.address).join(', ') : 'нет подключения' },\n                { k: 'Node', v: s.node },\n              ],\n            },\n          },\n        ],\n      },\n      { type: 'note', props: { text: 'Обновляется само каждые 2 секунды. Данные не уходят никуда — плагин читает их у ядра.' } },\n    ].filter(Boolean),\n  };\n}\n"
+    }
+  ],
+  "signature": "wKdz1xGw7KnmmN8Uy1hngRQGFduhkl9420StVDUHe3I8h+yg4Ew9+6ctMKkowjNWKaqvrheurDKru5iL8oVhCw=="
+}
