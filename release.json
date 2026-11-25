@@ -1,7 +1,7 @@
 {
-  "version": "1.4.1",
-  "publishedAt": "2026-11-25T22:05:42.552Z",
-  "notes": "Встроенное обновление: скачивание APK и установка из приложения.",
+  "version": "1.4.0",
+  "publishedAt": "2026-11-25T22:10:59.713Z",
+  "notes": "Встроенное обновление: проверка версии, скачивание APK и установка из приложения. Поиск в магазине и плагинах, запрос доступа, автоудаление из магазина после установки.",
   "publisher": {
     "name": "Partik",
     "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEJD/cinhCzW14VYK2zJniS5mRJWs6eNRILAYUS1QLk08rOoylAlwg7iZfHgJivHUTpWSVqHIxn6E/8js8paixnA=="
@@ -26,5 +26,5 @@
       "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-TV.apk"
     }
   },
-  "signature": "E2eUjutooBmmdvdUzRA3zb2+ndUVq4GKPoBhW2vUrCatEQIjea4Nrhm/3W/qwVs5oWi8ZoIMfJsShpD1KP4Dgw=="
+  "signature": "EsjXUpuzJk7ztJ7xrXl2tCG3YFF2vkw7kdwk7lJIU4CttB+RJ2PVvegUtdklIsXFc3siIGXG9BiYwy6pliE0BQ=="
 }
