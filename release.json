@@ -1,7 +1,7 @@
 {
-  "version": "1.5.3",
-  "publishedAt": "2026-11-26T11:46:18.377Z",
-  "notes": "Экономный режим: модель flash, короткие ответы, лимит 25 000 токенов в сутки.",
+  "version": "1.5.4",
+  "publishedAt": "2026-11-26T11:51:07.348Z",
+  "notes": "Индикатор лимита токенов: тонкая зелёная линия с градиентом.",
   "publisher": {
     "name": "Partik",
     "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEJD/cinhCzW14VYK2zJniS5mRJWs6eNRILAYUS1QLk08rOoylAlwg7iZfHgJivHUTpWSVqHIxn6E/8js8paixnA=="
@@ -9,22 +9,22 @@
   "files": {
     "pc": {
       "name": "Partik-PC.zip",
-      "size": 132440,
-      "sha256": "eb32d74433a5239270e30f744a4320d9a89384cf37333f765e5d3d05a1c7090c",
+      "size": 132972,
+      "sha256": "0a71a22c2f5ccf0c9b0c91fee8b4d58e344fcf87e9a8938f155c2b281e03cfb0",
       "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-PC.zip"
     },
     "android": {
       "name": "Partik-Phone.apk",
       "size": 103849,
-      "sha256": "08464b2f8b91d8f2d9050ca020850699a18109ba7c17684b2086ddaabf707f44",
+      "sha256": "b5ec7ea2115615309417b24ab58310bf7f8500e9395d52e27dab3fa4eefe3822",
       "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-Phone.apk"
     },
     "tv": {
       "name": "Partik-TV.apk",
-      "size": 103848,
-      "sha256": "2885a9a8cc27f2c2b36aa266c4fdf70c1743a72610043d51491db03e08cd3b67",
+      "size": 103851,
+      "sha256": "ea7f0f697860c109a66f66dcae3f287347721b3ad0cf204a9dcd272b852b2263",
       "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-TV.apk"
     }
   },
-  "signature": "kwhFimQAIGb4Fa0tkk3jKFsEG8hbdvCfMzRoW+fQQY7JnFBWxG4tUfT//rxYdJkbbdqC5ooXaYCnnGfNcnVbnQ=="
+  "signature": "77JKxAJzw0E2tHRKKzBhOSEr2CqryFgqQvnDYvmm2yg3ODl2gNpwycUJny0bLYgX+S8dlWICEN07BAnMYdU9XQ=="
 }
