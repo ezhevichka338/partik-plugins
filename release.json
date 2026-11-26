@@ -1,6 +1,6 @@
 {
   "version": "1.9.2",
-  "publishedAt": "2026-11-26T17:52:39.443Z",
+  "publishedAt": "2026-11-26T17:53:02.789Z",
   "notes": "Исправлено скачивание обновления ПК: GitHub отдаёт файл, а не JSON.",
   "publisher": {
     "name": "Partik",
@@ -9,8 +9,8 @@
   "files": {
     "pc": {
       "name": "Partik-PC-1.9.2.zip",
-      "size": 145693,
-      "sha256": "a91469385f91b6afc7c28dd790a4cc87aec04ffe13f0c5847cd385048aded76f",
+      "size": 145737,
+      "sha256": "868c3a3c2cdda3501d702b7d10fe9f368fa169dfb0d6bec8dee286bbc8ff453e",
       "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-PC-1.9.2.zip"
     },
     "android": {
@@ -26,5 +26,5 @@
       "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-TV-1.9.2.apk"
     }
   },
-  "signature": "Va94ovK/YAS4MfriBtVcoVUEWMXjXYkEAGPMtPhztsHiWX7RUwUEyDAXGiUNcoBa7dY8XNzwJ3usumc9d7POMg=="
+  "signature": "cxAIE42At+gd9wViy6EAgZKjNB5vBxgOHeMNwlX1IBcyFWYpsFzo2rtEVBQdf3cb+FGilYJgNpDKQHjXcPruqw=="
 }
