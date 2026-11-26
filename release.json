@@ -1,7 +1,7 @@
 {
   "version": "2.1.2",
-  "publishedAt": "2026-11-26T18:54:32.483Z",
-  "notes": "Обновление для телефона: установка из приложения.",
+  "publishedAt": "2026-11-26T18:56:56.439Z",
+  "notes": "Кнопка обновления в верхней панели на телефоне.",
   "publisher": {
     "name": "Partik",
     "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEJD/cinhCzW14VYK2zJniS5mRJWs6eNRILAYUS1QLk08rOoylAlwg7iZfHgJivHUTpWSVqHIxn6E/8js8paixnA=="
@@ -15,19 +15,19 @@
       "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-PC-2.1.2.zip"
     },
     "android": {
-      "version": "2.1.3",
-      "name": "Partik-Phone-2.1.3.apk",
-      "size": 107944,
-      "sha256": "e9444505944c253f9579d2aebd135bd2e2751571ced00c28241ba0eaddf7323a",
-      "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-Phone-2.1.3.apk"
+      "version": "2.1.4",
+      "name": "Partik-Phone-2.1.4.apk",
+      "size": 107945,
+      "sha256": "33bacc51f7df031abeecbc1bbdafa9397eb6b3746a754aa8fe3e4c715b2c3b99",
+      "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-Phone-2.1.4.apk"
     },
     "tv": {
-      "version": "2.1.3",
-      "name": "Partik-TV-2.1.3.apk",
-      "size": 107946,
-      "sha256": "51addda237058039a80a14aaf1a3dd4aa002030e93224c75fbd57e06d0291551",
-      "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-TV-2.1.3.apk"
+      "version": "2.1.4",
+      "name": "Partik-TV-2.1.4.apk",
+      "size": 107947,
+      "sha256": "86bdfa51a4d763622f48631fa3c86b86fa387c0adcb34a4391a43387479de023",
+      "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-TV-2.1.4.apk"
     }
   },
-  "signature": "NNzKA8/pTJZ/rNyBN7QxN87cfuPqi/vPTbd1YUGzQPHsaYLHMUewLIaTQWcq6+nM8vKrk5oyHUet3JVyTyEurA=="
+  "signature": "ThVPz1nIyk/A18EgwDu3LH+bBcsuRgZGIzcY9cgWQM03iG+RXMcZu3Ai4Kkb26S6hgpr4fGzI1P4ULMAF5RfLg=="
 }
