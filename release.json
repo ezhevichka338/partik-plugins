@@ -1,7 +1,7 @@
 {
-  "version": "1.6.1",
-  "publishedAt": "2026-11-26T12:25:16.040Z",
-  "notes": "Переименование и удаление чатов по долгому нажатию, точка и стрелка у заголовка.",
+  "version": "1.6.2",
+  "publishedAt": "2026-11-26T12:28:58.319Z",
+  "notes": "Долгое нажатие на чат больше не вызывает системное меню выделения.",
   "publisher": {
     "name": "Partik",
     "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEJD/cinhCzW14VYK2zJniS5mRJWs6eNRILAYUS1QLk08rOoylAlwg7iZfHgJivHUTpWSVqHIxn6E/8js8paixnA=="
@@ -9,22 +9,22 @@
   "files": {
     "pc": {
       "name": "Partik-PC.zip",
-      "size": 135150,
-      "sha256": "dae64a792e4eb178770b8a06b1c79e8629b0a5c0edac0a7c4e62a768260fdb07",
+      "size": 135341,
+      "sha256": "9730449270d905d08da908a8e5ec964f476d43b106e4dccb95871446736cb6ae",
       "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-PC.zip"
     },
     "android": {
       "name": "Partik-Phone.apk",
-      "size": 107945,
-      "sha256": "5db688b4bccd1089ec1d2f116362d09db071c31af9cf92cc20975463244b5ef5",
+      "size": 107946,
+      "sha256": "c7928048c186d0e83176e0bc7a3329da4f98a47b2a56c312564452db4ce8932a",
       "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-Phone.apk"
     },
     "tv": {
       "name": "Partik-TV.apk",
       "size": 107945,
-      "sha256": "c205d5bc5af4ba3e67cad3fd5be4dc351689d62ff44f3a6a842cead3bbb59e8a",
+      "sha256": "9d3f3411100a56721d1343e525847f14b3f7db0e90f1a2ca19f78cd9dfbb5360",
       "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-TV.apk"
     }
   },
-  "signature": "RC8h2Bg+rnjtOWQmIg4+SMtSmS6KwNARm8MgOZ7ob19iDmQWB1bnyuEoJGpHKS49LDGucKrkuSyshBzw1M9ouA=="
+  "signature": "x5HJ23DNgIG+jguODfNxe3NeCAIS3/FjpwWzZ0reQrrnPOO9EIsq/Kw/e06kqrgCpEOhl4a7MLP3li/i7f6PxA=="
 }
