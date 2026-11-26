@@ -1,6 +1,6 @@
 {
   "version": "1.5.0",
-  "publishedAt": "2026-11-26T11:07:45.638Z",
+  "publishedAt": "2026-11-26T11:08:14.845Z",
   "notes": "Каталог плагинов очищен, пустое состояние магазина.",
   "publisher": {
     "name": "Partik",
@@ -9,22 +9,22 @@
   "files": {
     "pc": {
       "name": "Partik-PC.zip",
-      "size": 131991,
-      "sha256": "e4a5ea857290ff59859b2495589a6c021d96ae554bd1e6a798e5e8ba4680d96a",
+      "size": 132009,
+      "sha256": "943c13fd2d25faa2c0e68ecdaf9e5194b8cc23393216baaa72aa8327fa298c87",
       "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-PC.zip"
     },
     "android": {
       "name": "Partik-Phone.apk",
       "size": 103851,
-      "sha256": "91f8ab3361868520e474585f5c1c9aec440e037694ae19fd423c60907568d7ef",
+      "sha256": "03d9ebb3f05c21f01473bc9acdf4b2db8ec565ae0544919b2362fa4e69a05d71",
       "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-Phone.apk"
     },
     "tv": {
       "name": "Partik-TV.apk",
       "size": 103851,
-      "sha256": "e13ee44fe2bdbd0c746fd41087ffa5e9d9f4b3a680ef9b88a839bc804a3c2ec5",
+      "sha256": "d2e8c5e0215f655c53b55f91ef7793e45ad8358a20c0a3b8ee6c9fcac7f24a3b",
       "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-TV.apk"
     }
   },
-  "signature": "o0yaaDea8t7p/BHa4EuuKPI7T/awYBoOCWa+JjJsMC+YixkgieWs4G5q1bVLHLaikYXKAnlhqxiQiFdbVL6cqQ=="
+  "signature": "9h+yuKZ1ZqDZH41zAQlCJK6rLPbxjIjXTs8yXr58In+MInTEVVtkVy2FncvTG3hi3FZnjN3no/luP+Ea/1KbnA=="
 }
