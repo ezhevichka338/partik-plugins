@@ -1,7 +1,7 @@
 {
   "version": "2.1.2",
-  "publishedAt": "2026-11-26T18:40:21.442Z",
-  "notes": "Кнопка обновления в шапке приложения; обновление убрано из магазина.",
+  "publishedAt": "2026-11-26T18:41:12.739Z",
+  "notes": "Кнопка обновления в шапке; магазин без кнопки обновления.",
   "publisher": {
     "name": "Partik",
     "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEJD/cinhCzW14VYK2zJniS5mRJWs6eNRILAYUS1QLk08rOoylAlwg7iZfHgJivHUTpWSVqHIxn6E/8js8paixnA=="
@@ -10,8 +10,8 @@
     "pc": {
       "version": "2.1.2",
       "name": "Partik-PC-2.1.2.zip",
-      "size": 148585,
-      "sha256": "ff6c6e158e1fc7b09c505dd13a9974575174fe1066fc1ecabfb911277392adfd",
+      "size": 148628,
+      "sha256": "1742f6c978bcaaaaf3cd31bbb677d312c40475d0e4af1c9f290f2465d133300b",
       "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-PC-2.1.2.zip"
     },
     "android": {
@@ -29,5 +29,5 @@
       "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-TV-2.1.2.apk"
     }
   },
-  "signature": "Irn+YuOngU+kF+ZR0DqckrxoSH9t4ug1jMwwR4KNyo8QZxN7HRpvMMz+oM/cLjWF4TEyvbe2fHAhEeF11SAgPg=="
+  "signature": "v3JR4xBBbgEX4Zu/wfrRu4Di9o2xnuUjdQsfvY9Ridfe0RGMNV3q9Ms2RHQKi39DwN86JIu3kur0yLOW3J3MgQ=="
 }
