@@ -1,7 +1,7 @@
 {
-  "version": "1.5.6",
-  "publishedAt": "2026-11-26T12:13:50.814Z",
-  "notes": "Шкала лимита больше не сбрасывается после очистки чата.",
+  "version": "1.6.0",
+  "publishedAt": "2026-11-26T12:20:01.883Z",
+  "notes": "Несколько чатов: кнопка сверху, создание и переключение.",
   "publisher": {
     "name": "Partik",
     "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEJD/cinhCzW14VYK2zJniS5mRJWs6eNRILAYUS1QLk08rOoylAlwg7iZfHgJivHUTpWSVqHIxn6E/8js8paixnA=="
@@ -9,22 +9,22 @@
   "files": {
     "pc": {
       "name": "Partik-PC.zip",
-      "size": 133209,
-      "sha256": "8f78568c569abd9df1023d6ad416a220e15c9030efe41d9e67f041e7f2fd1efa",
+      "size": 134305,
+      "sha256": "fc9d38bb44de395790da2a4ed2c873402ee71217518f9d69cb52c55f9fcdb71c",
       "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-PC.zip"
     },
     "android": {
       "name": "Partik-Phone.apk",
       "size": 103849,
-      "sha256": "f80abae00412ea45ad8cee0fa26c34b77892abd76bc1053dffdd96c34691601a",
+      "sha256": "2ea2056502cf5f281d5173bfdaae55d75e75bae094811a019ee37e99947c12cb",
       "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-Phone.apk"
     },
     "tv": {
       "name": "Partik-TV.apk",
       "size": 103848,
-      "sha256": "bf21d4f86d372cf6c7c40710cafbd5dfc06bdbcf50ca608b7c5eba6480330555",
+      "sha256": "69aa8112b3034296dde058fe17a09942eac3deaf31e2b4911e60284513f709d6",
       "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-TV.apk"
     }
   },
-  "signature": "3isvxXkXtQSZtZ5uC9s9ld2E8MHipk66sQDPH4kzGf91P9bDz76NszeMgXcKszNf7LavZO/Em803chcRAU3qRg=="
+  "signature": "LH2ut7bQow/C57reE5VOgaTjAFhVXTqHM3+aTqQjzVCfxcKahBB93JH401bc36aFrwoJoFxqOClKadlrrH58Jw=="
 }
