@@ -1,7 +1,7 @@
 {
-  "version": "1.4.0",
-  "publishedAt": "2026-11-25T22:10:59.713Z",
-  "notes": "Встроенное обновление: проверка версии, скачивание APK и установка из приложения. Поиск в магазине и плагинах, запрос доступа, автоудаление из магазина после установки.",
+  "version": "1.5.0",
+  "publishedAt": "2026-11-26T11:00:20.590Z",
+  "notes": "Экран разрешений при первом запуске: уведомления, микрофон, камера — до входа в приложение.",
   "publisher": {
     "name": "Partik",
     "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEJD/cinhCzW14VYK2zJniS5mRJWs6eNRILAYUS1QLk08rOoylAlwg7iZfHgJivHUTpWSVqHIxn6E/8js8paixnA=="
@@ -15,16 +15,16 @@
     },
     "android": {
       "name": "Partik-Phone.apk",
-      "size": 99754,
-      "sha256": "2935e8db94f49fd015f5ba64fe8a4e99a1526840b641f9244a897a1ba44256cd",
+      "size": 103851,
+      "sha256": "3029f96e350eb6516da885ebb3f33836740a1973925aa75f326fa4aa1dd24833",
       "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-Phone.apk"
     },
     "tv": {
       "name": "Partik-TV.apk",
-      "size": 99753,
-      "sha256": "be9632c829101b074a4fee148f80ee8657aacc3a5a332d1c46ecca67a910335a",
+      "size": 103851,
+      "sha256": "51bf2895e631508d5be2abaf61cf813bc80e76a0a0cbb72e1809ab2d413e2746",
       "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-TV.apk"
     }
   },
-  "signature": "EsjXUpuzJk7ztJ7xrXl2tCG3YFF2vkw7kdwk7lJIU4CttB+RJ2PVvegUtdklIsXFc3siIGXG9BiYwy6pliE0BQ=="
+  "signature": "jQLJYz8PbOrMAEno7ZIHeB3t1SklyJGOdXi+3IJ/CGNsjrvobhkiEex2id8H5JDZOh4Eiomgj0e22wlmS31RCA=="
 }
