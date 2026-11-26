@@ -1,7 +1,7 @@
 {
-  "version": "1.7.0",
-  "publishedAt": "2026-11-26T15:52:17.116Z",
-  "notes": "Вход и пароль убраны на всех платформах, ПК догнал телефон.",
+  "version": "1.7.1",
+  "publishedAt": "2026-11-26T15:54:24.797Z",
+  "notes": "Вход убран, ПК получил чаты, лимит и поиск, исправлен ответ в чате на ПК.",
   "publisher": {
     "name": "Partik",
     "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEJD/cinhCzW14VYK2zJniS5mRJWs6eNRILAYUS1QLk08rOoylAlwg7iZfHgJivHUTpWSVqHIxn6E/8js8paixnA=="
@@ -9,22 +9,22 @@
   "files": {
     "pc": {
       "name": "Partik-PC.zip",
-      "size": 135441,
-      "sha256": "735b288d680fdc002b70e83d55aee5180595075987c3b50be517393d5b4307bf",
+      "size": 135440,
+      "sha256": "c64d4457dfca1ebe3b80cac3ff24c6776cc354a4ed1bef8897ac077aaeb30555",
       "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-PC.zip"
     },
     "android": {
       "name": "Partik-Phone.apk",
-      "size": 107945,
-      "sha256": "bdf5c6a3d69ac6a25c58f702220c88db0f0ec8459113ab581341657efb0024a9",
+      "size": 107946,
+      "sha256": "256d89bb76561f2061a94d53ac9b57ad8c049685e5dd1ee2a156c5d8ad597aff",
       "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-Phone.apk"
     },
     "tv": {
       "name": "Partik-TV.apk",
-      "size": 107946,
-      "sha256": "2efd716b6a331368b75e5d0957b585a2417c06952df0870db199cc58b558dd88",
+      "size": 107945,
+      "sha256": "cbe1f0175b0a8b66b907a7f4927ef0a69ddf38b78270f11d089700ab6e52a3a7",
       "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-TV.apk"
     }
   },
-  "signature": "blrvHKpTlzR71vf8D87ijRyDZJtNAptiWZwX0Kcr8MIJWf/9wBkYcXjtDcRlVoYzze8UGBBGsXFCEgsEKa2QpA=="
+  "signature": "2AD/+NKUdRBOciWDDs82MGDwpJ/dt+qlpPlSRXT3Qs8SdTlCaqiejF4rUnavT1sKy0MisXiTLttI2GJg/Ubj1A=="
 }
