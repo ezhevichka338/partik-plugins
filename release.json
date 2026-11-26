@@ -1,18 +1,18 @@
 {
   "version": "2.1.2",
-  "publishedAt": "2026-11-26T18:56:56.439Z",
-  "notes": "Кнопка обновления в верхней панели на телефоне.",
+  "publishedAt": "2026-11-26T19:02:06.225Z",
+  "notes": "ПК: плагин спрашивает разрешения при первом запуске и переустанавливается при отказе.",
   "publisher": {
     "name": "Partik",
     "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEJD/cinhCzW14VYK2zJniS5mRJWs6eNRILAYUS1QLk08rOoylAlwg7iZfHgJivHUTpWSVqHIxn6E/8js8paixnA=="
   },
   "files": {
     "pc": {
-      "version": "2.1.2",
-      "name": "Partik-PC-2.1.2.zip",
-      "size": 148628,
-      "sha256": "1742f6c978bcaaaaf3cd31bbb677d312c40475d0e4af1c9f290f2465d133300b",
-      "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-PC-2.1.2.zip"
+      "version": "2.1.3",
+      "name": "Partik-PC-2.1.3.zip",
+      "size": 148808,
+      "sha256": "d96c4661427a4a02359bab07258f87cc2cb28ef650a1c1796d355707ea96e85f",
+      "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-PC-2.1.3.zip"
     },
     "android": {
       "version": "2.1.4",
@@ -29,5 +29,5 @@
       "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-TV-2.1.4.apk"
     }
   },
-  "signature": "ThVPz1nIyk/A18EgwDu3LH+bBcsuRgZGIzcY9cgWQM03iG+RXMcZu3Ai4Kkb26S6hgpr4fGzI1P4ULMAF5RfLg=="
+  "signature": "RDKS7Bm+/moUEwejjsYRF13SHyWNQhI3O/cK1xaQ28IJuuurqoC8qWDfeX+zYqnagqlyCaaBfmwg5qUIdTa2OQ=="
 }
