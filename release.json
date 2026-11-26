@@ -1,30 +1,30 @@
 {
-  "version": "1.9.1",
-  "publishedAt": "2026-11-26T17:51:28.087Z",
-  "notes": "Проверка запуска и обновления: свежий манифест, версионные файлы, контроль sha после загрузки.",
+  "version": "1.9.2",
+  "publishedAt": "2026-11-26T17:52:39.443Z",
+  "notes": "Исправлено скачивание обновления ПК: GitHub отдаёт файл, а не JSON.",
   "publisher": {
     "name": "Partik",
     "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEJD/cinhCzW14VYK2zJniS5mRJWs6eNRILAYUS1QLk08rOoylAlwg7iZfHgJivHUTpWSVqHIxn6E/8js8paixnA=="
   },
   "files": {
     "pc": {
-      "name": "Partik-PC-1.9.1.zip",
+      "name": "Partik-PC-1.9.2.zip",
       "size": 145693,
-      "sha256": "2bae8d758b85fed858738786948cdc205071f7fb2cbc730f4256077fe46badb6",
-      "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-PC-1.9.1.zip"
+      "sha256": "a91469385f91b6afc7c28dd790a4cc87aec04ffe13f0c5847cd385048aded76f",
+      "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-PC-1.9.2.zip"
     },
     "android": {
-      "name": "Partik-Phone-1.9.1.apk",
+      "name": "Partik-Phone-1.9.2.apk",
       "size": 107946,
-      "sha256": "444adc2d734ed38f02bb3c33266d1b4609babe32c32677653256d6b1a313501a",
-      "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-Phone-1.9.1.apk"
+      "sha256": "28ee18e5bb966aaf1f9fa4dc952230b7131f6f17783f3ff9b6fbcae001a79849",
+      "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-Phone-1.9.2.apk"
     },
     "tv": {
-      "name": "Partik-TV-1.9.1.apk",
+      "name": "Partik-TV-1.9.2.apk",
       "size": 107944,
-      "sha256": "01b3a4fc6841e2500a23a4affcb6363faf2732fd94bd915d7fa27ec9ea9bedf8",
-      "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-TV-1.9.1.apk"
+      "sha256": "976c7b182d3db8703faa2dd52694fbc9d46ce09bb0d65ef56d1047dcb8d4b4d2",
+      "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-TV-1.9.2.apk"
     }
   },
-  "signature": "z3o54xCw7WEGrxA8KA4TqQRdpeeBqK77TprS04Q8oXmx080UiQk64RgnMWsI/RDTs2AjWxsg+MQqLC0Rx/+Mxw=="
+  "signature": "Va94ovK/YAS4MfriBtVcoVUEWMXjXYkEAGPMtPhztsHiWX7RUwUEyDAXGiUNcoBa7dY8XNzwJ3usumc9d7POMg=="
 }
