@@ -1,7 +1,7 @@
 {
   "version": "1.5.4",
-  "publishedAt": "2026-11-26T11:51:07.348Z",
-  "notes": "Индикатор лимита токенов: тонкая зелёная линия с градиентом.",
+  "publishedAt": "2026-11-26T11:56:39.750Z",
+  "notes": "Индикатор лимита токенов: тонкая зелёная линия с градиентом. Модель deepseek-flash.",
   "publisher": {
     "name": "Partik",
     "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEJD/cinhCzW14VYK2zJniS5mRJWs6eNRILAYUS1QLk08rOoylAlwg7iZfHgJivHUTpWSVqHIxn6E/8js8paixnA=="
@@ -10,21 +10,21 @@
     "pc": {
       "name": "Partik-PC.zip",
       "size": 132972,
-      "sha256": "0a71a22c2f5ccf0c9b0c91fee8b4d58e344fcf87e9a8938f155c2b281e03cfb0",
+      "sha256": "bdac12f77cb1c29efacff352582532bbf15e56452a9b26f1cc5b0386cffaaa1a",
       "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-PC.zip"
     },
     "android": {
       "name": "Partik-Phone.apk",
       "size": 103849,
-      "sha256": "b5ec7ea2115615309417b24ab58310bf7f8500e9395d52e27dab3fa4eefe3822",
+      "sha256": "4f810b246f513d4e8446e76b2aea4bc7117c749dabc3fa192f683a6b44f3027e",
       "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-Phone.apk"
     },
     "tv": {
       "name": "Partik-TV.apk",
       "size": 103851,
-      "sha256": "ea7f0f697860c109a66f66dcae3f287347721b3ad0cf204a9dcd272b852b2263",
+      "sha256": "931e0aacab45fea66e1ed4b0926cbdbf9d643b3f98a44e4c8b2384741ff9b9b0",
       "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-TV.apk"
     }
   },
-  "signature": "77JKxAJzw0E2tHRKKzBhOSEr2CqryFgqQvnDYvmm2yg3ODl2gNpwycUJny0bLYgX+S8dlWICEN07BAnMYdU9XQ=="
+  "signature": "O/HKyzjoUsL/LhwZ7zqhwiPh7WOTo4Eif7reIsGKMW9rSwo2mjk85J2lNduAVyJ60XabiPDCPFYMmD42lvko7g=="
 }
