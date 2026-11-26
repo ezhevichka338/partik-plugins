@@ -1,7 +1,7 @@
 {
-  "version": "1.8.0",
-  "publishedAt": "2026-11-26T17:40:35.471Z",
-  "notes": "Плагин «Удалённый экран»: просмотр и мышь между ПК.",
+  "version": "1.9.0",
+  "publishedAt": "2026-11-26T17:47:30.467Z",
+  "notes": "Плагин «Удалённый экран»: кадры и управление мышью между ПК.",
   "publisher": {
     "name": "Partik",
     "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEJD/cinhCzW14VYK2zJniS5mRJWs6eNRILAYUS1QLk08rOoylAlwg7iZfHgJivHUTpWSVqHIxn6E/8js8paixnA=="
@@ -9,22 +9,22 @@
   "files": {
     "pc": {
       "name": "Partik-PC.zip",
-      "size": 144690,
-      "sha256": "8b941008c6105008da11fce4da8e0c56a12e20bd1bb15c88de5142adc9a73bf8",
+      "size": 145203,
+      "sha256": "fc1c76bea41b03f52d29031516100fd8c4c0996b7c71f1873748fb3f5a9932b4",
       "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-PC.zip"
     },
     "android": {
       "name": "Partik-Phone.apk",
-      "size": 107946,
-      "sha256": "34cdc205ab377f7128889c36263392d3aaffda6ffd97824cd812991e881c68cb",
+      "size": 107947,
+      "sha256": "f87f4b28611babf0aeea8bf2b585503723d8b4d889c99c434d5eaed77bb7443e",
       "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-Phone.apk"
     },
     "tv": {
       "name": "Partik-TV.apk",
       "size": 107945,
-      "sha256": "a5159989e8d3f5914edb01b6008099094e01e7003c0b9597c61dc82c674945d0",
+      "sha256": "047d69ee963c15d1983a42dcf30d3b296421dd8ddce7247c48272247192cb2a3",
       "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-TV.apk"
     }
   },
-  "signature": "vZEgBkaG9y9Oc7g5uwlljshJ+2n7pp6dgGkJ4Vr39t+xLjtfDj3in5N/fR6MIwMmNkeUO7tSLaHZFFunuK/j3w=="
+  "signature": "JHUkZLIj5UWCltDbxuJnxbMeIqMp0az/6OoNiWSeKhetJ7KcX4LLelzXtssxUu7TCkIa12KNlF03GCHp7ak26Q=="
 }
