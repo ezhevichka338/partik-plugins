@@ -1,7 +1,7 @@
 {
   "version": "2.1.2",
-  "publishedAt": "2026-11-26T18:53:59.708Z",
-  "notes": "Обновление для телефона: обновление ставится из приложения, как на ПК.",
+  "publishedAt": "2026-11-26T18:54:16.702Z",
+  "notes": "Обновление для телефона: установка из приложения.",
   "publisher": {
     "name": "Partik",
     "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEJD/cinhCzW14VYK2zJniS5mRJWs6eNRILAYUS1QLk08rOoylAlwg7iZfHgJivHUTpWSVqHIxn6E/8js8paixnA=="
@@ -29,5 +29,5 @@
       "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-TV-2.1.2.apk"
     }
   },
-  "signature": "2932kHMd5ftqw40G7Uh6Q8mpHR6NKzaK+/9uAUWzojGebPotTFZ8xok92DH9MoydKhwcpWMYu1DghdzQs0Cygw=="
+  "signature": "56lk4RAWJ/5jdPLYmmkU+dqwbaUhEA9kMPLrb2UJVtZX2pemCRXTL/NDEGEJUrEA7J96fZBH/EbLrLAXtvWzOg=="
 }
