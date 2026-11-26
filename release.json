@@ -1,7 +1,7 @@
 {
-  "version": "1.6.0",
-  "publishedAt": "2026-11-26T12:20:01.883Z",
-  "notes": "Несколько чатов: кнопка сверху, создание и переключение.",
+  "version": "1.6.1",
+  "publishedAt": "2026-11-26T12:25:16.040Z",
+  "notes": "Переименование и удаление чатов по долгому нажатию, точка и стрелка у заголовка.",
   "publisher": {
     "name": "Partik",
     "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEJD/cinhCzW14VYK2zJniS5mRJWs6eNRILAYUS1QLk08rOoylAlwg7iZfHgJivHUTpWSVqHIxn6E/8js8paixnA=="
@@ -9,22 +9,22 @@
   "files": {
     "pc": {
       "name": "Partik-PC.zip",
-      "size": 134305,
-      "sha256": "fc9d38bb44de395790da2a4ed2c873402ee71217518f9d69cb52c55f9fcdb71c",
+      "size": 135150,
+      "sha256": "dae64a792e4eb178770b8a06b1c79e8629b0a5c0edac0a7c4e62a768260fdb07",
       "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-PC.zip"
     },
     "android": {
       "name": "Partik-Phone.apk",
-      "size": 103849,
-      "sha256": "2ea2056502cf5f281d5173bfdaae55d75e75bae094811a019ee37e99947c12cb",
+      "size": 107945,
+      "sha256": "5db688b4bccd1089ec1d2f116362d09db071c31af9cf92cc20975463244b5ef5",
       "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-Phone.apk"
     },
     "tv": {
       "name": "Partik-TV.apk",
-      "size": 103848,
-      "sha256": "69aa8112b3034296dde058fe17a09942eac3deaf31e2b4911e60284513f709d6",
+      "size": 107945,
+      "sha256": "c205d5bc5af4ba3e67cad3fd5be4dc351689d62ff44f3a6a842cead3bbb59e8a",
       "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-TV.apk"
     }
   },
-  "signature": "LH2ut7bQow/C57reE5VOgaTjAFhVXTqHM3+aTqQjzVCfxcKahBB93JH401bc36aFrwoJoFxqOClKadlrrH58Jw=="
+  "signature": "RC8h2Bg+rnjtOWQmIg4+SMtSmS6KwNARm8MgOZ7ob19iDmQWB1bnyuEoJGpHKS49LDGucKrkuSyshBzw1M9ouA=="
 }
