@@ -1,7 +1,7 @@
 {
-  "version": "1.6.2",
-  "publishedAt": "2026-11-26T12:28:58.319Z",
-  "notes": "Долгое нажатие на чат больше не вызывает системное меню выделения.",
+  "version": "1.6.3",
+  "publishedAt": "2026-11-26T12:36:06.532Z",
+  "notes": "Объявления не дублируются, проверка обновлений без повторов.",
   "publisher": {
     "name": "Partik",
     "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEJD/cinhCzW14VYK2zJniS5mRJWs6eNRILAYUS1QLk08rOoylAlwg7iZfHgJivHUTpWSVqHIxn6E/8js8paixnA=="
@@ -9,22 +9,22 @@
   "files": {
     "pc": {
       "name": "Partik-PC.zip",
-      "size": 135341,
-      "sha256": "9730449270d905d08da908a8e5ec964f476d43b106e4dccb95871446736cb6ae",
+      "size": 135490,
+      "sha256": "a39bcec953e64b7b28b7bba246366b19f9e6cb7bf94d9ea7e62496d4c2bb5161",
       "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-PC.zip"
     },
     "android": {
       "name": "Partik-Phone.apk",
-      "size": 107946,
-      "sha256": "c7928048c186d0e83176e0bc7a3329da4f98a47b2a56c312564452db4ce8932a",
+      "size": 107945,
+      "sha256": "c37e6806deb1d71afd9e1f2cd4a2d234fa8fa9be95a2afd1eb6de87096ed095f",
       "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-Phone.apk"
     },
     "tv": {
       "name": "Partik-TV.apk",
       "size": 107945,
-      "sha256": "9d3f3411100a56721d1343e525847f14b3f7db0e90f1a2ca19f78cd9dfbb5360",
+      "sha256": "19696189936e106271ad438ae0e833ec56d5e533b8c47b666beb59ce3794beac",
       "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-TV.apk"
     }
   },
-  "signature": "x5HJ23DNgIG+jguODfNxe3NeCAIS3/FjpwWzZ0reQrrnPOO9EIsq/Kw/e06kqrgCpEOhl4a7MLP3li/i7f6PxA=="
+  "signature": "7FZz6HCpvQDUVCBmo0qsUqGNtl+TvZ/hKurHMiXJNu/U1DlN88u0HsxM9mRXRx6Alnl4uKSMe5jIlAhXJ2Nrsg=="
 }
