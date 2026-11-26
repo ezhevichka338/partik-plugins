@@ -1,18 +1,18 @@
 {
   "version": "2.1.2",
-  "publishedAt": "2026-11-26T19:10:52.173Z",
-  "notes": "ПК: при отказе ядра в разрешении приложение спрашивает и переустанавливает плагин.",
+  "publishedAt": "2026-11-26T19:12:28.484Z",
+  "notes": "ПК: плагин сам получает недостающие разрешения при запуске.",
   "publisher": {
     "name": "Partik",
     "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEJD/cinhCzW14VYK2zJniS5mRJWs6eNRILAYUS1QLk08rOoylAlwg7iZfHgJivHUTpWSVqHIxn6E/8js8paixnA=="
   },
   "files": {
     "pc": {
-      "version": "2.1.5",
-      "name": "Partik-PC-2.1.5.zip",
-      "size": 148953,
-      "sha256": "e57baa538426d6e5e246869c79fd1af4a5d62431c66677f601da00879752bcf1",
-      "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-PC-2.1.5.zip"
+      "version": "2.1.6",
+      "name": "Partik-PC-2.1.6.zip",
+      "size": 149353,
+      "sha256": "61d093b0a938cb08e40e0cc9321137366acd8834a596da2bf290f975e3823c46",
+      "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-PC-2.1.6.zip"
     },
     "android": {
       "version": "2.1.4",
@@ -29,5 +29,5 @@
       "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-TV-2.1.4.apk"
     }
   },
-  "signature": "gMeyoPWGM8FVyG43CI9Dplewaa+fY2BWMpqRaW8RJs1vHGfogOREvUVVuT5PvwDEdv++HzkG6s5oE0A0cSh16g=="
+  "signature": "p8hEtPFaQz28g+pi1onLkBLnGCNkA6XGGkt+vptZr4RCZSwjLz9PlENj9f/9OWQZNHUX51cqgePhfAPCiKuRuA=="
 }
