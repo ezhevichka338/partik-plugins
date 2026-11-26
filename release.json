@@ -1,18 +1,18 @@
 {
   "version": "2.1.2",
-  "publishedAt": "2026-11-26T19:45:00.696Z",
-  "notes": "Пустое обновление 2.2.9: проверка автозакрытия и перезапуска.",
+  "publishedAt": "2026-11-26T19:47:56.581Z",
+  "notes": "Удаление локальных дублей плагинов: больше нет ошибки «нет разрешения net».",
   "publisher": {
     "name": "Partik",
     "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEJD/cinhCzW14VYK2zJniS5mRJWs6eNRILAYUS1QLk08rOoylAlwg7iZfHgJivHUTpWSVqHIxn6E/8js8paixnA=="
   },
   "files": {
     "pc": {
-      "version": "2.2.9",
-      "name": "Partik-PC-2.2.9.zip",
-      "size": 150697,
-      "sha256": "5c4c881830c98cb9e96f2ed8a662b4930828ae44ff377a2109a312ccf26bcf01",
-      "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-PC-2.2.9.zip"
+      "version": "2.3.0",
+      "name": "Partik-PC-2.3.0.zip",
+      "size": 150780,
+      "sha256": "e6f182a7e8026a6ebfb41a7c8a715eb70c0655cff6a5676a8fd17146fedf4655",
+      "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-PC-2.3.0.zip"
     },
     "android": {
       "version": "2.1.4",
@@ -29,5 +29,5 @@
       "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-TV-2.1.4.apk"
     }
   },
-  "signature": "joC38mu4VNBFdqCm8tdXRoHvJzK5Pwj99bHx+BdbC8f0jTqHnEMShzvq6M0OdQ7Iqd6SqxCEN58sKVjCOYsQRg=="
+  "signature": "FvwcgkNHVeOwrbMkbP60+6npF0qBGn+jPlcrBi6H37DsaIjlToM/Osj/p1zFqCMsLvvUrI+EMo6x7xjr3chVxg=="
 }
