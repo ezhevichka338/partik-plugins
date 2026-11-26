@@ -1,30 +1,30 @@
 {
-  "version": "1.9.0",
-  "publishedAt": "2026-11-26T17:50:15.004Z",
-  "notes": "Плагин «Удалённый экран»: кадры и управление мышью между ПК.",
+  "version": "1.9.1",
+  "publishedAt": "2026-11-26T17:51:28.087Z",
+  "notes": "Проверка запуска и обновления: свежий манифест, версионные файлы, контроль sha после загрузки.",
   "publisher": {
     "name": "Partik",
     "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEJD/cinhCzW14VYK2zJniS5mRJWs6eNRILAYUS1QLk08rOoylAlwg7iZfHgJivHUTpWSVqHIxn6E/8js8paixnA=="
   },
   "files": {
     "pc": {
-      "name": "Partik-PC-1.9.0.zip",
-      "size": 145203,
-      "sha256": "fc1c76bea41b03f52d29031516100fd8c4c0996b7c71f1873748fb3f5a9932b4",
-      "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-PC-1.9.0.zip"
+      "name": "Partik-PC-1.9.1.zip",
+      "size": 145693,
+      "sha256": "2bae8d758b85fed858738786948cdc205071f7fb2cbc730f4256077fe46badb6",
+      "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-PC-1.9.1.zip"
     },
     "android": {
-      "name": "Partik-Phone-1.9.0.apk",
-      "size": 107947,
-      "sha256": "f87f4b28611babf0aeea8bf2b585503723d8b4d889c99c434d5eaed77bb7443e",
-      "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-Phone-1.9.0.apk"
+      "name": "Partik-Phone-1.9.1.apk",
+      "size": 107946,
+      "sha256": "444adc2d734ed38f02bb3c33266d1b4609babe32c32677653256d6b1a313501a",
+      "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-Phone-1.9.1.apk"
     },
     "tv": {
-      "name": "Partik-TV-1.9.0.apk",
-      "size": 107945,
-      "sha256": "047d69ee963c15d1983a42dcf30d3b296421dd8ddce7247c48272247192cb2a3",
-      "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-TV-1.9.0.apk"
+      "name": "Partik-TV-1.9.1.apk",
+      "size": 107944,
+      "sha256": "01b3a4fc6841e2500a23a4affcb6363faf2732fd94bd915d7fa27ec9ea9bedf8",
+      "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-TV-1.9.1.apk"
     }
   },
-  "signature": "A5NOiTI++3QyZFp27j8XI4eppq0KOtlQ9+XECeSOkl+Lz3R7mowdkSiEu/JNYV/Gi+N0ccQhlpb2h1MJPwN2MQ=="
+  "signature": "z3o54xCw7WEGrxA8KA4TqQRdpeeBqK77TprS04Q8oXmx080UiQk64RgnMWsI/RDTs2AjWxsg+MQqLC0Rx/+Mxw=="
 }
