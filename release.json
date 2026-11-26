@@ -1,18 +1,18 @@
 {
   "version": "2.1.2",
-  "publishedAt": "2026-11-26T19:27:18.555Z",
-  "notes": "Обновление ПК: собственный распаковщик, каталоги в архиве обрабатываются корректно.",
+  "publishedAt": "2026-11-26T19:30:05.462Z",
+  "notes": "Тестовое обновление 2.2.1: проверка установки на ПК.",
   "publisher": {
     "name": "Partik",
     "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEJD/cinhCzW14VYK2zJniS5mRJWs6eNRILAYUS1QLk08rOoylAlwg7iZfHgJivHUTpWSVqHIxn6E/8js8paixnA=="
   },
   "files": {
     "pc": {
-      "version": "2.2.0",
-      "name": "Partik-PC-2.2.0.zip",
+      "version": "2.2.1",
+      "name": "Partik-PC-2.2.1.zip",
       "size": 150355,
-      "sha256": "9ca297bb092f2c7e39aa70b4ddc801ffb7bfcfdd81380f351bc17ffb4404776e",
-      "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-PC-2.2.0.zip"
+      "sha256": "c46ef30eeaabd8ddc9370f2b19ce0b775a2aa38565c4ee8b909658fd7dfe5f50",
+      "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-PC-2.2.1.zip"
     },
     "android": {
       "version": "2.1.4",
@@ -29,5 +29,5 @@
       "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-TV-2.1.4.apk"
     }
   },
-  "signature": "8Th4oDrZzkfSlhSLUuGb1JNph4pCI9R2YmE6MCVGzG3xdFatyhLEYEPgB+jqmxvOq3wf0ISX7jQlnTPnfEWuMQ=="
+  "signature": "ejPtwDCXCajyPuLV22/tkNIBdF1xuh65f11Gxe2ZDTxaR+VtPiIjXuvDakoXqOqRWQAmf4LR4F9vtw9daloefw=="
 }
