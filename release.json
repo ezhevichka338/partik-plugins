@@ -1,18 +1,18 @@
 {
   "version": "2.1.2",
-  "publishedAt": "2026-11-26T19:43:35.676Z",
-  "notes": "Приложение закрывает окно и запускается заново после обновления.",
+  "publishedAt": "2026-11-26T19:45:00.696Z",
+  "notes": "Пустое обновление 2.2.9: проверка автозакрытия и перезапуска.",
   "publisher": {
     "name": "Partik",
     "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEJD/cinhCzW14VYK2zJniS5mRJWs6eNRILAYUS1QLk08rOoylAlwg7iZfHgJivHUTpWSVqHIxn6E/8js8paixnA=="
   },
   "files": {
     "pc": {
-      "version": "2.2.8",
-      "name": "Partik-PC-2.2.8.zip",
+      "version": "2.2.9",
+      "name": "Partik-PC-2.2.9.zip",
       "size": 150697,
-      "sha256": "bad0d7e195a2ca4361a4973be9a10cfc0d2c92c9644820e86a18f7742dfe5ec4",
-      "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-PC-2.2.8.zip"
+      "sha256": "5c4c881830c98cb9e96f2ed8a662b4930828ae44ff377a2109a312ccf26bcf01",
+      "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-PC-2.2.9.zip"
     },
     "android": {
       "version": "2.1.4",
@@ -29,5 +29,5 @@
       "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-TV-2.1.4.apk"
     }
   },
-  "signature": "OwpwdnoszokDmE/QDXFY186MzxanJkbv2FoBOT19/8GePaIAPllyDOhQAVMIJzD8d/yRJNr565TcJF8kvjEHcA=="
+  "signature": "joC38mu4VNBFdqCm8tdXRoHvJzK5Pwj99bHx+BdbC8f0jTqHnEMShzvq6M0OdQ7Iqd6SqxCEN58sKVjCOYsQRg=="
 }
