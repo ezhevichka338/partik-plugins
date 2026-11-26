@@ -1,6 +1,6 @@
 {
   "version": "1.7.6",
-  "publishedAt": "2026-11-26T16:40:39.472Z",
+  "publishedAt": "2026-11-26T16:42:04.873Z",
   "notes": "Тест автозапуска после установки.",
   "publisher": {
     "name": "Partik",
@@ -16,15 +16,15 @@
     "android": {
       "name": "Partik-Phone.apk",
       "size": 107946,
-      "sha256": "c8600072c2b3257d162d454450694fa084f2b16e1c53534b7352260ce2c5ea68",
+      "sha256": "932970e099d9a3d6d1399b212c2652f14b1313472d72aa7572df6f8d6da7eeed",
       "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-Phone.apk"
     },
     "tv": {
       "name": "Partik-TV.apk",
       "size": 107946,
-      "sha256": "1b012e7d60d27a1fe1ce7cdf8e42d8730b55e973f355febeabb010c095c73924",
+      "sha256": "c7388b26050e14111920b1fd4c0e45517b8339fe343ab161df98b59aa1aea1e7",
       "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-TV.apk"
     }
   },
-  "signature": "VNxwUyiiraH7PwOsi5wgjy8DIMxGRm1ITIDeqCiCCWWrX8smiGMO0vvoajKmocNRXVq738QGuAeMSo5hvE3fNw=="
+  "signature": "xhFPvCJXmWIrU/QEWP64mXSZKiJIzPHK6phJPbevPT41LpRsXmRV5ccUZoA8y7vN0c9jjnALm5k6SVGoksvSwQ=="
 }
