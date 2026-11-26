@@ -1,7 +1,7 @@
 {
   "version": "1.9.3",
-  "publishedAt": "2026-11-26T17:57:49.367Z",
-  "notes": "Обновление ПК: запасной разбор ответа GitHub на случай JSON.",
+  "publishedAt": "2026-11-26T18:02:13.659Z",
+  "notes": "Обновление ПК: файл вместо JSON, ядро поднимается при повторном запуске, журнал запуска.",
   "publisher": {
     "name": "Partik",
     "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEJD/cinhCzW14VYK2zJniS5mRJWs6eNRILAYUS1QLk08rOoylAlwg7iZfHgJivHUTpWSVqHIxn6E/8js8paixnA=="
@@ -9,8 +9,8 @@
   "files": {
     "pc": {
       "name": "Partik-PC-1.9.3.zip",
-      "size": 145914,
-      "sha256": "0d654fcbe70f4ccffb05d7da2380e3a0c398bdbcaf19ca038d169c1fbacf776e",
+      "size": 146337,
+      "sha256": "adb5068ce8e378c3dc3995244cc6a989171b8ac1e3fe666cce3647b137252b6c",
       "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-PC-1.9.3.zip"
     },
     "android": {
@@ -26,5 +26,5 @@
       "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-TV-1.9.3.apk"
     }
   },
-  "signature": "GGSSlu+SYtVmTTNmloZJYvGFg6YCQh35K3wUALmwgt52/bM+DaKQuP8NItmAz2o38ucKer5rU1kPg9LavKkRog=="
+  "signature": "h8a7QubQT0jbWE7IVga57e3Ldfgohm9RWeklz2ylYjA7mkNzB0aNlMpv7i1ouARcYSe+D8oRItceC9kk+LP+Uw=="
 }
