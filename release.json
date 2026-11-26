@@ -1,30 +1,33 @@
 {
-  "version": "1.9.3",
-  "publishedAt": "2026-11-26T18:02:13.659Z",
-  "notes": "Обновление ПК: файл вместо JSON, ядро поднимается при повторном запуске, журнал запуска.",
+  "version": "2.0.0",
+  "publishedAt": "2026-11-26T18:08:31.673Z",
+  "notes": "Разделение платформ: версии и плагины по устройству, ПК-функции убраны с телефона.",
   "publisher": {
     "name": "Partik",
     "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEJD/cinhCzW14VYK2zJniS5mRJWs6eNRILAYUS1QLk08rOoylAlwg7iZfHgJivHUTpWSVqHIxn6E/8js8paixnA=="
   },
   "files": {
     "pc": {
-      "name": "Partik-PC-1.9.3.zip",
-      "size": 146337,
-      "sha256": "adb5068ce8e378c3dc3995244cc6a989171b8ac1e3fe666cce3647b137252b6c",
-      "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-PC-1.9.3.zip"
+      "version": "2.0.0",
+      "name": "Partik-PC-2.0.0.zip",
+      "size": 146611,
+      "sha256": "60396f28c117de7588592016a809e5549e3b579d33770b98b2bd1e6768949ca6",
+      "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-PC-2.0.0.zip"
     },
     "android": {
-      "name": "Partik-Phone-1.9.3.apk",
+      "version": "2.0.0",
+      "name": "Partik-Phone-2.0.0.apk",
       "size": 107947,
-      "sha256": "842f95e010aa4f681d38a7c391abd951a44afd27985e4ea8aa10cc69de54c2fe",
-      "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-Phone-1.9.3.apk"
+      "sha256": "219844cfd91d13f6f869965a610ca8e99c90da77f9907a68a0c2d01abe6be192",
+      "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-Phone-2.0.0.apk"
     },
     "tv": {
-      "name": "Partik-TV-1.9.3.apk",
+      "version": "2.0.0",
+      "name": "Partik-TV-2.0.0.apk",
       "size": 107944,
-      "sha256": "dc13a4026320487664353f2b3af07980cd99e3e9ff9c481bca1a69f67592b71e",
-      "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-TV-1.9.3.apk"
+      "sha256": "8ed4256d561ca5cf44f82019715aafebc14ee71d4c585ef4be78784250189dce",
+      "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-TV-2.0.0.apk"
     }
   },
-  "signature": "h8a7QubQT0jbWE7IVga57e3Ldfgohm9RWeklz2ylYjA7mkNzB0aNlMpv7i1ouARcYSe+D8oRItceC9kk+LP+Uw=="
+  "signature": "x/xD0O7ldp/CytWlajSz/WK5K+C4gLzMMy4QGxI+D/XT8luGhGuW3ijGQvtZx70FgewXaMH6jp3PfEp7EwpZwA=="
 }
