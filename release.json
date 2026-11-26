@@ -1,7 +1,7 @@
 {
-  "version": "1.7.4",
-  "publishedAt": "2026-11-26T16:30:29.769Z",
-  "notes": "Автообновление ПК: скачивание, проверка sha256, распаковка, подмена файлов и перезапуск.",
+  "version": "1.7.5",
+  "publishedAt": "2026-11-26T16:37:09.633Z",
+  "notes": "После обновления приложение запускается само.",
   "publisher": {
     "name": "Partik",
     "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEJD/cinhCzW14VYK2zJniS5mRJWs6eNRILAYUS1QLk08rOoylAlwg7iZfHgJivHUTpWSVqHIxn6E/8js8paixnA=="
@@ -10,21 +10,21 @@
     "pc": {
       "name": "Partik-PC.zip",
       "size": 136481,
-      "sha256": "65ae82517e7b3cefb055dfb915efb28ae126b2ae1d08c27d803ec72a7442d1aa",
+      "sha256": "cb554a9eb338f2342630efc8911696c8cab19203711b6f82c4eef32785a0003e",
       "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-PC.zip"
     },
     "android": {
       "name": "Partik-Phone.apk",
-      "size": 107945,
-      "sha256": "bacd98f7d763863127edf49e6412bee684dd2e457e25c8feddb71c50637804d2",
+      "size": 107947,
+      "sha256": "61e7df9cbdbf3a699ba247688fd4e7f07d9013213556c2e81cc81a1170c71919",
       "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-Phone.apk"
     },
     "tv": {
       "name": "Partik-TV.apk",
-      "size": 107945,
-      "sha256": "2844e8923c9e61b885ba16158c4a28b059e601ae17f624dc3fb3894b2791e07a",
+      "size": 107946,
+      "sha256": "770dbe90965f836397558b4d9f439fbee978a316d39dc059c7f0fe375b68e8bf",
       "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-TV.apk"
     }
   },
-  "signature": "3vi/lCrBGxbGba2WF3x5sn2+/iSSSibUGRFeImxf85kRALHwc64J1KjnMxj6avF1VUC1g+bIHFOPRS4G5eVWPA=="
+  "signature": "kbdcKcrAsi2NIKBH5AysM8zU4tdsCtqc+5MHS7JygFUX3H7LrIN/aIwbfn7xx/MgHV8y6if71mg24++QpOJZOA=="
 }
