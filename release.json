@@ -1,18 +1,18 @@
 {
   "version": "2.1.2",
-  "publishedAt": "2026-11-26T19:37:08.164Z",
-  "notes": "Обновление: скрытая замена файлов, кнопка не зависает, ответ уходит до перезапуска.",
+  "publishedAt": "2026-11-26T19:37:37.522Z",
+  "notes": "Исправление: рабочий интерфейс обновления и скрытая замена файлов.",
   "publisher": {
     "name": "Partik",
     "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEJD/cinhCzW14VYK2zJniS5mRJWs6eNRILAYUS1QLk08rOoylAlwg7iZfHgJivHUTpWSVqHIxn6E/8js8paixnA=="
   },
   "files": {
     "pc": {
-      "version": "2.2.5",
-      "name": "Partik-PC-2.2.5.zip",
-      "size": 150549,
-      "sha256": "20ddeaa6aec18e5c846e0bc677aa5017ac7424674eabff9fcae6bb44a3d6e4ba",
-      "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-PC-2.2.5.zip"
+      "version": "2.2.6",
+      "name": "Partik-PC-2.2.6.zip",
+      "size": 150534,
+      "sha256": "2fa108a3eebcece4d665ca979e4364fb0441b54c0b88c01d4eedcbcbdb9823c9",
+      "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-PC-2.2.6.zip"
     },
     "android": {
       "version": "2.1.4",
@@ -29,5 +29,5 @@
       "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-TV-2.1.4.apk"
     }
   },
-  "signature": "BiVeNBBeCSih8EbcEdr3vGmdwcEUp1H/gRTnWfc9ahAjXIYGIec1iso34Cl9PxPXbuO5HHPKS3YNVuq79VWzDw=="
+  "signature": "sdX5a6NIMv6KOTG+RasLq7LVA29W6a1e5iJLkfdemRyFUEgWSLjswSf93xYj4YVjBz0BG1rFntWXRoNqlUUCFQ=="
 }
