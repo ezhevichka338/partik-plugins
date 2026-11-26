@@ -1,7 +1,7 @@
 {
   "version": "1.7.4",
-  "publishedAt": "2026-11-26T16:28:20.888Z",
-  "notes": "Автообновление на ПК: скачивание и установка внутри приложения.",
+  "publishedAt": "2026-11-26T16:30:29.769Z",
+  "notes": "Автообновление ПК: скачивание, проверка sha256, распаковка, подмена файлов и перезапуск.",
   "publisher": {
     "name": "Partik",
     "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEJD/cinhCzW14VYK2zJniS5mRJWs6eNRILAYUS1QLk08rOoylAlwg7iZfHgJivHUTpWSVqHIxn6E/8js8paixnA=="
@@ -9,8 +9,8 @@
   "files": {
     "pc": {
       "name": "Partik-PC.zip",
-      "size": 136456,
-      "sha256": "cb8b00ca2ba419a3d928c541042d0807ccd269bcf950ff0b913b9f669a37c7e6",
+      "size": 136481,
+      "sha256": "65ae82517e7b3cefb055dfb915efb28ae126b2ae1d08c27d803ec72a7442d1aa",
       "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-PC.zip"
     },
     "android": {
@@ -26,5 +26,5 @@
       "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-TV.apk"
     }
   },
-  "signature": "3xGOwJqTOXeCbQbJux5GKjvUWk8rLV0oxUZmPMkryLaSRvjUY/RQPTD7TRmoDjWglMS6DdAF940cjFk6SefVjA=="
+  "signature": "3vi/lCrBGxbGba2WF3x5sn2+/iSSSibUGRFeImxf85kRALHwc64J1KjnMxj6avF1VUC1g+bIHFOPRS4G5eVWPA=="
 }
