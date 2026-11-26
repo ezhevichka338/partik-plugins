@@ -1,7 +1,7 @@
 {
-  "version": "1.7.9",
-  "publishedAt": "2026-11-26T17:18:35.340Z",
-  "notes": "Правый клик по чату: переименовать и удалить рядом с мышкой.",
+  "version": "1.8.0",
+  "publishedAt": "2026-11-26T17:22:34.495Z",
+  "notes": "Список чатов не пропадает при правом клике, меню и переименование работают поверх него.",
   "publisher": {
     "name": "Partik",
     "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEJD/cinhCzW14VYK2zJniS5mRJWs6eNRILAYUS1QLk08rOoylAlwg7iZfHgJivHUTpWSVqHIxn6E/8js8paixnA=="
@@ -9,22 +9,22 @@
   "files": {
     "pc": {
       "name": "Partik-PC.zip",
-      "size": 137386,
-      "sha256": "a770e99dd8032128670e5ffe939397252229320b9f2f9e22b8c5c8135a3841b0",
+      "size": 137436,
+      "sha256": "f87c2f00406c58fcb7dbc2546297fd4110c4cc9c55fdf048e7756159effad0e9",
       "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-PC.zip"
     },
     "android": {
       "name": "Partik-Phone.apk",
-      "size": 107947,
-      "sha256": "c28976fb7b8fa284097872464a69a5c41de286d11b9c97ff3593047e6589160e",
+      "size": 107946,
+      "sha256": "49728161cdeda262a51300bceedf3e49df16f33df57c0716a431540217b210d0",
       "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-Phone.apk"
     },
     "tv": {
       "name": "Partik-TV.apk",
       "size": 107945,
-      "sha256": "0520c87a864dc6ab02d6b5f5b708280638b35d7e5395967077efa2d2543e8a77",
+      "sha256": "4a6ace04a95a41af97b426cb8ce861c5cf2f16a0e41b917df71e0de60c1b7c8c",
       "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-TV.apk"
     }
   },
-  "signature": "Gkh1n0+hTrpLhvpMoNh/I2Qoyxg+6EP6V7FQL8X9/Xmts4NVsz3uw2TBShXWwV/FABTh3c0II0wWl6RbM+qKmQ=="
+  "signature": "8HbDUGqcb7N7VxgLWd34sNWHKPuw5eW7WKVvM/E/kufQYhkOGxlaDI7aE3heUBD0bFLDpeRmtyA6pOEOaFYlCw=="
 }
