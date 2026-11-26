@@ -1,7 +1,7 @@
 {
-  "version": "1.5.4",
-  "publishedAt": "2026-11-26T11:56:39.750Z",
-  "notes": "Индикатор лимита токенов: тонкая зелёная линия с градиентом. Модель deepseek-flash.",
+  "version": "1.5.5",
+  "publishedAt": "2026-11-26T12:04:53.054Z",
+  "notes": "Размышления выключены ради экономии токенов, лимит ответа 800, пустой ответ объясняет причину.",
   "publisher": {
     "name": "Partik",
     "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEJD/cinhCzW14VYK2zJniS5mRJWs6eNRILAYUS1QLk08rOoylAlwg7iZfHgJivHUTpWSVqHIxn6E/8js8paixnA=="
@@ -9,22 +9,22 @@
   "files": {
     "pc": {
       "name": "Partik-PC.zip",
-      "size": 132972,
-      "sha256": "bdac12f77cb1c29efacff352582532bbf15e56452a9b26f1cc5b0386cffaaa1a",
+      "size": 133181,
+      "sha256": "996bca23a9118b368e17296402a907987b538dad977e2d98c748a9e6c2f83698",
       "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-PC.zip"
     },
     "android": {
       "name": "Partik-Phone.apk",
-      "size": 103849,
-      "sha256": "4f810b246f513d4e8446e76b2aea4bc7117c749dabc3fa192f683a6b44f3027e",
+      "size": 103848,
+      "sha256": "94fd443309c002ea2cee776c1ebf0bcf2fa1b589b1dce5be3237232e69db7937",
       "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-Phone.apk"
     },
     "tv": {
       "name": "Partik-TV.apk",
-      "size": 103851,
-      "sha256": "931e0aacab45fea66e1ed4b0926cbdbf9d643b3f98a44e4c8b2384741ff9b9b0",
+      "size": 103849,
+      "sha256": "d8370253b923c5ea706c03c540971dbf9ede731d8637152183519d0ed8b3a64e",
       "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-TV.apk"
     }
   },
-  "signature": "O/HKyzjoUsL/LhwZ7zqhwiPh7WOTo4Eif7reIsGKMW9rSwo2mjk85J2lNduAVyJ60XabiPDCPFYMmD42lvko7g=="
+  "signature": "mf4n0krENmhT9MRyD3BdF/9isKkz/f6cevvF68rSdGID4ypBWAhBf0g9xeBRzdTComvUOZ6PRl66chAcgOWNCw=="
 }
