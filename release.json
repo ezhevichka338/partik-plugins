@@ -1,7 +1,7 @@
 {
-  "version": "1.7.7",
-  "publishedAt": "2026-11-26T16:46:59.771Z",
-  "notes": "После обновления приложение открывается само или показывает уведомление; проверка версии после установки.",
+  "version": "1.7.8",
+  "publishedAt": "2026-11-26T17:12:21.484Z",
+  "notes": "Ярлык поднимает своё окно Partik, а не чужое; ядро перезапускается; понятная ошибка при недоступном ядре.",
   "publisher": {
     "name": "Partik",
     "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEJD/cinhCzW14VYK2zJniS5mRJWs6eNRILAYUS1QLk08rOoylAlwg7iZfHgJivHUTpWSVqHIxn6E/8js8paixnA=="
@@ -9,22 +9,22 @@
   "files": {
     "pc": {
       "name": "Partik-PC.zip",
-      "size": 136481,
-      "sha256": "853f05c760433d5be02829c7ae744506c8a3d2ef243bb5b87b8566fdcee07696",
+      "size": 137028,
+      "sha256": "ed099acfd181e18673b1378b6de579c301111ed9d430efde594697d4d4798cdf",
       "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-PC.zip"
     },
     "android": {
       "name": "Partik-Phone.apk",
-      "size": 107946,
-      "sha256": "f35708c265df3ccb3a8ce3241a70f6004fa1a22b68103d464d0db4ba86d7b337",
+      "size": 107947,
+      "sha256": "56438c914389496561e072760c567b635975c0fca6a2f6dd64f31faae4f06641",
       "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-Phone.apk"
     },
     "tv": {
       "name": "Partik-TV.apk",
-      "size": 107947,
-      "sha256": "4a55d08b7cfc4b35576c6c54877f30d264cebe0d4678b10806ab533564d8bcda",
+      "size": 107946,
+      "sha256": "0e70dc91717563c15eb5945cdf3ac1ea9e67c4421c52d942c2115b776607d450",
       "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-TV.apk"
     }
   },
-  "signature": "BttaAjCbEEZtkf6UHZRQLZfpfXE82RL7q2F2aAeRI4heQOs8UHWx0+fJB7K7q0cIqulgDp513Gbh7aJKbDGgSg=="
+  "signature": "95d+3JWgWPXfbROHN97HdJjB0ycFYaLEAVF3NPfnvep1q3yg6/8LjvdxdoB686CGD57+6cg3XQNFSwGAXIFxQw=="
 }
