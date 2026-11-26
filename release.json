@@ -1,7 +1,7 @@
 {
   "version": "1.5.0",
-  "publishedAt": "2026-11-26T11:00:20.590Z",
-  "notes": "Экран разрешений при первом запуске: уведомления, микрофон, камера — до входа в приложение.",
+  "publishedAt": "2026-11-26T11:07:14.171Z",
+  "notes": "Каталог плагинов очищен.",
   "publisher": {
     "name": "Partik",
     "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEJD/cinhCzW14VYK2zJniS5mRJWs6eNRILAYUS1QLk08rOoylAlwg7iZfHgJivHUTpWSVqHIxn6E/8js8paixnA=="
@@ -9,8 +9,8 @@
   "files": {
     "pc": {
       "name": "Partik-PC.zip",
-      "size": 132750,
-      "sha256": "91d9aa788af086290c0de08868ecfe91bdec31088769583841f7ee7df8a4b7f3",
+      "size": 131991,
+      "sha256": "d2c774a67afad0b6e4f1ae603f7d3cbbb8787c0a46d4fa4166f3d28a30fb7760",
       "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-PC.zip"
     },
     "android": {
@@ -26,5 +26,5 @@
       "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-TV.apk"
     }
   },
-  "signature": "jQLJYz8PbOrMAEno7ZIHeB3t1SklyJGOdXi+3IJ/CGNsjrvobhkiEex2id8H5JDZOh4Eiomgj0e22wlmS31RCA=="
+  "signature": "DRKepKyzivDUzYVO+FMjXd9/NrsnbBz6KDe0D3mvkXvL5d0bOR93Y79Mb/eCHn/QNpGoyWLvRs/32g06tLQU8A=="
 }
