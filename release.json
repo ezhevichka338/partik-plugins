@@ -1,18 +1,18 @@
 {
   "version": "2.1.2",
-  "publishedAt": "2026-11-26T20:00:10.462Z",
-  "notes": "Один экземпляр: занятый порт не открывает консоль, запуск ждёт освобождения порта.",
+  "publishedAt": "2026-11-26T20:19:14.574Z",
+  "notes": "Своё окно на WebView2: приложение без Edge, со встроенным Node.js.",
   "publisher": {
     "name": "Partik",
     "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEJD/cinhCzW14VYK2zJniS5mRJWs6eNRILAYUS1QLk08rOoylAlwg7iZfHgJivHUTpWSVqHIxn6E/8js8paixnA=="
   },
   "files": {
     "pc": {
-      "version": "2.3.2",
-      "name": "Partik-PC-2.3.2.zip",
-      "size": 151133,
-      "sha256": "9d3d822e48ee075cde19587dad0de1ffb0be86c2db566050df23ffd768cd0313",
-      "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-PC-2.3.2.zip"
+      "version": "2.4.0",
+      "name": "Partik-PC-2.4.0.zip",
+      "size": 35349941,
+      "sha256": "8f7dce005cedadf3175d8fd6f32d07889892a5beede758beef0a8cf17058ab44",
+      "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-PC-2.4.0.zip"
     },
     "android": {
       "version": "2.1.4",
@@ -29,5 +29,5 @@
       "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-TV-2.1.4.apk"
     }
   },
-  "signature": "e+ah05XTujLeaC4PGh9mr6rfBf9Xl2abnHeItL62KO91S5zpBxQAUVb6ShyiLOdVTNBhBucVAbdnHkiLRZPt7g=="
+  "signature": "cIfehW42PyaIB+k346GeS7gGjWTIEOVjuBW0MQjpnOPPuSdY6aGSzinFCzueZRb0a5WMrRKmk8w8BC3hQKVdcQ=="
 }
