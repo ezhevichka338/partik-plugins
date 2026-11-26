@@ -1,7 +1,7 @@
 {
-  "version": "1.7.2",
-  "publishedAt": "2026-11-26T16:03:59.846Z",
-  "notes": "Из настроек убраны смена пароля и выход.",
+  "version": "1.7.3",
+  "publishedAt": "2026-11-26T16:16:55.254Z",
+  "notes": "Из ПК-версии убраны кнопка ТВ и режим телевизора.",
   "publisher": {
     "name": "Partik",
     "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEJD/cinhCzW14VYK2zJniS5mRJWs6eNRILAYUS1QLk08rOoylAlwg7iZfHgJivHUTpWSVqHIxn6E/8js8paixnA=="
@@ -9,22 +9,22 @@
   "files": {
     "pc": {
       "name": "Partik-PC.zip",
-      "size": 135136,
-      "sha256": "3ff79497c1da9db256bbfaa29d176642c899c27b5531190b065d847f61db9269",
+      "size": 135036,
+      "sha256": "4a1c210e01c3e4c46e36c8117bd379e1d329d2f2bb9a9746195e28a905ad4575",
       "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-PC.zip"
     },
     "android": {
       "name": "Partik-Phone.apk",
       "size": 107945,
-      "sha256": "f1582caf127b5462ffe5213d6d6fa3e88a5496c32c8ca75cbf2f16bd3e7c19b4",
+      "sha256": "953d9150853c0551920ac16f65abb66dd683335e54e5781ce2dfb3429054f1c2",
       "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-Phone.apk"
     },
     "tv": {
       "name": "Partik-TV.apk",
       "size": 107945,
-      "sha256": "448316a26bbcca619a9751cd6a8e6067cd1277aacaa79de15fb60461a2705ec8",
+      "sha256": "de117bbeff4104ff18b6c2bfde47269336111d8d05756981f175f98a71d0e739",
       "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-TV.apk"
     }
   },
-  "signature": "JlB/NtnzqR+qLaXkSlzUWCQVbNid782h7DlaETg01RqstDrYK5PzGvgMfFqJUwOOmTp2yB2Cg9h0mEAqzO8M9A=="
+  "signature": "uERppvX8mPOX8LSr8hJEGEoiUziCYjUF0sJsc9TVuf0ObpstLfsJ519Sgv5bVYe3g3P6/UOml3ngKEcV0BuuVA=="
 }
