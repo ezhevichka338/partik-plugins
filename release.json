@@ -1,7 +1,7 @@
 {
-  "version": "1.5.5",
-  "publishedAt": "2026-11-26T12:04:53.054Z",
-  "notes": "Размышления выключены ради экономии токенов, лимит ответа 800, пустой ответ объясняет причину.",
+  "version": "1.5.6",
+  "publishedAt": "2026-11-26T12:13:50.814Z",
+  "notes": "Шкала лимита больше не сбрасывается после очистки чата.",
   "publisher": {
     "name": "Partik",
     "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEJD/cinhCzW14VYK2zJniS5mRJWs6eNRILAYUS1QLk08rOoylAlwg7iZfHgJivHUTpWSVqHIxn6E/8js8paixnA=="
@@ -9,22 +9,22 @@
   "files": {
     "pc": {
       "name": "Partik-PC.zip",
-      "size": 133181,
-      "sha256": "996bca23a9118b368e17296402a907987b538dad977e2d98c748a9e6c2f83698",
+      "size": 133209,
+      "sha256": "8f78568c569abd9df1023d6ad416a220e15c9030efe41d9e67f041e7f2fd1efa",
       "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-PC.zip"
     },
     "android": {
       "name": "Partik-Phone.apk",
-      "size": 103848,
-      "sha256": "94fd443309c002ea2cee776c1ebf0bcf2fa1b589b1dce5be3237232e69db7937",
+      "size": 103849,
+      "sha256": "f80abae00412ea45ad8cee0fa26c34b77892abd76bc1053dffdd96c34691601a",
       "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-Phone.apk"
     },
     "tv": {
       "name": "Partik-TV.apk",
-      "size": 103849,
-      "sha256": "d8370253b923c5ea706c03c540971dbf9ede731d8637152183519d0ed8b3a64e",
+      "size": 103848,
+      "sha256": "bf21d4f86d372cf6c7c40710cafbd5dfc06bdbcf50ca608b7c5eba6480330555",
       "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-TV.apk"
     }
   },
-  "signature": "mf4n0krENmhT9MRyD3BdF/9isKkz/f6cevvF68rSdGID4ypBWAhBf0g9xeBRzdTComvUOZ6PRl66chAcgOWNCw=="
+  "signature": "3isvxXkXtQSZtZ5uC9s9ld2E8MHipk66sQDPH4kzGf91P9bDz76NszeMgXcKszNf7LavZO/Em803chcRAU3qRg=="
 }
