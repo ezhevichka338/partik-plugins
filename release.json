@@ -1,6 +1,6 @@
 {
   "version": "1.5.2",
-  "publishedAt": "2026-11-26T11:37:25.625Z",
+  "publishedAt": "2026-11-26T11:39:27.624Z",
   "notes": "Рабочий ключ Partik, интерфейс без дублей, без ТВ-режима и подключения к ПК.",
   "publisher": {
     "name": "Partik",
@@ -10,21 +10,21 @@
     "pc": {
       "name": "Partik-PC.zip",
       "size": 131966,
-      "sha256": "3f65b07fc4e06139b63680f83d76a287d8dc77fc52dc7e2a983e01c2f056ba62",
+      "sha256": "c05fa43a558270249652eb4d8e21bac264562d1abfca87f02c675b4dd4417a4e",
       "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-PC.zip"
     },
     "android": {
       "name": "Partik-Phone.apk",
       "size": 103849,
-      "sha256": "513ed5672df0a9eea72a27fcf0aa17941d65bea9f5ee9b881fd43312db6071b6",
+      "sha256": "ed5a5dd71a9055fde4e606ba69202662ca0a1d5ddc7c760679a1f8aae74b5ac2",
       "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-Phone.apk"
     },
     "tv": {
       "name": "Partik-TV.apk",
       "size": 103848,
-      "sha256": "2c1fe12642a3b35ca7b12728ca30837909e535080263fa8529abab3e4821e029",
+      "sha256": "cb8289945dafba1c1997d5e27472056ce9c2390857cdf0c925da3f520911edeb",
       "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-TV.apk"
     }
   },
-  "signature": "l4ME4X+VmPBN5e4Yi1sEVIrWPRcJMGhfNCywIq36pNoDTa/PBndXu8XckzY0lXRLcYkz9jcuvfSdmYo/si+8JQ=="
+  "signature": "NsbXy8knQKqDWKHw07FPZ0ZH6hZAFVV8dQlzaz+FWXlb2FfROwVYsCgZc/nonSDyczGQDhbsIkCs2hPoTrEGJA=="
 }
