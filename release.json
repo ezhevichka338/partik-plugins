@@ -1,18 +1,18 @@
 {
   "version": "2.1.2",
-  "publishedAt": "2026-11-27T15:17:43.681Z",
-  "notes": "Клик с телефона работает: тело запроса доходит, координаты точные. Исправлена кнопка обновления.",
+  "publishedAt": "2026-11-27T15:20:16.954Z",
+  "notes": "Пустое обновление 2.5.4: проверка установки после исправлений.",
   "publisher": {
     "name": "Partik",
     "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEJD/cinhCzW14VYK2zJniS5mRJWs6eNRILAYUS1QLk08rOoylAlwg7iZfHgJivHUTpWSVqHIxn6E/8js8paixnA=="
   },
   "files": {
     "pc": {
-      "version": "2.5.3",
-      "name": "Partik-PC-2.5.3.zip",
-      "size": 35369784,
-      "sha256": "fcfda00a0e625a0c6bd3babff9d3b85e677e16e71892ebb7996c20596ace309c",
-      "url": "https://api.github.com/repos/ezhevichka338/partik-plugins/releases/assets/800972581"
+      "version": "2.5.4",
+      "name": "Partik-PC-2.5.4.zip",
+      "size": 35369783,
+      "sha256": "569ab3c410544558b90a0e924b0d9bb69079280f1a0ca7be28652a46d999f1a5",
+      "url": "https://api.github.com/repos/ezhevichka338/partik-plugins/releases/assets/800980219"
     },
     "android": {
       "version": "2.1.17",
@@ -29,5 +29,5 @@
       "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-TV-2.1.17.apk"
     }
   },
-  "signature": "CPUjU4nNx41SQyey2ZvE06df4+ZRwQlARb55oStV7ayFYiO1vCmJh103faEL1RWXfJ1sVOmN8HV8dJ0E5j1Krw=="
+  "signature": "vFTZ4w45OrlhpoUSeY6FbkZKRNduKYJo050QBlTE76/F7MQED9wstKgWcFrBDHy2d9CxQpneRxVoDFeqzWsdEg=="
 }
