@@ -1,18 +1,18 @@
 {
   "version": "2.1.2",
-  "publishedAt": "2026-11-26T20:38:34.683Z",
-  "notes": "Пустое обновление 2.4.2: проверка обновления в окне WebView2.",
+  "publishedAt": "2026-11-27T12:30:00.653Z",
+  "notes": "Плагин удалённого экрана: приём и подключение работают без ложного запроса прав.",
   "publisher": {
     "name": "Partik",
     "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEJD/cinhCzW14VYK2zJniS5mRJWs6eNRILAYUS1QLk08rOoylAlwg7iZfHgJivHUTpWSVqHIxn6E/8js8paixnA=="
   },
   "files": {
     "pc": {
-      "version": "2.4.2",
-      "name": "Partik-PC-2.4.2.zip",
-      "size": 35367614,
-      "sha256": "665b97789058e8fd8eaa8461c94257efb8a3bcd98abe32ec04cf95ab52a1e045",
-      "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-PC-2.4.2.zip"
+      "version": "2.4.3",
+      "name": "Partik-PC-2.4.3.zip",
+      "size": 35367539,
+      "sha256": "1dbce3a4d47d86ff4125eef1e8f3bbc4d5bd25eea51bb10472f7869028dba5e2",
+      "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-PC-2.4.3.zip"
     },
     "android": {
       "version": "2.1.4",
@@ -29,5 +29,5 @@
       "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-TV-2.1.4.apk"
     }
   },
-  "signature": "xjJLmsIkzJVMGqBsWPpnYJXAOV2J+RAzuI5DKr1b00/ppN+XhqJPnCJbTsy0Bct5ffh7KQoz/0nylZdcnrL37A=="
+  "signature": "hA928D42EmWjA7/qZJ7XsFnDe/GwNl6Wygt47cCaR0NLH4Zq2HdGxbK1fl49gqY2ywEey1f2SG2POasH9B7ZuA=="
 }
