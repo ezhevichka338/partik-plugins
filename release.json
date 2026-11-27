@@ -1,33 +1,33 @@
 {
   "version": "2.1.2",
-  "publishedAt": "2026-11-27T12:30:00.653Z",
-  "notes": "Плагин удалённого экрана: приём и подключение работают без ложного запроса прав.",
+  "publishedAt": "2026-11-27T12:59:44.076Z",
+  "notes": "Плагин 2.0: сам определяет устройство, предлагает направления и роли. Отдельные обновления для ПК и телефона.",
   "publisher": {
     "name": "Partik",
     "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEJD/cinhCzW14VYK2zJniS5mRJWs6eNRILAYUS1QLk08rOoylAlwg7iZfHgJivHUTpWSVqHIxn6E/8js8paixnA=="
   },
   "files": {
     "pc": {
-      "version": "2.4.3",
-      "name": "Partik-PC-2.4.3.zip",
-      "size": 35367539,
-      "sha256": "1dbce3a4d47d86ff4125eef1e8f3bbc4d5bd25eea51bb10472f7869028dba5e2",
-      "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-PC-2.4.3.zip"
+      "version": "2.4.4",
+      "name": "Partik-PC-2.4.4.zip",
+      "size": 35368601,
+      "sha256": "93957bdbd83c6280011ce8c4fb6a3546d2832439d4e875845da11bc1ee68f63f",
+      "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-PC-2.4.4.zip"
     },
     "android": {
-      "version": "2.1.4",
-      "name": "Partik-Phone-2.1.4.apk",
-      "size": 107945,
-      "sha256": "33bacc51f7df031abeecbc1bbdafa9397eb6b3746a754aa8fe3e4c715b2c3b99",
-      "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-Phone-2.1.4.apk"
+      "version": "2.1.5",
+      "name": "Partik-Phone-2.1.5.apk",
+      "size": 107946,
+      "sha256": "d7f7cecd940a6b7615be3fcf042977343a47f04226cea9e518ef5a4d629c904e",
+      "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-Phone-2.1.5.apk"
     },
     "tv": {
-      "version": "2.1.4",
-      "name": "Partik-TV-2.1.4.apk",
+      "version": "2.1.5",
+      "name": "Partik-TV-2.1.5.apk",
       "size": 107947,
-      "sha256": "86bdfa51a4d763622f48631fa3c86b86fa387c0adcb34a4391a43387479de023",
-      "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-TV-2.1.4.apk"
+      "sha256": "3e048c46053def8db86b02ad14c07c4c8d6461cb08484942df1ea819451691b0",
+      "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-TV-2.1.5.apk"
     }
   },
-  "signature": "hA928D42EmWjA7/qZJ7XsFnDe/GwNl6Wygt47cCaR0NLH4Zq2HdGxbK1fl49gqY2ywEey1f2SG2POasH9B7ZuA=="
+  "signature": "Dy38dnvvZpLWzjGCTjGYMwtMgC9mnOrIN9a9fOAzYTRTS8Ne2KMhicnTm9VYj/tX1UCIwFlTzYE4QRCWty3ZxA=="
 }
