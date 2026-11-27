@@ -1,18 +1,18 @@
 {
   "version": "2.1.2",
-  "publishedAt": "2026-11-27T15:41:39.132Z",
-  "notes": "Скачивание через редирект без токена: больше нет 404.",
+  "publishedAt": "2026-11-27T15:45:35.970Z",
+  "notes": "Токен для ссылки на релиз: скачивание больше не даёт 404.",
   "publisher": {
     "name": "Partik",
     "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEJD/cinhCzW14VYK2zJniS5mRJWs6eNRILAYUS1QLk08rOoylAlwg7iZfHgJivHUTpWSVqHIxn6E/8js8paixnA=="
   },
   "files": {
     "pc": {
-      "version": "2.6.3",
-      "name": "Partik-PC-2.6.3.zip",
-      "size": 35371828,
-      "sha256": "b79eca4f166d8d20a2344d17cfca259073723ab42278dfec3b6205283e8d941d",
-      "url": "https://api.github.com/repos/ezhevichka338/partik-plugins/releases/assets/801050839"
+      "version": "2.6.5",
+      "name": "Partik-PC-2.6.5.zip",
+      "size": 35371844,
+      "sha256": "582bb25029c8b2854a04e6d173d340b5b487ce47a7942eaa1e891881df2791ca",
+      "url": "https://api.github.com/repos/ezhevichka338/partik-plugins/releases/assets/801063918"
     },
     "android": {
       "version": "2.1.17",
@@ -29,5 +29,5 @@
       "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-TV-2.1.17.apk"
     }
   },
-  "signature": "UfM8azxXoYKDLUkHm1+R5/hJ73/NLPt0FlRuNz6LjtfGwINsdWws12wVjhqFDx6V8cS84bwq+2Z6JCBh8dFZzw=="
+  "signature": "WSf83goflnmybmLNDXroJhUeomsl000yJpQM4LqctuO7/9kCz2kfQmUyx6N5KwQy/B4qb2G6Yls+dj84Ih5ytg=="
 }
