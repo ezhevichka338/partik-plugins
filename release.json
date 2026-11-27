@@ -1,18 +1,18 @@
 {
   "version": "2.1.2",
-  "publishedAt": "2026-11-27T16:44:32.974Z",
-  "notes": "Интернет-доступ через Cloudflare и ПИН-код на подключение.",
+  "publishedAt": "2026-11-27T16:47:59.965Z",
+  "notes": "Cloudflare-доступ с ПИН-кодом: ссылка для мобильного интернета, проверка кода на хосте.",
   "publisher": {
     "name": "Partik",
     "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEJD/cinhCzW14VYK2zJniS5mRJWs6eNRILAYUS1QLk08rOoylAlwg7iZfHgJivHUTpWSVqHIxn6E/8js8paixnA=="
   },
   "files": {
     "pc": {
-      "version": "2.6.12",
-      "name": "Partik-PC-2.6.12.zip",
-      "size": 54232259,
-      "sha256": "68a5418afe333d5ebcd3aeb446e2873d5008d7fff08098ecf9b0e9de2f37a682",
-      "url": "https://api.github.com/repos/ezhevichka338/partik-plugins/releases/assets/801261708"
+      "version": "2.6.13",
+      "name": "Partik-PC-2.6.13.zip",
+      "size": 54232392,
+      "sha256": "d9a8c96d1969687ea5775cf95be195e401be06839ab32182bf17e19c034423e8",
+      "url": "https://api.github.com/repos/ezhevichka338/partik-plugins/releases/assets/801273230"
     },
     "android": {
       "version": "2.1.22",
@@ -29,5 +29,5 @@
       "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-TV-2.1.22.apk"
     }
   },
-  "signature": "5j3ksAnZKBou1S+MGUxTxV0v21NcgjvjGQbb0oj7f52E1Gx/ZF0cKE0k+K2sM+sEfIemN1wtbLM3pJvu1XLeEw=="
+  "signature": "QIK16y6V68NIsaIBdrlLjwniy/r3BgkqmhxkqD8WnMyXksC3KXwdvFgH2t0+cTDmNwECeIc9aLBSaG4N37Cx7g=="
 }
