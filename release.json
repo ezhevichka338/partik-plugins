@@ -1,18 +1,18 @@
 {
   "version": "2.1.2",
-  "publishedAt": "2026-11-27T12:59:44.076Z",
-  "notes": "Плагин 2.0: сам определяет устройство, предлагает направления и роли. Отдельные обновления для ПК и телефона.",
+  "publishedAt": "2026-11-27T13:00:58.569Z",
+  "notes": "Плагин 2.0: автоопределение устройства, направления и роли. ПК-архив теперь в GitHub Releases.",
   "publisher": {
     "name": "Partik",
     "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEJD/cinhCzW14VYK2zJniS5mRJWs6eNRILAYUS1QLk08rOoylAlwg7iZfHgJivHUTpWSVqHIxn6E/8js8paixnA=="
   },
   "files": {
     "pc": {
-      "version": "2.4.4",
-      "name": "Partik-PC-2.4.4.zip",
-      "size": 35368601,
-      "sha256": "93957bdbd83c6280011ce8c4fb6a3546d2832439d4e875845da11bc1ee68f63f",
-      "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-PC-2.4.4.zip"
+      "version": "2.4.5",
+      "name": "Partik-PC-2.4.5.zip",
+      "size": 35368649,
+      "sha256": "3de74f740e60dc4fed3076afe721782087114f7537b6a1befc0ea427d8caeb03",
+      "url": "https://api.github.com/repos/ezhevichka338/partik-plugins/releases/assets/800514969"
     },
     "android": {
       "version": "2.1.5",
@@ -29,5 +29,5 @@
       "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-TV-2.1.5.apk"
     }
   },
-  "signature": "Dy38dnvvZpLWzjGCTjGYMwtMgC9mnOrIN9a9fOAzYTRTS8Ne2KMhicnTm9VYj/tX1UCIwFlTzYE4QRCWty3ZxA=="
+  "signature": "SGsTI03Bx+daIbICG6TVhphhVm+PQAxn/CbrAHuArOCMjzvm/X5R+JMaf4y1Jbzt915/unWYL61GuMbcuJTbrw=="
 }
