@@ -12,7 +12,7 @@
       "name": "Partik-PC-2.4.8.zip",
       "size": 35369242,
       "sha256": "a8d0dd3cd426757dd0fd4211018b6ab528777f72053889880bf8df9f3e7caa97",
-      "url": "https://api.github.com/repos/ezhevichka338/partik-plugins/releases/assets/800836530"
+      "url": "https://api.github.com/repos/ezhevichka338/partik-plugins/releases/assets/800858774"
     },
     "android": {
       "version": "2.1.6",
@@ -29,5 +29,5 @@
       "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-TV-2.1.6.apk"
     }
   },
-  "signature": "uedY2br2LR18xV/BVxwJOTrZ5gp4REUCgL21OHFLNgxBvBP9O/Zyh5RzvbSNl16vk8lPPrOWZ6LtHH1BqYiKcw=="
+  "signature": "mEUQhz2r6hv/OD+QIuM1gCpmbbzP2fVgTMObKpQzYCkc2ds5sJgg1WtrJJUjBqgaJboLXrmlwvHfP+WDoAiK0Q=="
 }
