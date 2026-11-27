@@ -1,33 +1,33 @@
 {
   "version": "2.1.2",
-  "publishedAt": "2026-11-27T14:52:50.596Z",
-  "notes": "Права плагина и мобильная форма: подключение с телефона к ПК.",
+  "publishedAt": "2026-11-27T14:55:17.039Z",
+  "notes": "Телефон → ПК работает: права плагина, мобильная форма и точные координаты касания.",
   "publisher": {
     "name": "Partik",
     "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEJD/cinhCzW14VYK2zJniS5mRJWs6eNRILAYUS1QLk08rOoylAlwg7iZfHgJivHUTpWSVqHIxn6E/8js8paixnA=="
   },
   "files": {
     "pc": {
-      "version": "2.4.9",
-      "name": "Partik-PC-2.4.9.zip",
-      "size": 35369401,
-      "sha256": "d05db2bdcdefba6e56d443837085bc9cae05691c9080c2a01b5a4e7476bd1309",
-      "url": "https://api.github.com/repos/ezhevichka338/partik-plugins/releases/assets/800890542"
+      "version": "2.5.0",
+      "name": "Partik-PC-2.5.0.zip",
+      "size": 35369450,
+      "sha256": "4b2aed9a107fa55180ffc9a49df76d58ec4ea96ebd25384c34fb6d38c31de329",
+      "url": "https://api.github.com/repos/ezhevichka338/partik-plugins/releases/assets/800899226"
     },
     "android": {
-      "version": "2.1.10",
-      "name": "Partik-Phone-2.1.10.apk",
+      "version": "2.1.11",
+      "name": "Partik-Phone-2.1.11.apk",
       "size": 107946,
       "sha256": "7dde532e0431808bc2aeda9a7634b0a1c7956be26a1281b377f5d129f4c9f628",
-      "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-Phone-2.1.10.apk"
+      "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-Phone-2.1.11.apk"
     },
     "tv": {
-      "version": "2.1.10",
-      "name": "Partik-TV-2.1.10.apk",
+      "version": "2.1.11",
+      "name": "Partik-TV-2.1.11.apk",
       "size": 107947,
       "sha256": "2d7431a694c4dc1bcff59763dc319909a06ebb7526c593ae2a1226bfa9fe4a90",
-      "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-TV-2.1.10.apk"
+      "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-TV-2.1.11.apk"
     }
   },
-  "signature": "hZ/waAQaoh+a/6K3iTmc4yxLlyZRJdXtsMgGI8ULzbskg44a1ZpbyU4jf60K2ujUQV8f4q39sHNlHBRrogMR8A=="
+  "signature": "0DBJJMijeyRkgKS+zFaLBimi5UtbCZ6sOPBHjDcMNvaM8zhA+Jp3qogE1RvCpjUnCf05RHDZa5NrbQbQ52Gu3w=="
 }
