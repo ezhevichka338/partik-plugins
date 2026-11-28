@@ -1,18 +1,18 @@
 {
   "version": "2.1.2",
-  "publishedAt": "2026-11-28T11:11:15.358Z",
-  "notes": "Туннель: клиент ждёт до 100 секунд вместо 10, чтобы показать реальную причину.",
+  "publishedAt": "2026-11-28T11:12:03.133Z",
+  "notes": "Туннель: мёртвая ссылка не выдаётся как рабочая.",
   "publisher": {
     "name": "Partik",
     "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEJD/cinhCzW14VYK2zJniS5mRJWs6eNRILAYUS1QLk08rOoylAlwg7iZfHgJivHUTpWSVqHIxn6E/8js8paixnA=="
   },
   "files": {
     "pc": {
-      "version": "2.6.23",
-      "name": "Partik-PC-2.6.23.zip",
-      "size": 54934860,
-      "sha256": "e43946b4f6435efc5dc5b58ce8162dbd9a22437f5c616bc71a718ae18e431ffa",
-      "url": "https://api.github.com/repos/ezhevichka338/partik-plugins/releases/assets/804271288"
+      "version": "2.6.24",
+      "name": "Partik-PC-2.6.24.zip",
+      "size": 54934937,
+      "sha256": "a5914b724133fcd465a6e334a61252348f5a58f2361e59aed54ad6d1c061e132",
+      "url": "https://api.github.com/repos/ezhevichka338/partik-plugins/releases/assets/804273504"
     },
     "android": {
       "version": "2.1.31",
@@ -29,5 +29,5 @@
       "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-TV-2.1.31.apk"
     }
   },
-  "signature": "DEWYFEWiBetAEjKIDdyNdvjcLaYdszTR3PoPvdjRHA0mPBnL2jpzEgvHr0wbTmtlDXmKHkFCBa4Kb8x4TBkZTQ=="
+  "signature": "jbRE5UtcixVCnkwKQm6WIzRJXckg8izb+rI87kZZILRphrATRF7TROGk0CjHPrh9PCRo5U1581tXQSKzLht/QQ=="
 }
