@@ -1,18 +1,18 @@
 {
   "version": "2.1.2",
-  "publishedAt": "2026-11-28T10:33:59.834Z",
-  "notes": "Поиск устройств рядом в локальной сети и подключение в один тап.",
+  "publishedAt": "2026-11-28T10:37:12.552Z",
+  "notes": "Рядом: своё устройство больше не попадает в список найденных.",
   "publisher": {
     "name": "Partik",
     "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEJD/cinhCzW14VYK2zJniS5mRJWs6eNRILAYUS1QLk08rOoylAlwg7iZfHgJivHUTpWSVqHIxn6E/8js8paixnA=="
   },
   "files": {
     "pc": {
-      "version": "2.6.20",
-      "name": "Partik-PC-2.6.20.zip",
-      "size": 54236428,
-      "sha256": "73b588d1db086987678d59d6d3da288f7ba02dca90cd5271dbd5f26eb9cfa34e",
-      "url": "https://api.github.com/repos/ezhevichka338/partik-plugins/releases/assets/804175039"
+      "version": "2.6.21",
+      "name": "Partik-PC-2.6.21.zip",
+      "size": 54236469,
+      "sha256": "d0c99f77cf81327b7f1de01144dd93a8f507e092d81312a4f8ed4052e0805817",
+      "url": "https://api.github.com/repos/ezhevichka338/partik-plugins/releases/assets/804183136"
     },
     "android": {
       "version": "2.1.30",
@@ -29,5 +29,5 @@
       "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-TV-2.1.30.apk"
     }
   },
-  "signature": "DNjtPA3bCl8jhDOk9CunncUL9Im5SRkfNJef5er9MFvQM9StA0QFZ1czd3yilXqPlhYGQureB0S46I4Tkq8rjg=="
+  "signature": "+q5gLGCszSkPYhJ6B9Xl4lYm/Epz27ufa/yHA1tKjZFkS/o94EfoWzmAjKParFmUGU48E2yb20kTjEWYqgQNxA=="
 }
