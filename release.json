@@ -1,33 +1,33 @@
 {
   "version": "2.1.2",
-  "publishedAt": "2026-11-28T15:44:01.608Z",
-  "notes": "Кнопка гаснет сразу при нажатии и не даёт открыть второй туннель.",
+  "publishedAt": "2026-11-29T10:33:53.528Z",
+  "notes": "Плагины открываются отдельными окнами: можно держать несколько одновременно.",
   "publisher": {
     "name": "Partik",
     "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEJD/cinhCzW14VYK2zJniS5mRJWs6eNRILAYUS1QLk08rOoylAlwg7iZfHgJivHUTpWSVqHIxn6E/8js8paixnA=="
   },
   "files": {
     "pc": {
-      "version": "2.6.29",
-      "name": "Partik-PC-2.6.29.zip",
-      "size": 54937194,
-      "sha256": "2cefc6e87d8032bc627b0ae34fb364e52b99cfaddafb145d8d8c625746c87395",
-      "url": "https://api.github.com/repos/ezhevichka338/partik-plugins/releases/assets/805080467"
+      "version": "2.6.30",
+      "name": "Partik-PC-2.6.30.zip",
+      "size": 54921843,
+      "sha256": "8b0c57480bd0993f6d55b95f30403f8132d3858ea9da040aaaef552ad70a7448",
+      "url": "https://api.github.com/repos/ezhevichka338/partik-plugins/releases/assets/807996642"
     },
     "android": {
-      "version": "2.1.36",
-      "name": "Partik-Phone-2.1.36.apk",
-      "size": 116139,
-      "sha256": "8b1b126604bcafe6d808096d8c21237c28b15f892deaed1fb90d443edb8c4985",
-      "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-Phone-2.1.36.apk"
+      "version": "2.1.37",
+      "name": "Partik-Phone-2.1.37.apk",
+      "size": 116136,
+      "sha256": "0ed00a7854a9fd9199deb2313ed49db350ddc0a68c7102dc9f9e9b598961c3ab",
+      "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-Phone-2.1.37.apk"
     },
     "tv": {
-      "version": "2.1.36",
-      "name": "Partik-TV-2.1.36.apk",
+      "version": "2.1.37",
+      "name": "Partik-TV-2.1.37.apk",
       "size": 116137,
-      "sha256": "cce8aca3d836773ebe09ee5902a7d60ce2bb53e89f54212bd6186022c1c42c85",
-      "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-TV-2.1.36.apk"
+      "sha256": "9fcc43d0da14823648780b4515a31a0b7494cf36d7282adbbd3e5b6159f438ba",
+      "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-TV-2.1.37.apk"
     }
   },
-  "signature": "h8BaeJshClbV6izV/Nmr9BLTlE+uSf6Li0I3iaZWT3gl9Sh795yEBC+mJxMruDBpxrojiIlKgQfAOVYISsUoVg=="
+  "signature": "gnQm82Y/irqTKwT6aKiVMFRMIENmc37iBFZpOpEtoEi7v22svV+vvqnuHkoV2EUX3hzxUM/tt6CygGOUGpKT3w=="
 }
