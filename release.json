@@ -1,33 +1,33 @@
 {
   "version": "2.1.2",
-  "publishedAt": "2026-11-30T15:25:16.587Z",
-  "notes": "Пустая версия для проверки уведомления об обновлении.",
+  "publishedAt": "2026-11-30T15:28:03.236Z",
+  "notes": "Ещё одна пустая версия для проверки обновления.",
   "publisher": {
     "name": "Partik",
     "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEJD/cinhCzW14VYK2zJniS5mRJWs6eNRILAYUS1QLk08rOoylAlwg7iZfHgJivHUTpWSVqHIxn6E/8js8paixnA=="
   },
   "files": {
     "pc": {
-      "version": "2.6.46",
-      "name": "Partik-PC-2.6.46.zip",
+      "version": "2.6.47",
+      "name": "Partik-PC-2.6.47.zip",
       "size": 55134933,
-      "sha256": "9d6c7f413c87460a06a6e8e925f3d7711e3065c296888b1f29fbc52a9d784b0d",
-      "url": "https://api.github.com/repos/ezhevichka338/partik-plugins/releases/assets/813251350"
+      "sha256": "21cc07de09eb156b2f6ca516ebf5f12e976ab71955f6f88e0bd72beb3ec41a4d",
+      "url": "https://api.github.com/repos/ezhevichka338/partik-plugins/releases/assets/813263657"
     },
     "android": {
-      "version": "2.1.53",
-      "name": "Partik-Phone-2.1.53.apk",
+      "version": "2.1.54",
+      "name": "Partik-Phone-2.1.54.apk",
       "size": 222632,
-      "sha256": "51251a2eac0ea6f3dc99d8b8af43fbacc26a99475214c8458cb9c32759964703",
-      "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-Phone-2.1.53.apk"
+      "sha256": "55aef86aa21f18348644ec3281ecf561e9252f1b1dcf604cfced3f79cfa893a6",
+      "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-Phone-2.1.54.apk"
     },
     "tv": {
-      "version": "2.1.53",
-      "name": "Partik-TV-2.1.53.apk",
+      "version": "2.1.54",
+      "name": "Partik-TV-2.1.54.apk",
       "size": 222633,
-      "sha256": "47c2062aa47465d9d831cc77d661108ea10735b6884a7a5b44da97f9d9940678",
-      "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-TV-2.1.53.apk"
+      "sha256": "111b4b60e411c6dbe9e501a015aa4e5dd8b4139ecc7a81a527e4485f7664d30b",
+      "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-TV-2.1.54.apk"
     }
   },
-  "signature": "At/qhg4cZ3DJMNhGVTahUdc2a730S/wJ9yRF5D+0+McBvjxgmTY6ATg0w6zmOp4e4oz1NC0evZTmQ1o4rtdHwQ=="
+  "signature": "0a0YlWhAkqXQIW6I8OneGY4fMiYcNPjBcw1FkokJCSQrSMiT99yT/QTWI+UENCJ9mV+NWoKG8jxC2qqb3n1Z3Q=="
 }
