@@ -1,18 +1,18 @@
 {
   "version": "2.1.2",
-  "publishedAt": "2026-12-03T14:29:02.773Z",
-  "notes": "Кнопка прикрепления файла в чате.",
+  "publishedAt": "2026-12-03T14:32:12.153Z",
+  "notes": "Зеркало: кнопка «Открыть доп. экраном».",
   "publisher": {
     "name": "Partik",
     "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEJD/cinhCzW14VYK2zJniS5mRJWs6eNRILAYUS1QLk08rOoylAlwg7iZfHgJivHUTpWSVqHIxn6E/8js8paixnA=="
   },
   "files": {
     "pc": {
-      "version": "2.6.64",
-      "name": "Partik-PC-2.6.64.zip",
-      "size": 55147289,
-      "sha256": "d9e17b608c3e87fb6725d18e24b8b82fabb31a1d2375c23b957d9c3f9438bb67",
-      "url": "https://api.github.com/repos/ezhevichka338/partik-plugins/releases/assets/827555544"
+      "version": "2.6.65",
+      "name": "Partik-PC-2.6.65.zip",
+      "size": 55147483,
+      "sha256": "12540ebd2d98643f556e212a8d3ca41ff9af57018d8c5f1317bb94a627c54636",
+      "url": "https://api.github.com/repos/ezhevichka338/partik-plugins/releases/assets/827567126"
     },
     "android": {
       "version": "2.1.69",
@@ -29,5 +29,5 @@
       "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-TV-2.1.69.apk"
     }
   },
-  "signature": "6o1LEBmAcmAVquBlSrAozQjyv8i+NuSRJN+ulZ+k4hifhIhBpKb1zL0axs1GZZP73odC4G/d8mKgUiD5ESk25w=="
+  "signature": "ynhkmyqDR5F9mfUxngurdD6pyhlNNrDkkdXaQ+Rnt8hROgSc7E8XQppgfzKtRldUZoMzKb03H+BRongYq28Ohg=="
 }
