@@ -1,7 +1,7 @@
 {
   "version": "2.6.68",
-  "publishedAt": "2026-12-03T19:43:01.920Z",
-  "notes": "Плашка обновления в шапке, прокрутка магазина и плагинов, установка обновлений на телефоне, адаптивная иконка",
+  "publishedAt": "2026-12-03T19:49:01.635Z",
+  "notes": "Плашка обновления в шапке, прокрутка магазина, установка обновлений, адаптивная иконка",
   "publisher": {
     "name": "Partik",
     "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEJD/cinhCzW14VYK2zJniS5mRJWs6eNRILAYUS1QLk08rOoylAlwg7iZfHgJivHUTpWSVqHIxn6E/8js8paixnA=="
@@ -22,5 +22,5 @@
       "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-TV-2.1.74.apk"
     }
   },
-  "signature": "aHM/mAGKQFx1+YI7DDv1VZWlhlh2IaGQVEc7vLxCmImlCO4GBG8d/EPdpP46EwXO877h9n39LdXAulWcNCAMxg=="
+  "signature": "A8IdjJvX/4Lh5/YW/tgH5Uj17Tjz4QcxlOw6lOgQ29Z7S7Q93gtR1O5AEbe/mKyr/HZa1zkvzu1/n60RnPM5SA=="
 }
