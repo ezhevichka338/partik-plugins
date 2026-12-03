@@ -1,26 +1,26 @@
 {
-  "version": "2.6.67",
-  "publishedAt": "2026-12-03T19:25:24.343Z",
-  "notes": "Плавное зеркало H.264, чат как мессенджер, подключение по QR и камерой",
+  "version": "2.6.68",
+  "publishedAt": "2026-12-03T19:43:01.920Z",
+  "notes": "Плашка обновления в шапке, прокрутка магазина и плагинов, установка обновлений на телефоне, адаптивная иконка",
   "publisher": {
     "name": "Partik",
     "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEJD/cinhCzW14VYK2zJniS5mRJWs6eNRILAYUS1QLk08rOoylAlwg7iZfHgJivHUTpWSVqHIxn6E/8js8paixnA=="
   },
   "files": {
     "android": {
-      "version": "2.1.73",
-      "name": "Partik-Phone-2.1.73.apk",
-      "size": 247413,
-      "sha256": "fdb44a938ecffe843b20a69ac5f3ade71ab545ea55b55c7c02fc2cfc87df44aa",
-      "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-Phone-2.1.73.apk"
+      "version": "2.1.74",
+      "name": "Partik-Phone-2.1.74.apk",
+      "size": 346377,
+      "sha256": "e0abe741fbfa8ae38acdb320a63450f1d885d381389114442ad34d5b57340ae6",
+      "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-Phone-2.1.74.apk"
     },
     "tv": {
-      "version": "2.1.73",
-      "name": "Partik-TV-2.1.73.apk",
-      "size": 247412,
-      "sha256": "654cfab8bb30ebf84954b354f64bd5e81fb36dd6282aaf814cb6962ea1988a86",
-      "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-TV-2.1.73.apk"
+      "version": "2.1.74",
+      "name": "Partik-TV-2.1.74.apk",
+      "size": 346377,
+      "sha256": "eb36e0ea59d2ed64e8fc19119134a7cd257f79a580f1ec44398da1c648990140",
+      "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-TV-2.1.74.apk"
     }
   },
-  "signature": "SrKNC+k+90XxwPcPOXEwHk2D3a3zJ+tp5KMxiisOIu0aEmdrD8yvS/jLSFCN97ReynLOeIYWniSHbzjYDfs20g=="
+  "signature": "aHM/mAGKQFx1+YI7DDv1VZWlhlh2IaGQVEc7vLxCmImlCO4GBG8d/EPdpP46EwXO877h9n39LdXAulWcNCAMxg=="
 }
