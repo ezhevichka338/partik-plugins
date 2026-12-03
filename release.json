@@ -1,33 +1,26 @@
 {
-  "version": "2.1.2",
-  "publishedAt": "2026-12-03T14:32:12.153Z",
-  "notes": "Зеркало: кнопка «Открыть доп. экраном».",
+  "version": "2.6.67",
+  "publishedAt": "2026-12-03T19:25:24.343Z",
+  "notes": "Плавное зеркало H.264, чат как мессенджер, подключение по QR и камерой",
   "publisher": {
     "name": "Partik",
     "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEJD/cinhCzW14VYK2zJniS5mRJWs6eNRILAYUS1QLk08rOoylAlwg7iZfHgJivHUTpWSVqHIxn6E/8js8paixnA=="
   },
   "files": {
-    "pc": {
-      "version": "2.6.65",
-      "name": "Partik-PC-2.6.65.zip",
-      "size": 55147483,
-      "sha256": "12540ebd2d98643f556e212a8d3ca41ff9af57018d8c5f1317bb94a627c54636",
-      "url": "https://api.github.com/repos/ezhevichka338/partik-plugins/releases/assets/827567126"
-    },
     "android": {
-      "version": "2.1.69",
-      "name": "Partik-Phone-2.1.69.apk",
-      "size": 226731,
-      "sha256": "4bd897432ca9150dc26e956a691df7d153edf9551f23b28551a43ec0bb875a7d",
-      "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-Phone-2.1.69.apk"
+      "version": "2.1.73",
+      "name": "Partik-Phone-2.1.73.apk",
+      "size": 247413,
+      "sha256": "fdb44a938ecffe843b20a69ac5f3ade71ab545ea55b55c7c02fc2cfc87df44aa",
+      "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-Phone-2.1.73.apk"
     },
     "tv": {
-      "version": "2.1.69",
-      "name": "Partik-TV-2.1.69.apk",
-      "size": 226728,
-      "sha256": "2926dbcd34e4dca35ad47d09392e4ab28b6f4e9db3498742bef0c3d133a14b95",
-      "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-TV-2.1.69.apk"
+      "version": "2.1.73",
+      "name": "Partik-TV-2.1.73.apk",
+      "size": 247412,
+      "sha256": "654cfab8bb30ebf84954b354f64bd5e81fb36dd6282aaf814cb6962ea1988a86",
+      "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-TV-2.1.73.apk"
     }
   },
-  "signature": "ynhkmyqDR5F9mfUxngurdD6pyhlNNrDkkdXaQ+Rnt8hROgSc7E8XQppgfzKtRldUZoMzKb03H+BRongYq28Ohg=="
+  "signature": "SrKNC+k+90XxwPcPOXEwHk2D3a3zJ+tp5KMxiisOIu0aEmdrD8yvS/jLSFCN97ReynLOeIYWniSHbzjYDfs20g=="
 }
