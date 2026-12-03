@@ -1,33 +1,33 @@
 {
   "version": "2.1.2",
-  "publishedAt": "2026-12-03T14:14:46.747Z",
-  "notes": "Чат ПК ↔ телефон: локальная сеть на телефоне, двусторонний обмен.",
+  "publishedAt": "2026-12-03T14:20:32.781Z",
+  "notes": "Файлы в чате: приём на ПК и телефоне.",
   "publisher": {
     "name": "Partik",
     "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEJD/cinhCzW14VYK2zJniS5mRJWs6eNRILAYUS1QLk08rOoylAlwg7iZfHgJivHUTpWSVqHIxn6E/8js8paixnA=="
   },
   "files": {
     "pc": {
-      "version": "2.6.62",
-      "name": "Partik-PC-2.6.62.zip",
-      "size": 55146649,
-      "sha256": "308b638ccefb8d66079b18ddd8f0629e19ae8d92f306c47fde55ae8111834d86",
-      "url": "https://api.github.com/repos/ezhevichka338/partik-plugins/releases/assets/827497998"
+      "version": "2.6.63",
+      "name": "Partik-PC-2.6.63.zip",
+      "size": 55146939,
+      "sha256": "a2eb8b74c487abb4905ab47436f34556d1b6920c40b86a8bedec3c3720221c98",
+      "url": "https://api.github.com/repos/ezhevichka338/partik-plugins/releases/assets/827522628"
     },
     "android": {
       "version": "2.1.69",
       "name": "Partik-Phone-2.1.69.apk",
       "size": 226731,
-      "sha256": "23574223f5d7cd4dab81282d6d540162e591e89b87d2328059ed9e3c69e44772",
+      "sha256": "4bd897432ca9150dc26e956a691df7d153edf9551f23b28551a43ec0bb875a7d",
       "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-Phone-2.1.69.apk"
     },
     "tv": {
       "version": "2.1.69",
       "name": "Partik-TV-2.1.69.apk",
       "size": 226728,
-      "sha256": "8e9fea5ca72c3016eb47caca783b2f423a2dd3ee6da27e0a16cb10a9683189c5",
+      "sha256": "2926dbcd34e4dca35ad47d09392e4ab28b6f4e9db3498742bef0c3d133a14b95",
       "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-TV-2.1.69.apk"
     }
   },
-  "signature": "LEcwPkZD3XyeWjqZlFLCy/kjScIKEafkWWWQL7wJ0QMtt7TRO42FV8Llb7cAQUKF3FA3t8JXjE6ewEXnhtwCUA=="
+  "signature": "m8JaDDMXs4L5f9qpdnr5lJu1QJf507nGQoDpeLZWPAAMG6yr/vH4yVCU+pVKEeORjVIU9DbDzdtf9Mi/fjsijg=="
 }
