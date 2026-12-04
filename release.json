@@ -1,6 +1,6 @@
 {
   "version": "2.6.69",
-  "publishedAt": "2026-12-04T14:44:46.955Z",
+  "publishedAt": "2026-12-04T14:46:58.643Z",
   "notes": "Чат с отдельными переписками по устройствам, переключение устройств, минималистичный интерфейс, меню без прыжков",
   "publisher": {
     "name": "Partik",
@@ -11,16 +11,16 @@
       "version": "2.1.75",
       "name": "Partik-Phone-2.1.75.apk",
       "size": 346376,
-      "sha256": "1ce80fe4a49ccf4553903d8023742561e26abf9e94cb218b44b4821838e0ac4b",
+      "sha256": "dad8cb6b08530ab814891c288a8b70c8489168fcc83d1265286f25499df0a4cf",
       "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-Phone-2.1.75.apk"
     },
     "tv": {
       "version": "2.1.75",
       "name": "Partik-TV-2.1.75.apk",
       "size": 346375,
-      "sha256": "a02b0cb837367b79b32fdfe6af9354978217530646cb51805a60ced94d18bd06",
+      "sha256": "e1e5579639cacd90deda57a6012af64e78d361d14b2778493e499cc40ae8a417",
       "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-TV-2.1.75.apk"
     }
   },
-  "signature": "BDUFD2p8WbMJ8qoENjnFbXhyJbIvE10C6xJzyrJpx3pUfijCYFL6Za2JlAvqqVM4A+++1fjdbtLGrjzLX89u/Q=="
+  "signature": "0Pl/X4eQbdBbjQQ6qyK3aJ74SehSrv2B4QNUZ+LE56UY9BAzSwlC4ACtvkDPjKlDXp4BX8zepIHCKwktL0tMwA=="
 }
