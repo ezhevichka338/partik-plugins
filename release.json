@@ -1,26 +1,26 @@
 {
-  "version": "2.6.68",
-  "publishedAt": "2026-12-03T19:49:01.635Z",
-  "notes": "Плашка обновления в шапке, прокрутка магазина, установка обновлений, адаптивная иконка",
+  "version": "2.6.69",
+  "publishedAt": "2026-12-04T14:44:46.955Z",
+  "notes": "Чат с отдельными переписками по устройствам, переключение устройств, минималистичный интерфейс, меню без прыжков",
   "publisher": {
     "name": "Partik",
     "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEJD/cinhCzW14VYK2zJniS5mRJWs6eNRILAYUS1QLk08rOoylAlwg7iZfHgJivHUTpWSVqHIxn6E/8js8paixnA=="
   },
   "files": {
     "android": {
-      "version": "2.1.74",
-      "name": "Partik-Phone-2.1.74.apk",
-      "size": 346377,
-      "sha256": "e0abe741fbfa8ae38acdb320a63450f1d885d381389114442ad34d5b57340ae6",
-      "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-Phone-2.1.74.apk"
+      "version": "2.1.75",
+      "name": "Partik-Phone-2.1.75.apk",
+      "size": 346376,
+      "sha256": "1ce80fe4a49ccf4553903d8023742561e26abf9e94cb218b44b4821838e0ac4b",
+      "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-Phone-2.1.75.apk"
     },
     "tv": {
-      "version": "2.1.74",
-      "name": "Partik-TV-2.1.74.apk",
-      "size": 346377,
-      "sha256": "eb36e0ea59d2ed64e8fc19119134a7cd257f79a580f1ec44398da1c648990140",
-      "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-TV-2.1.74.apk"
+      "version": "2.1.75",
+      "name": "Partik-TV-2.1.75.apk",
+      "size": 346375,
+      "sha256": "a02b0cb837367b79b32fdfe6af9354978217530646cb51805a60ced94d18bd06",
+      "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-TV-2.1.75.apk"
     }
   },
-  "signature": "A8IdjJvX/4Lh5/YW/tgH5Uj17Tjz4QcxlOw6lOgQ29Z7S7Q93gtR1O5AEbe/mKyr/HZa1zkvzu1/n60RnPM5SA=="
+  "signature": "BDUFD2p8WbMJ8qoENjnFbXhyJbIvE10C6xJzyrJpx3pUfijCYFL6Za2JlAvqqVM4A+++1fjdbtLGrjzLX89u/Q=="
 }
