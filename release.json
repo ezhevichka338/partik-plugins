@@ -1,26 +1,26 @@
 {
-  "version": "2.6.71",
-  "publishedAt": "2026-12-11T13:30:55.074Z",
-  "notes": "Удалённый экран: поток кадров вместо опроса, задержка ~35 мс, автопереподключение",
+  "version": "2.6.72",
+  "publishedAt": "2026-12-11T13:35:59.803Z",
+  "notes": "Удалённый экран: жесты и колесо по защищённому каналу, подключение по QR с камеры",
   "publisher": {
     "name": "Partik",
     "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEJD/cinhCzW14VYK2zJniS5mRJWs6eNRILAYUS1QLk08rOoylAlwg7iZfHgJivHUTpWSVqHIxn6E/8js8paixnA=="
   },
   "files": {
     "android": {
-      "version": "2.1.77",
-      "name": "Partik-Phone-2.1.77.apk",
+      "version": "2.1.78",
+      "name": "Partik-Phone-2.1.78.apk",
       "size": 350470,
-      "sha256": "3fff0f4e7c0376520548088b2086aa907bc94b09d4014c8959340ade38f4a456",
-      "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-Phone-2.1.77.apk"
+      "sha256": "60383756a328e2d9e6118a7f888f94c0960d28207b767f4321a245e6d52f47cb",
+      "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-Phone-2.1.78.apk"
     },
     "tv": {
-      "version": "2.1.77",
-      "name": "Partik-TV-2.1.77.apk",
+      "version": "2.1.78",
+      "name": "Partik-TV-2.1.78.apk",
       "size": 350473,
-      "sha256": "c45c1171214f4b1db6298e763eeb5f2da0e46f84050b274dc5fe4a6cd2abda9b",
-      "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-TV-2.1.77.apk"
+      "sha256": "60c39d1f1082ef9483c8888d55a920c3e9377656fd7120c813a0bc8a197e1f1e",
+      "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-TV-2.1.78.apk"
     }
   },
-  "signature": "hxlSt/653jZUw+Zc8p6JpzKvJdIvKUb7Eriq9NaZBhIHYN4+mHlOwK9hXKAWZ5en7/MX1uaklXNYZoKKrNZl0A=="
+  "signature": "bDXHUGpv1MfgySmgeTqWEZL4eaaW/XZeMWBYZX9CnXo8pdyvAekrPaQzvgF1SsB7DhVBqPbTLmoqoP29gcQXWg=="
 }
