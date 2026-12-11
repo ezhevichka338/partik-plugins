@@ -1,26 +1,26 @@
 {
-  "version": "2.6.69",
-  "publishedAt": "2026-12-04T14:46:58.643Z",
-  "notes": "Чат с отдельными переписками по устройствам, переключение устройств, минималистичный интерфейс, меню без прыжков",
+  "version": "2.6.70",
+  "publishedAt": "2026-12-11T13:20:20.087Z",
+  "notes": "Удалённый экран: постоянное соединение, бинарные кадры, пропуск неизменного экрана, счётчик качества",
   "publisher": {
     "name": "Partik",
     "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEJD/cinhCzW14VYK2zJniS5mRJWs6eNRILAYUS1QLk08rOoylAlwg7iZfHgJivHUTpWSVqHIxn6E/8js8paixnA=="
   },
   "files": {
     "android": {
-      "version": "2.1.75",
-      "name": "Partik-Phone-2.1.75.apk",
-      "size": 346376,
-      "sha256": "dad8cb6b08530ab814891c288a8b70c8489168fcc83d1265286f25499df0a4cf",
-      "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-Phone-2.1.75.apk"
+      "version": "2.1.76",
+      "name": "Partik-Phone-2.1.76.apk",
+      "size": 350470,
+      "sha256": "6e48bfb12101abd0a23beb25d489349b7e38f895c6026563ac833d0af8f83df8",
+      "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-Phone-2.1.76.apk"
     },
     "tv": {
-      "version": "2.1.75",
-      "name": "Partik-TV-2.1.75.apk",
-      "size": 346375,
-      "sha256": "e1e5579639cacd90deda57a6012af64e78d361d14b2778493e499cc40ae8a417",
-      "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-TV-2.1.75.apk"
+      "version": "2.1.76",
+      "name": "Partik-TV-2.1.76.apk",
+      "size": 350473,
+      "sha256": "e4af947f3ebb0db23ed482a9fd7ac35b48e23096b7769a347c262a666eecd1fa",
+      "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-TV-2.1.76.apk"
     }
   },
-  "signature": "0Pl/X4eQbdBbjQQ6qyK3aJ74SehSrv2B4QNUZ+LE56UY9BAzSwlC4ACtvkDPjKlDXp4BX8zepIHCKwktL0tMwA=="
+  "signature": "gGIWT6CrUghHA9rOoKqFaYH3AYYEWArwsUdl3t62QrDF6ulPLzMi1mR3JaYlMdaFpPI8shXlanU/U0iuJjKGww=="
 }
