@@ -1,26 +1,26 @@
 {
-  "version": "2.6.75",
-  "publishedAt": "2026-12-11T14:26:52.680Z",
-  "notes": "Удалённый экран: звук с ПК (PCM 48 кГц, WebAudio)",
+  "version": "2.6.77",
+  "publishedAt": "2026-12-12T22:45:48.098Z",
+  "notes": "Удалённый экран: единый код подключения с подписью, автовыбор канала (Wi-Fi/Radmin/IPv6/интернет), гонка адресов",
   "publisher": {
     "name": "Partik",
     "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEJD/cinhCzW14VYK2zJniS5mRJWs6eNRILAYUS1QLk08rOoylAlwg7iZfHgJivHUTpWSVqHIxn6E/8js8paixnA=="
   },
   "files": {
     "android": {
-      "version": "2.1.82",
-      "name": "Partik-Phone-2.1.82.apk",
+      "version": "2.1.83",
+      "name": "Partik-Phone-2.1.83.apk",
       "size": 350471,
-      "sha256": "e2a7779cabe228bddfa18f0fb32fc937a21db5a9b5e4657031ba4dcb6af53a52",
-      "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-Phone-2.1.82.apk"
+      "sha256": "e695d7817ccb0c0535dc5243c4244188e8dadb7354755f228ff1bee13e1ecda3",
+      "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-Phone-2.1.83.apk"
     },
     "tv": {
-      "version": "2.1.82",
-      "name": "Partik-TV-2.1.82.apk",
-      "size": 350473,
-      "sha256": "1f1906aa40ca2c46feecd1bf3069d878e25e25dfbec3b682e37e53876c52aaf0",
-      "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-TV-2.1.82.apk"
+      "version": "2.1.83",
+      "name": "Partik-TV-2.1.83.apk",
+      "size": 354568,
+      "sha256": "eb576d03e4610ec63447985e8a906112efa54a453efc35e06775a391bdc2d9ef",
+      "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-TV-2.1.83.apk"
     }
   },
-  "signature": "bGUfOEcFgraiTiYNa3mrBrKqa9zV9iaaAdvMNrpkQKN0TsXzUoNUBCKeyO/Vj8LKJU/9GJKn9snuEZU+dXkwqg=="
+  "signature": "EXxC8HYUE/fqhDwdJq5h4aJbqVgo+CaQbXzW0upgcT2knYVUX/bhVPsG4ocznSU7PjFvsQVmFkh6BalRFs2Anw=="
 }
