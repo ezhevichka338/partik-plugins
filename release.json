@@ -1,26 +1,26 @@
 {
   "version": "2.6.78",
-  "publishedAt": "2026-12-12T23:16:59.227Z",
-  "notes": "Удалённый экран: прокси через ядро для туннеля, обрыв соединения при ошибке",
+  "publishedAt": "2026-12-12T23:25:18.556Z",
+  "notes": "Удалённый экран: сторож соединения, автопереподключение, кэш канала",
   "publisher": {
     "name": "Partik",
     "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEJD/cinhCzW14VYK2zJniS5mRJWs6eNRILAYUS1QLk08rOoylAlwg7iZfHgJivHUTpWSVqHIxn6E/8js8paixnA=="
   },
   "files": {
     "android": {
-      "version": "2.1.86",
-      "name": "Partik-Phone-2.1.86.apk",
+      "version": "2.1.87",
+      "name": "Partik-Phone-2.1.87.apk",
       "size": 354566,
-      "sha256": "754cf28666fdb453963eeef4969964e2c790c84a846b877b931d3ef11e40cbff",
-      "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-Phone-2.1.86.apk"
+      "sha256": "ba1b2e147d9a3558f77a8b4a1efd09b24249978f6521d327ba5c1e7b48738e29",
+      "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-Phone-2.1.87.apk"
     },
     "tv": {
-      "version": "2.1.86",
-      "name": "Partik-TV-2.1.86.apk",
+      "version": "2.1.87",
+      "name": "Partik-TV-2.1.87.apk",
       "size": 354569,
-      "sha256": "6b4b1519762540e47a97bb4749166dbb56f23cca2156e01144ad34ab7a94c402",
-      "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-TV-2.1.86.apk"
+      "sha256": "7af6752f082e2c40baffe9db98e199ef3c13c43ce59b30b0400ef39f0c0b9ba4",
+      "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-TV-2.1.87.apk"
     }
   },
-  "signature": "rP04chmrw0TqdNdiWRUpJ291zN/8S8P/sh/5Uhc8Mt4l2jJlzw7vaBbOQucF7Z7kSrb6Se/3SN6g2OABnj9F+w=="
+  "signature": "rp2MvgP2qnZFZQtBC0tz4KwH0icKqIt9Z0GB47EGAPZvmlneGCggP+zxm6vESQ+XWhbrK/41g6IvG+uo5vuKiw=="
 }
