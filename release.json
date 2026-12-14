@@ -1,18 +1,18 @@
 {
-  "version": "2.6.82",
-  "publishedAt": "2026-12-14T15:15:02.016Z",
-  "notes": "Устранена долгая «Загрузка…» при повторном входе в плагин (пропуск отрисовки); плагин 3.3.13",
+  "version": "2.6.83",
+  "publishedAt": "2026-12-14T16:16:41.145Z",
+  "notes": "Короткий код подключения (8 символов, новый при каждом запуске и по кнопке «Новый код»), разрешение через релей; плагин 3.4.0",
   "publisher": {
     "name": "Partik",
     "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEJD/cinhCzW14VYK2zJniS5mRJWs6eNRILAYUS1QLk08rOoylAlwg7iZfHgJivHUTpWSVqHIxn6E/8js8paixnA=="
   },
   "files": {
     "pc": {
-      "version": "2.6.82",
-      "name": "Partik-PC-2.6.82.zip",
-      "size": 55790772,
-      "sha256": "b9738ba3748b9468182f32964aa3e3f7f5eb9624f5034b486a7a695fe8c7e06a",
-      "url": "https://api.github.com/repos/ezhevichka338/partik-plugins/releases/assets/880283195"
+      "version": "2.6.83",
+      "name": "Partik-PC-2.6.83.zip",
+      "size": 55803270,
+      "sha256": "f97a3e4bcd77c98b006fef99094beb12deda80c8f1b602d9c27e9c5f8fbb51b8",
+      "url": "https://api.github.com/repos/ezhevichka338/partik-plugins/releases/assets/880548508"
     },
     "android": {
       "version": "2.1.104",
@@ -29,5 +29,5 @@
       "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-TV-2.1.104.apk"
     }
   },
-  "signature": "btPNOKbD6kmHRggCRIgTUihr3ovxZZwosqvk/f7+Bp+NpW3a3YTUsy9tQZ05E5/MUdjCofQmdPmhgrcHNifu2Q=="
+  "signature": "0/WcJ+MCbYQ1umn0ruURuDevfh8WPB5nOpgA6yHHHmoqBIRRi+TCz850AkxR+2KdRn/xaHflaz42gbtz0dGzwg=="
 }
