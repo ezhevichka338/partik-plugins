@@ -1,7 +1,7 @@
 {
   "version": "2.6.82",
-  "publishedAt": "2026-12-14T13:08:10.820Z",
-  "notes": "Ввод с телефона по тапу: клавиатура по касанию, спецклавиши, вставка из буфера, кнопка клавиатуры; QR до v40",
+  "publishedAt": "2026-12-14T13:25:02.762Z",
+  "notes": "Удалённый экран: минимальный интерфейс (экран сверху, разрешение и отключение ниже), клавиатурный режим со спецклавишами, исправлен «плагин не ответил»",
   "publisher": {
     "name": "Partik",
     "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEJD/cinhCzW14VYK2zJniS5mRJWs6eNRILAYUS1QLk08rOoylAlwg7iZfHgJivHUTpWSVqHIxn6E/8js8paixnA=="
@@ -12,22 +12,22 @@
       "name": "Partik-PC-2.6.82.zip",
       "size": 55147483,
       "sha256": "12540ebd2d98643f556e212a8d3ca41ff9af57018d8c5f1317bb94a627c54636",
-      "url": "https://api.github.com/repos/ezhevichka338/partik-plugins/releases/assets/879741112"
+      "url": "https://api.github.com/repos/ezhevichka338/partik-plugins/releases/assets/879814676"
     },
     "android": {
-      "version": "2.1.94",
-      "name": "Partik-Phone-2.1.94.apk",
-      "size": 358665,
-      "sha256": "b139488dd7ead9d165948d4642b1467f831af225d53fb84d7354094d42ae279f",
-      "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-Phone-2.1.94.apk"
+      "version": "2.1.95",
+      "name": "Partik-Phone-2.1.95.apk",
+      "size": 358664,
+      "sha256": "98e6779ea0fb88cb0f735f2c5e8cb6b3a409d1077cd533918794415b50050044",
+      "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-Phone-2.1.95.apk"
     },
     "tv": {
-      "version": "2.1.94",
-      "name": "Partik-TV-2.1.94.apk",
+      "version": "2.1.95",
+      "name": "Partik-TV-2.1.95.apk",
       "size": 358665,
-      "sha256": "84755baed1401310aa20d64af42f1f83698686bfbbc3c520a80091b59f18b92d",
-      "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-TV-2.1.94.apk"
+      "sha256": "3baa97c8aa8a01345c4794091f236a44db095046bb3c70eefcab749aa1d1294e",
+      "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-TV-2.1.95.apk"
     }
   },
-  "signature": "57Z6ZvH9f6i/6WLXEppiUsDM+h519BzWepU3TqnLiQeFJXdip7qlrkcXfQEDctvklU2EXtJOtFr9s2ilURUrow=="
+  "signature": "557ri7uoJqT5NmbdqTsgbgtuX0gdqnqOokJHH7opH9opB+LwfSDANBSP3tQxBmLC/9f/hsAvqBjVoy2pd7QwXA=="
 }
