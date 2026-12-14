@@ -1,18 +1,18 @@
 {
-  "version": "2.6.84",
-  "publishedAt": "2026-12-14T17:41:53.074Z",
-  "notes": "Короткий код теперь работает и на чистой установке: релей Partik подключается по умолчанию, код регистрируется сам",
+  "version": "2.6.85",
+  "publishedAt": "2026-12-14T17:58:17.880Z",
+  "notes": "Плагин 3.4.1: приём сам поднимает службу захвата после перезапуска Partik/ПК; клик сообщает об ошибке связи",
   "publisher": {
     "name": "Partik",
     "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEJD/cinhCzW14VYK2zJniS5mRJWs6eNRILAYUS1QLk08rOoylAlwg7iZfHgJivHUTpWSVqHIxn6E/8js8paixnA=="
   },
   "files": {
     "pc": {
-      "version": "2.6.84",
-      "name": "Partik-PC-2.6.84.zip",
-      "size": 55803587,
-      "sha256": "2c3ce44e7b9d17d1245c67ba982924a2ffd2484f7b7ff4cba9f2068420df1247",
-      "url": "https://api.github.com/repos/ezhevichka338/partik-plugins/releases/assets/880920038"
+      "version": "2.6.85",
+      "name": "Partik-PC-2.6.85.zip",
+      "size": 55815417,
+      "sha256": "0954d21a0b4dcecb1ba65fd88b8892691f549fcc6aba22fbeec06f920fb587f8",
+      "url": "https://api.github.com/repos/ezhevichka338/partik-plugins/releases/assets/880987717"
     },
     "android": {
       "version": "2.1.104",
@@ -29,5 +29,5 @@
       "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-TV-2.1.104.apk"
     }
   },
-  "signature": "rJMKIsggxC9ca1HcY3rd1gtPgJQy/LFUNBt+t+g9aQ6UlF6I7tluZonuEgO1+u0OgTh4PMnF4ExaM/RMfUBR5g=="
+  "signature": "EjUHlUCOY893+tAIrNJZJfb2vDHpA2uWrXpD4KFvdeY/cQb003sl2TBZzXtH9yg+WIfkIwUntn51enJZPlQb4A=="
 }
