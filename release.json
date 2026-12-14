@@ -1,26 +1,26 @@
 {
-  "version": "2.6.80",
-  "publishedAt": "2026-12-13T09:24:00.350Z",
-  "notes": "Удалённый экран: кэш кода, автообновление панели, поиск компьютеров в Wi-Fi",
+  "version": "2.6.82",
+  "publishedAt": "2026-12-14T12:25:53.955Z",
+  "notes": "Исправлен QR: поддержка версий 1-40, код подключения с релеем строится",
   "publisher": {
     "name": "Partik",
     "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEJD/cinhCzW14VYK2zJniS5mRJWs6eNRILAYUS1QLk08rOoylAlwg7iZfHgJivHUTpWSVqHIxn6E/8js8paixnA=="
   },
   "files": {
     "android": {
-      "version": "2.1.88",
-      "name": "Partik-Phone-2.1.88.apk",
-      "size": 354566,
-      "sha256": "663e25c5b750db702b7c512765434d3e1759e2b663150f7e3b7c42f463073410",
-      "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-Phone-2.1.88.apk"
+      "version": "2.1.90",
+      "name": "Partik-Phone-2.1.90.apk",
+      "size": 354569,
+      "sha256": "40d3d414044b1275fc1a61894c959ba03af95d26f2c9a86e84fa3ca68d77630b",
+      "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-Phone-2.1.90.apk"
     },
     "tv": {
-      "version": "2.1.88",
-      "name": "Partik-TV-2.1.88.apk",
-      "size": 354569,
-      "sha256": "59c52cf38c34141bdbdd8fbbce1a022358dcc720d7a3fddc32f8b6150e2d07e9",
-      "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-TV-2.1.88.apk"
+      "version": "2.1.90",
+      "name": "Partik-TV-2.1.90.apk",
+      "size": 354567,
+      "sha256": "585ebd7ef717c9ec8eb27c35c2b0a85db62c2ff27b7f34ec40070ed71ab36772",
+      "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-TV-2.1.90.apk"
     }
   },
-  "signature": "idoTUVr0fSDgDddPZXNwn+Isng97SzpO2nxkoX9zwyaimFIzvi2ztEok+t+kTVr4ptPFnjaFGvP7HA0gYqNCXA=="
+  "signature": "RfjZIkNO+s7zBkewiuLvEDKjpVUPe+yM+0JdtorJE86AZin8czv+ea3XTbEMXEMNHYNTYmGe7nc4X/CDmkJw+Q=="
 }
