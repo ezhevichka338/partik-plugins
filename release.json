@@ -1,6 +1,6 @@
 {
   "version": "2.6.82",
-  "publishedAt": "2026-12-14T13:25:02.762Z",
+  "publishedAt": "2026-12-14T13:27:31.059Z",
   "notes": "Удалённый экран: минимальный интерфейс (экран сверху, разрешение и отключение ниже), клавиатурный режим со спецклавишами, исправлен «плагин не ответил»",
   "publisher": {
     "name": "Partik",
@@ -10,9 +10,9 @@
     "pc": {
       "version": "2.6.82",
       "name": "Partik-PC-2.6.82.zip",
-      "size": 55147483,
-      "sha256": "12540ebd2d98643f556e212a8d3ca41ff9af57018d8c5f1317bb94a627c54636",
-      "url": "https://api.github.com/repos/ezhevichka338/partik-plugins/releases/assets/879814676"
+      "size": 55778959,
+      "sha256": "770c8cb494bec2d92c7d79f21960a64c150d5f182e5af1a306e962ca18c7776b",
+      "url": "https://api.github.com/repos/ezhevichka338/partik-plugins/releases/assets/879823473"
     },
     "android": {
       "version": "2.1.95",
@@ -29,5 +29,5 @@
       "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-TV-2.1.95.apk"
     }
   },
-  "signature": "557ri7uoJqT5NmbdqTsgbgtuX0gdqnqOokJHH7opH9opB+LwfSDANBSP3tQxBmLC/9f/hsAvqBjVoy2pd7QwXA=="
+  "signature": "JxY5uMkYXtyfV/N1/5TMDEDyYUo1SuI/5/5Br/DxINf/huHXeau4wGEvnggFOlpMc1Yg+TU9Ls+fKilZYC+HbA=="
 }
