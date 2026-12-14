@@ -1,18 +1,18 @@
 {
-  "version": "2.6.87",
-  "publishedAt": "2026-12-14T18:32:11.516Z",
-  "notes": "Установщик Partik-Setup.exe: выбор папки установки (по умолчанию %LOCALAPPDATA%\\\\Programs\\\\Partik), один UAC, брандмауэр, защищённые папки, ярлыки, автозапуск, задача RemoteHost с правами администратора, плагин «Удалённый экран» ставится сразу; ядро 2.6.87",
+  "version": "2.6.88",
+  "publishedAt": "2026-12-14T18:37:13.491Z",
+  "notes": "Задача RemoteHost запускается через wscript + VBS без консольного окна; установщик 2.6.88 с выбором папки",
   "publisher": {
     "name": "Partik",
     "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEJD/cinhCzW14VYK2zJniS5mRJWs6eNRILAYUS1QLk08rOoylAlwg7iZfHgJivHUTpWSVqHIxn6E/8js8paixnA=="
   },
   "files": {
     "pc": {
-      "version": "2.6.87",
-      "name": "Partik-PC-2.6.87.zip",
+      "version": "2.6.88",
+      "name": "Partik-PC-2.6.88.zip",
       "size": 36271468,
-      "sha256": "a9632a89394b20ba953a4b31ece5eb46a9c34324158783d7ad7d2cc55b65faee",
-      "url": "https://api.github.com/repos/ezhevichka338/partik-plugins/releases/assets/881135442"
+      "sha256": "b6c05e08331570eaf2fff835da78733b2e18217d2b9fb60df316f808c7a902ae",
+      "url": "https://api.github.com/repos/ezhevichka338/partik-plugins/releases/assets/881151644"
     },
     "android": {
       "version": "2.1.104",
@@ -29,12 +29,12 @@
       "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-TV-2.1.104.apk"
     },
     "setup": {
-      "version": "2.6.87",
-      "name": "Partik-Setup-2.6.87.exe",
-      "size": 36298240,
-      "sha256": "7e639c069fc0ec32d7601518f4a75710d3c0e24802c1c04885962928612e0557",
-      "url": "https://api.github.com/repos/ezhevichka338/partik-plugins/releases/assets/881135962"
+      "version": "2.6.88",
+      "name": "Partik-Setup-2.6.88.exe",
+      "size": 36299264,
+      "sha256": "8e9397b848b008ff054444b273204ff68eb87cef4e74fd4b9bddee8bee5a287e",
+      "url": "https://api.github.com/repos/ezhevichka338/partik-plugins/releases/assets/881152103"
     }
   },
-  "signature": "4sPH7HpLoH7INcV9nGe0Z3WY/5+r0YDKfrApvg6wSfsO0sN8EafTHLU611wdaOEhH5nW++sT56x60+0W+E0BPQ=="
+  "signature": "opKSGIbGiSBXxg2CkxYZXXxroIv803M0A2gCg1GwqsGZa0atOddBiOLBjJSwk7sXyfqY0fBW1wWOs7+UsDEtTQ=="
 }
