@@ -1,18 +1,18 @@
 {
-  "version": "2.6.83",
-  "publishedAt": "2026-12-14T16:16:41.145Z",
-  "notes": "Короткий код подключения (8 символов, новый при каждом запуске и по кнопке «Новый код»), разрешение через релей; плагин 3.4.0",
+  "version": "2.6.84",
+  "publishedAt": "2026-12-14T17:41:53.074Z",
+  "notes": "Короткий код теперь работает и на чистой установке: релей Partik подключается по умолчанию, код регистрируется сам",
   "publisher": {
     "name": "Partik",
     "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEJD/cinhCzW14VYK2zJniS5mRJWs6eNRILAYUS1QLk08rOoylAlwg7iZfHgJivHUTpWSVqHIxn6E/8js8paixnA=="
   },
   "files": {
     "pc": {
-      "version": "2.6.83",
-      "name": "Partik-PC-2.6.83.zip",
-      "size": 55803270,
-      "sha256": "f97a3e4bcd77c98b006fef99094beb12deda80c8f1b602d9c27e9c5f8fbb51b8",
-      "url": "https://api.github.com/repos/ezhevichka338/partik-plugins/releases/assets/880548508"
+      "version": "2.6.84",
+      "name": "Partik-PC-2.6.84.zip",
+      "size": 55803587,
+      "sha256": "2c3ce44e7b9d17d1245c67ba982924a2ffd2484f7b7ff4cba9f2068420df1247",
+      "url": "https://api.github.com/repos/ezhevichka338/partik-plugins/releases/assets/880920038"
     },
     "android": {
       "version": "2.1.104",
@@ -29,5 +29,5 @@
       "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-TV-2.1.104.apk"
     }
   },
-  "signature": "0/WcJ+MCbYQ1umn0ruURuDevfh8WPB5nOpgA6yHHHmoqBIRRi+TCz850AkxR+2KdRn/xaHflaz42gbtz0dGzwg=="
+  "signature": "rJMKIsggxC9ca1HcY3rd1gtPgJQy/LFUNBt+t+g9aQ6UlF6I7tluZonuEgO1+u0OgTh4PMnF4ExaM/RMfUBR5g=="
 }
