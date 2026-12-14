@@ -1,18 +1,18 @@
 {
-  "version": "2.6.86",
-  "publishedAt": "2026-12-14T18:01:49.359Z",
-  "notes": "Убран Cloudflare-туннель (интернет теперь только через релей Partik), пакет стал лёгким; плагин 3.4.2",
+  "version": "2.6.87",
+  "publishedAt": "2026-12-14T18:16:20.108Z",
+  "notes": "Установщик Partik-Setup.exe (один UAC, брандмауэр, защищённые папки, ярлыки, автозапуск, задача RemoteHost с правами администратора); ядро 2.6.87",
   "publisher": {
     "name": "Partik",
     "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEJD/cinhCzW14VYK2zJniS5mRJWs6eNRILAYUS1QLk08rOoylAlwg7iZfHgJivHUTpWSVqHIxn6E/8js8paixnA=="
   },
   "files": {
     "pc": {
-      "version": "2.6.86",
-      "name": "Partik-PC-2.6.86.zip",
-      "size": 36271264,
-      "sha256": "c3db0e83630a338bcb638851f03c93d785e43c0564c877bb0d9ace0213b1fe61",
-      "url": "https://api.github.com/repos/ezhevichka338/partik-plugins/releases/assets/881003232"
+      "version": "2.6.87",
+      "name": "Partik-PC-2.6.87.zip",
+      "size": 36271468,
+      "sha256": "a9632a89394b20ba953a4b31ece5eb46a9c34324158783d7ad7d2cc55b65faee",
+      "url": "https://api.github.com/repos/ezhevichka338/partik-plugins/releases/assets/881064312"
     },
     "android": {
       "version": "2.1.104",
@@ -27,7 +27,14 @@
       "size": 358662,
       "sha256": "f343af52773da8fa8b259cb9010efc5e111c150866e51a48e2d16ae56b498f1c",
       "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-TV-2.1.104.apk"
+    },
+    "setup": {
+      "version": "2.6.87",
+      "name": "Partik-Setup-2.6.87.exe",
+      "size": 36293632,
+      "sha256": "f47db6e8bcaf9ad2fcde3a8377e072928f22d94c0110af982556ec63f1095361",
+      "url": "https://api.github.com/repos/ezhevichka338/partik-plugins/releases/assets/881064755"
     }
   },
-  "signature": "ypT9KlDJWpB1vPz/Uaf8v3/Ic+5qA1KMTsNoj3fe2h4mmBdEWNGRhYe8YDlgn0kKOmO8z+O6SK5ar6O9pFbiSg=="
+  "signature": "bRfIltDuIcDDyOKbZrpCG6+RMiaNJc3AShG58XVQRpqUcO/421iKAXP4qDfcFEuD4GjRW4oaxlblxGv8/qfiFg=="
 }
