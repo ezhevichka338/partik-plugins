@@ -1,18 +1,18 @@
 {
-  "version": "2.6.85",
-  "publishedAt": "2026-12-14T17:58:17.880Z",
-  "notes": "Плагин 3.4.1: приём сам поднимает службу захвата после перезапуска Partik/ПК; клик сообщает об ошибке связи",
+  "version": "2.6.86",
+  "publishedAt": "2026-12-14T18:01:49.359Z",
+  "notes": "Убран Cloudflare-туннель (интернет теперь только через релей Partik), пакет стал лёгким; плагин 3.4.2",
   "publisher": {
     "name": "Partik",
     "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEJD/cinhCzW14VYK2zJniS5mRJWs6eNRILAYUS1QLk08rOoylAlwg7iZfHgJivHUTpWSVqHIxn6E/8js8paixnA=="
   },
   "files": {
     "pc": {
-      "version": "2.6.85",
-      "name": "Partik-PC-2.6.85.zip",
-      "size": 55815417,
-      "sha256": "0954d21a0b4dcecb1ba65fd88b8892691f549fcc6aba22fbeec06f920fb587f8",
-      "url": "https://api.github.com/repos/ezhevichka338/partik-plugins/releases/assets/880987717"
+      "version": "2.6.86",
+      "name": "Partik-PC-2.6.86.zip",
+      "size": 36271264,
+      "sha256": "c3db0e83630a338bcb638851f03c93d785e43c0564c877bb0d9ace0213b1fe61",
+      "url": "https://api.github.com/repos/ezhevichka338/partik-plugins/releases/assets/881003232"
     },
     "android": {
       "version": "2.1.104",
@@ -29,5 +29,5 @@
       "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-TV-2.1.104.apk"
     }
   },
-  "signature": "EjUHlUCOY893+tAIrNJZJfb2vDHpA2uWrXpD4KFvdeY/cQb003sl2TBZzXtH9yg+WIfkIwUntn51enJZPlQb4A=="
+  "signature": "ypT9KlDJWpB1vPz/Uaf8v3/Ic+5qA1KMTsNoj3fe2h4mmBdEWNGRhYe8YDlgn0kKOmO8z+O6SK5ar6O9pFbiSg=="
 }
