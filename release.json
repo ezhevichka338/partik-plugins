@@ -1,7 +1,7 @@
 {
   "version": "2.6.87",
-  "publishedAt": "2026-12-14T18:16:20.108Z",
-  "notes": "Установщик Partik-Setup.exe (один UAC, брандмауэр, защищённые папки, ярлыки, автозапуск, задача RemoteHost с правами администратора); ядро 2.6.87",
+  "publishedAt": "2026-12-14T18:17:55.602Z",
+  "notes": "Установщик Partik-Setup.exe (один UAC, брандмауэр, защищённые папки, ярлыки, автозапуск, задача RemoteHost с правами администратора, плагин «Удалённый экран» ставится сразу); ядро 2.6.87",
   "publisher": {
     "name": "Partik",
     "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEJD/cinhCzW14VYK2zJniS5mRJWs6eNRILAYUS1QLk08rOoylAlwg7iZfHgJivHUTpWSVqHIxn6E/8js8paixnA=="
@@ -12,7 +12,7 @@
       "name": "Partik-PC-2.6.87.zip",
       "size": 36271468,
       "sha256": "a9632a89394b20ba953a4b31ece5eb46a9c34324158783d7ad7d2cc55b65faee",
-      "url": "https://api.github.com/repos/ezhevichka338/partik-plugins/releases/assets/881064312"
+      "url": "https://api.github.com/repos/ezhevichka338/partik-plugins/releases/assets/881070860"
     },
     "android": {
       "version": "2.1.104",
@@ -31,10 +31,10 @@
     "setup": {
       "version": "2.6.87",
       "name": "Partik-Setup-2.6.87.exe",
-      "size": 36293632,
-      "sha256": "f47db6e8bcaf9ad2fcde3a8377e072928f22d94c0110af982556ec63f1095361",
-      "url": "https://api.github.com/repos/ezhevichka338/partik-plugins/releases/assets/881064755"
+      "size": 36295168,
+      "sha256": "8ad4f3723ad6dfbe7effdb792636bd59f1588bdd3e49fce49b250aef723d8c7f",
+      "url": "https://api.github.com/repos/ezhevichka338/partik-plugins/releases/assets/881074095"
     }
   },
-  "signature": "bRfIltDuIcDDyOKbZrpCG6+RMiaNJc3AShG58XVQRpqUcO/421iKAXP4qDfcFEuD4GjRW4oaxlblxGv8/qfiFg=="
+  "signature": "mUI4ACedQzyJnspGiw3zDPB5OwNC0TKR+Y4YXZdTFtIpHmqp89JdWBNRkeGw2X1zGxrR9D6oJZStkD+l2i1XfA=="
 }
