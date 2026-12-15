@@ -1,40 +1,40 @@
 {
-  "version": "2.6.92",
-  "publishedAt": "2026-12-15T14:19:18.736Z",
-  "notes": "Курсор гостя пропадает при остановке трансляции/отключении и через 6 с бездействия; «Остановить трансляцию» реально останавливает RemoteHost с правами администратора (флаг + задача); обновления изнутри теперь подменяют RemoteHost через RemoteHost.next.exe",
+  "version": "2.6.93",
+  "publishedAt": "2026-12-15T14:42:36.392Z",
+  "notes": "Возвращены нажатия на телефоне: касание = один клик (как до 2.1.105); для мыши на ПК остаётся новое управление; APK 2.1.106, плагин 3.4.3",
   "publisher": {
     "name": "Partik",
     "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEJD/cinhCzW14VYK2zJniS5mRJWs6eNRILAYUS1QLk08rOoylAlwg7iZfHgJivHUTpWSVqHIxn6E/8js8paixnA=="
   },
   "files": {
     "pc": {
-      "version": "2.6.92",
-      "name": "Partik-PC-2.6.92.zip",
-      "size": 35850155,
-      "sha256": "29a79bea540f9814157c0940d711ce4e746ba81a1b14054dab391a820121b61e",
-      "url": "https://api.github.com/repos/ezhevichka338/partik-plugins/releases/assets/885472177"
+      "version": "2.6.93",
+      "name": "Partik-PC-2.6.93.zip",
+      "size": 35850328,
+      "sha256": "d60ddfeb7f32212a1b3ac6bbe0bd61a353bb08266b230273d29bbe67f4a36048",
+      "url": "https://api.github.com/repos/ezhevichka338/partik-plugins/releases/assets/885570744"
     },
     "android": {
-      "version": "2.1.105",
-      "name": "Partik-Phone-2.1.105.apk",
+      "version": "2.1.106",
+      "name": "Partik-Phone-2.1.106.apk",
       "size": 362761,
-      "sha256": "a619d8916e1e2b0e566c7cdb1a4b727533603ce2e3f5a53477efb86ff40d000e",
-      "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-Phone-2.1.105.apk"
+      "sha256": "9e891442478d89b875ffe23277d1af3b699d49bc996cb7aaa96acdccf77ce614",
+      "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-Phone-2.1.106.apk"
     },
     "tv": {
-      "version": "2.1.105",
-      "name": "Partik-TV-2.1.105.apk",
-      "size": 362759,
-      "sha256": "ed086f8e9af4244bb298b68ff1cd38a466fbf361597dcd2a9ed807425b5c2e1f",
-      "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-TV-2.1.105.apk"
+      "version": "2.1.106",
+      "name": "Partik-TV-2.1.106.apk",
+      "size": 362761,
+      "sha256": "8a3008d8a328244d332c771189031d0676eae94fd90755a52e5736f90f9965a2",
+      "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-TV-2.1.106.apk"
     },
     "setup": {
-      "version": "2.6.92",
-      "name": "Partik-Setup-2.6.92.exe",
+      "version": "2.6.93",
+      "name": "Partik-Setup-2.6.93.exe",
       "size": 35878912,
-      "sha256": "8a0fc1154ffa7aaca9bdc42aa0f2d936b1b262a85ae0e0f05865eb4fc6e3bddb",
-      "url": "https://api.github.com/repos/ezhevichka338/partik-plugins/releases/assets/885474538"
+      "sha256": "295631ffdfb760199a598565c31878266d6c55fce5f56fb74815bb5cffe69b84",
+      "url": "https://api.github.com/repos/ezhevichka338/partik-plugins/releases/assets/885572233"
     }
   },
-  "signature": "ZaRq4bN7EOyz0BSHcIz05/L9kj5oL83FHCBUYo/kKNqgY0kGPH6s2td5eFWgoR9W/C+bLfxW2BGS60DT9VMrXA=="
+  "signature": "iZZ8izhr8dUv5k2AChfcHkCZeljWUt3EUulVhsIKn+glpn60Q3+ZeHWFbYGs+x1Tdqy4RhUj+kCfy0lL8JRHSA=="
 }
