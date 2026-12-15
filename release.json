@@ -1,40 +1,40 @@
 {
-  "version": "2.6.98",
-  "publishedAt": "2026-12-15T16:13:38.340Z",
-  "notes": "По отчёту аудита: закреплён ключ издателя каталога/обновлений; обновление требует https + sha256; zip-slip закрыт; /api/fetch и /api/proxy — блок IPv6/0.0.0.0/CGNAT и лимит тела; setup/login только с этого ПК; PIN через крипто-ГСЧ",
+  "version": "2.6.99",
+  "publishedAt": "2026-12-15T16:22:25.808Z",
+  "notes": "Вход без пароля: приложение автоматически получает локальный токен (только с этого ПК/устройства), экран пароля больше не показывается; API остаётся за токеном, вход с других устройств — только по PIN/паролю",
   "publisher": {
     "name": "Partik",
     "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEJD/cinhCzW14VYK2zJniS5mRJWs6eNRILAYUS1QLk08rOoylAlwg7iZfHgJivHUTpWSVqHIxn6E/8js8paixnA=="
   },
   "files": {
     "pc": {
-      "version": "2.6.98",
-      "name": "Partik-PC-2.6.98.zip",
-      "size": 35857752,
-      "sha256": "839c97444f0cac85516d67bbe63d9415cd34f168330594c38a6b8f7567e88ffd",
-      "url": "https://api.github.com/repos/ezhevichka338/partik-plugins/releases/assets/885974062"
+      "version": "2.6.99",
+      "name": "Partik-PC-2.6.99.zip",
+      "size": 35858045,
+      "sha256": "ff09352f5b297344eaec8e7c5449e55f0b054a2eb4a3764fd9c344abbbdf5d51",
+      "url": "https://api.github.com/repos/ezhevichka338/partik-plugins/releases/assets/886012271"
     },
     "android": {
-      "version": "2.1.110",
-      "name": "Partik-Phone-2.1.110.apk",
-      "size": 362760,
-      "sha256": "de350d6b51218618d783ebdd54cebcb317726662b0b7bf0602fe8fc6ba133617",
-      "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-Phone-2.1.110.apk"
+      "version": "2.1.111",
+      "name": "Partik-Phone-2.1.111.apk",
+      "size": 362758,
+      "sha256": "b6a9cc0204da05bfe5526c1d54e70f09c865f324cdd9786dc698d23a3c9dc856",
+      "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-Phone-2.1.111.apk"
     },
     "tv": {
-      "version": "2.1.110",
-      "name": "Partik-TV-2.1.110.apk",
-      "size": 362761,
-      "sha256": "19fd7c8d74dd423ef53a7b6bd1a413ef596c824912fca12637c881a1ffbc76c4",
-      "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-TV-2.1.110.apk"
+      "version": "2.1.111",
+      "name": "Partik-TV-2.1.111.apk",
+      "size": 362760,
+      "sha256": "45db11efee51e8d8ca58a366fec0ee909698da0c4fbfda4cbfa64a0b7ca08f3b",
+      "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-TV-2.1.111.apk"
     },
     "setup": {
-      "version": "2.6.98",
-      "name": "Partik-Setup-2.6.98.exe",
-      "size": 35884032,
-      "sha256": "917685411266e9568996d52188c4f36809cfe4c0e655c3f72d97b8571345305b",
-      "url": "https://api.github.com/repos/ezhevichka338/partik-plugins/releases/assets/885975421"
+      "version": "2.6.99",
+      "name": "Partik-Setup-2.6.99.exe",
+      "size": 35884544,
+      "sha256": "b54b18f4f6cfe5fb5b5b80a5b59e1291f10b9b8fe95bf2fd338caec94ba63796",
+      "url": "https://api.github.com/repos/ezhevichka338/partik-plugins/releases/assets/886012938"
     }
   },
-  "signature": "KOAFy1fp7J2lusOqEyDy1oK5VaadxrfFlxILd5kPXwPkuq68lVI0v1j9Ww6bCVfc9CJyKH7MZjzcAPjFU7wTVg=="
+  "signature": "DK/0z2v9ymP17a9vEdy1ummA+3bfvcVQNsJKtyTRSXtF/H8Q1KuJDJBg1arVcCR6WPObHHn+FZ9kLdffPb+ysw=="
 }
