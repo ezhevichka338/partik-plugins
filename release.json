@@ -1,18 +1,18 @@
 {
-  "version": "2.6.88",
-  "publishedAt": "2026-12-14T18:37:13.491Z",
-  "notes": "Задача RemoteHost запускается через wscript + VBS без консольного окна; установщик 2.6.88 с выбором папки",
+  "version": "2.6.89",
+  "publishedAt": "2026-12-15T12:56:37.417Z",
+  "notes": "Плагин: «Принимать подключение» больше не упирается в 8-секундный таймаут (долгие действия ждут до 95 с, запуск RemoteHost быстрее); окно Partik больше не исчезает из записи/захвата экрана",
   "publisher": {
     "name": "Partik",
     "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEJD/cinhCzW14VYK2zJniS5mRJWs6eNRILAYUS1QLk08rOoylAlwg7iZfHgJivHUTpWSVqHIxn6E/8js8paixnA=="
   },
   "files": {
     "pc": {
-      "version": "2.6.88",
-      "name": "Partik-PC-2.6.88.zip",
-      "size": 36271468,
-      "sha256": "b6c05e08331570eaf2fff835da78733b2e18217d2b9fb60df316f808c7a902ae",
-      "url": "https://api.github.com/repos/ezhevichka338/partik-plugins/releases/assets/881151644"
+      "version": "2.6.89",
+      "name": "Partik-PC-2.6.89.zip",
+      "size": 36271754,
+      "sha256": "acb60b3853b3a6003e13fb91008fc5e3d52311f87b793a4de652a43f65b8f2e9",
+      "url": "https://api.github.com/repos/ezhevichka338/partik-plugins/releases/assets/885130392"
     },
     "android": {
       "version": "2.1.104",
@@ -29,12 +29,12 @@
       "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-TV-2.1.104.apk"
     },
     "setup": {
-      "version": "2.6.88",
-      "name": "Partik-Setup-2.6.88.exe",
+      "version": "2.6.89",
+      "name": "Partik-Setup-2.6.89.exe",
       "size": 36299264,
-      "sha256": "8e9397b848b008ff054444b273204ff68eb87cef4e74fd4b9bddee8bee5a287e",
-      "url": "https://api.github.com/repos/ezhevichka338/partik-plugins/releases/assets/881152103"
+      "sha256": "325f8ce3d53a0052cb2387de8945d6f6e9d515cd7f49fadef4eb2a2aeccf0fc0",
+      "url": "https://api.github.com/repos/ezhevichka338/partik-plugins/releases/assets/885135256"
     }
   },
-  "signature": "opKSGIbGiSBXxg2CkxYZXXxroIv803M0A2gCg1GwqsGZa0atOddBiOLBjJSwk7sXyfqY0fBW1wWOs7+UsDEtTQ=="
+  "signature": "183Dh9s4veAH9zOUfQQ2NJVMYe0CzG6dCeBqBwVqoYdKwC/4/Q+n2fi1SoQz1X/yxiEWCLmYA7MNdi+H2n/rSA=="
 }
