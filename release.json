@@ -1,18 +1,18 @@
 {
-  "version": "2.6.89",
-  "publishedAt": "2026-12-15T13:08:49.525Z",
-  "notes": "Плагин: «Принимать подключение» больше не упирается в 8-секундный таймаут (долгие действия ждут до 95 с, запуск RemoteHost быстрее); окно Partik больше не исчезает из записи/захвата экрана",
+  "version": "2.6.90",
+  "publishedAt": "2026-12-15T13:21:33.947Z",
+  "notes": "Короткий код: повторная регистрация на релее при переподключении агента и каждые 2 минуты (релей хранит привязки в памяти) — код снова становится коротким после рестарта релея",
   "publisher": {
     "name": "Partik",
     "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEJD/cinhCzW14VYK2zJniS5mRJWs6eNRILAYUS1QLk08rOoylAlwg7iZfHgJivHUTpWSVqHIxn6E/8js8paixnA=="
   },
   "files": {
     "pc": {
-      "version": "2.6.89",
-      "name": "Partik-PC-2.6.89.zip",
-      "size": 36271754,
-      "sha256": "acb60b3853b3a6003e13fb91008fc5e3d52311f87b793a4de652a43f65b8f2e9",
-      "url": "https://api.github.com/repos/ezhevichka338/partik-plugins/releases/assets/885178830"
+      "version": "2.6.90",
+      "name": "Partik-PC-2.6.90.zip",
+      "size": 36272030,
+      "sha256": "b70f305f83da2b794f2c12078b2f5194c06675bbc5d4fa7b3d5906e6c27a7746",
+      "url": "https://api.github.com/repos/ezhevichka338/partik-plugins/releases/assets/885229324"
     },
     "android": {
       "version": "2.1.104",
@@ -29,12 +29,12 @@
       "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-TV-2.1.104.apk"
     },
     "setup": {
-      "version": "2.6.89",
-      "name": "Partik-Setup-2.6.89.exe",
-      "size": 36299264,
-      "sha256": "325f8ce3d53a0052cb2387de8945d6f6e9d515cd7f49fadef4eb2a2aeccf0fc0",
-      "url": "https://api.github.com/repos/ezhevichka338/partik-plugins/releases/assets/885185219"
+      "version": "2.6.90",
+      "name": "Partik-Setup-2.6.90.exe",
+      "size": 36299776,
+      "sha256": "343487124e5464bb3085d90fbb5023a22fa282906670553bff743355a68f4455",
+      "url": "https://api.github.com/repos/ezhevichka338/partik-plugins/releases/assets/885232748"
     }
   },
-  "signature": "kfBO6evCKZv43uHDiCAwlFZHNl5WFffB8HECw86tKCy9e0WP+YqFHov29yN8+B8MgzK6/9m85awslsEguMtVRA=="
+  "signature": "fSsZwi09pJTS0XFNIOVhysJh+7mgsWFw762d4wPBJpCAVcypNjzHj4n6KGnQ4y/qylToqtv9R4IYGxAtkMWoPA=="
 }
