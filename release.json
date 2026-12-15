@@ -1,18 +1,18 @@
 {
-  "version": "2.6.91",
-  "publishedAt": "2026-12-15T14:03:39.760Z",
-  "notes": "Новый RemoteHost: отдельный курсор гостя без нажатий, один клик — одно нажатие, полный кадр первым (обрезанный экран), DPI; ввод текста без JSON; плагин 3.4.3; APK 2.1.105",
+  "version": "2.6.92",
+  "publishedAt": "2026-12-15T14:19:18.736Z",
+  "notes": "Курсор гостя пропадает при остановке трансляции/отключении и через 6 с бездействия; «Остановить трансляцию» реально останавливает RemoteHost с правами администратора (флаг + задача); обновления изнутри теперь подменяют RemoteHost через RemoteHost.next.exe",
   "publisher": {
     "name": "Partik",
     "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEJD/cinhCzW14VYK2zJniS5mRJWs6eNRILAYUS1QLk08rOoylAlwg7iZfHgJivHUTpWSVqHIxn6E/8js8paixnA=="
   },
   "files": {
     "pc": {
-      "version": "2.6.91",
-      "name": "Partik-PC-2.6.91.zip",
-      "size": 35848409,
-      "sha256": "27cf15ca358850592eaa38a533fd0b8d2fca52d9de6e4162eba628a48db9af5d",
-      "url": "https://api.github.com/repos/ezhevichka338/partik-plugins/releases/assets/885404828"
+      "version": "2.6.92",
+      "name": "Partik-PC-2.6.92.zip",
+      "size": 35850155,
+      "sha256": "29a79bea540f9814157c0940d711ce4e746ba81a1b14054dab391a820121b61e",
+      "url": "https://api.github.com/repos/ezhevichka338/partik-plugins/releases/assets/885472177"
     },
     "android": {
       "version": "2.1.105",
@@ -29,12 +29,12 @@
       "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-TV-2.1.105.apk"
     },
     "setup": {
-      "version": "2.6.91",
-      "name": "Partik-Setup-2.6.91.exe",
-      "size": 35875840,
-      "sha256": "d9c98d9b9435c7e7c93e2703c4dc2f9b42e27ecbd0a0ec06bad73d209e32d97a",
-      "url": "https://api.github.com/repos/ezhevichka338/partik-plugins/releases/assets/885407287"
+      "version": "2.6.92",
+      "name": "Partik-Setup-2.6.92.exe",
+      "size": 35878912,
+      "sha256": "8a0fc1154ffa7aaca9bdc42aa0f2d936b1b262a85ae0e0f05865eb4fc6e3bddb",
+      "url": "https://api.github.com/repos/ezhevichka338/partik-plugins/releases/assets/885474538"
     }
   },
-  "signature": "v1a+X0zcgbbptuWcpQhA84MQEVBdeNOt2xUmQ3/bBKgxr6ETrgpj9kbVFvIzQGKjG6L7MaTNAPMIn1eswVqV/w=="
+  "signature": "ZaRq4bN7EOyz0BSHcIz05/L9kj5oL83FHCBUYo/kKNqgY0kGPH6s2td5eFWgoR9W/C+bLfxW2BGS60DT9VMrXA=="
 }
