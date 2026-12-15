@@ -1,18 +1,18 @@
 {
-  "version": "2.6.94",
-  "publishedAt": "2026-12-15T15:01:44.969Z",
-  "notes": "Независимый курсор: клики/колесо/перетаскивание идут сообщениями окну, настоящий курсор друга не двигается; переключатель режима; плагин 3.4.4; APK 2.1.107",
+  "version": "2.6.95",
+  "publishedAt": "2026-12-15T15:07:10.323Z",
+  "notes": "2.6.95: клавиатура оставлена настоящим вводом (сообщения в браузерах текст не принимают), мышь — независимый курсор; плагин 3.4.4; APK 2.1.107",
   "publisher": {
     "name": "Partik",
     "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEJD/cinhCzW14VYK2zJniS5mRJWs6eNRILAYUS1QLk08rOoylAlwg7iZfHgJivHUTpWSVqHIxn6E/8js8paixnA=="
   },
   "files": {
     "pc": {
-      "version": "2.6.94",
-      "name": "Partik-PC-2.6.94.zip",
-      "size": 35852539,
-      "sha256": "bd5906298352eedf3eeccd9436cbb078ec3f156847065a5d8f59d8f023f9173d",
-      "url": "https://api.github.com/repos/ezhevichka338/partik-plugins/releases/assets/885654329"
+      "version": "2.6.95",
+      "name": "Partik-PC-2.6.95.zip",
+      "size": 35852218,
+      "sha256": "1eb14dc0a4543690e20018f8d61c3f6e13533fa072e774a0f1094567db45ee63",
+      "url": "https://api.github.com/repos/ezhevichka338/partik-plugins/releases/assets/885679940"
     },
     "android": {
       "version": "2.1.107",
@@ -29,12 +29,12 @@
       "url": "https://github.com/ezhevichka338/partik-plugins/raw/main/Partik-TV-2.1.107.apk"
     },
     "setup": {
-      "version": "2.6.94",
-      "name": "Partik-Setup-2.6.94.exe",
-      "size": 35881472,
-      "sha256": "a59e62fdbf8258a5c5b7417c01cf5b0f2c1c818ecadb67fc11479ee3bb803d44",
-      "url": "https://api.github.com/repos/ezhevichka338/partik-plugins/releases/assets/885655300"
+      "version": "2.6.95",
+      "name": "Partik-Setup-2.6.95.exe",
+      "size": 35880960,
+      "sha256": "484f45d2fa5cc15317684dd8193122548d219dbcbb5cf3e8afc86cf6aa1fd110",
+      "url": "https://api.github.com/repos/ezhevichka338/partik-plugins/releases/assets/885681776"
     }
   },
-  "signature": "ZMNU6d/iS7XVWczXE9mFAyPjw1pEQ+3rKPTdG/pFliPzg9dRhblHf9+6ERH4hD5sRvm5uAtB3okEhAhMISgaFA=="
+  "signature": "Aqf7VzUNKJh4iVvBVP8ExiSiBoY21ds1VOX0smJcTVnzN9sHbFNhZoVifijFXh0k3Ii3P/nlpfPohPXaGfzKbA=="
 }
