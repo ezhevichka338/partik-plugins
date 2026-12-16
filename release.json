@@ -1,40 +1,40 @@
 {
-  "version": "2.6.102",
-  "publishedAt": "2026-12-16T13:07:34.167Z",
-  "notes": "Обновление продолжает скачиваться при смене экранов: общий индикатор в шапке, прогресс и автоперезапуск не зависят от открытой вкладки, подхват прогресса после перезагрузки страницы",
+  "version": "2.6.103",
+  "publishedAt": "2026-12-16T14:40:27.314Z",
+  "notes": "Удалённый экран: H.264 вместо JPEG (DXGI + GPU NV12 + аппаратный энкодер), WebCodecs-просмотр, максимум разрешения, плагин 3.5.0",
   "publisher": {
     "name": "Partik",
     "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEJD/cinhCzW14VYK2zJniS5mRJWs6eNRILAYUS1QLk08rOoylAlwg7iZfHgJivHUTpWSVqHIxn6E/8js8paixnA=="
   },
   "files": {
     "pc": {
-      "version": "2.6.102",
-      "name": "Partik-PC-2.6.102.zip",
-      "size": 35859086,
-      "sha256": "615aebc81a6628bc9faf8b890866f90cb8e0212191e4edc61d39ea5046307b50",
-      "url": "https://github.com/ezhevichka338/partik-plugins/releases/download/v2.6.102/Partik-PC-2.6.102.zip"
+      "version": "2.6.103",
+      "name": "Partik-PC-2.6.103.zip",
+      "size": 36367233,
+      "sha256": "6a603324434b4712749d3b7b7385b579cddba36b5e503d6e614a5aeb5517f2ff",
+      "url": "https://github.com/ezhevichka338/partik-plugins/releases/download/v2.6.103/Partik-PC-2.6.103.zip"
     },
     "android": {
-      "version": "2.1.114",
-      "name": "Partik-Phone-2.1.114.apk",
+      "version": "2.1.115",
+      "name": "Partik-Phone-2.1.115.apk",
       "size": 362761,
-      "sha256": "cb452a4c52e4f45eaa18998b83e59e95266aa495de9aa2cdeb15e90791bd704c",
-      "url": "https://raw.githubusercontent.com/ezhevichka338/partik-plugins/main/Partik-Phone-2.1.114.apk"
+      "sha256": "c9be5c6e5ab006eb8a2fc0c18ca2b336a2c6da57ced2dcdcc8c507a0652bd1cb",
+      "url": "https://raw.githubusercontent.com/ezhevichka338/partik-plugins/main/Partik-Phone-2.1.115.apk"
     },
     "tv": {
-      "version": "2.1.114",
-      "name": "Partik-TV-2.1.114.apk",
-      "size": 362760,
-      "sha256": "25c7de87147b63ba29c486564c535b383df8c2dd2914fcf32c5b9bb6cccc50fa",
-      "url": "https://raw.githubusercontent.com/ezhevichka338/partik-plugins/main/Partik-TV-2.1.114.apk"
+      "version": "2.1.115",
+      "name": "Partik-TV-2.1.115.apk",
+      "size": 362761,
+      "sha256": "cdc3e003588b28f7eaaedd63fedd48cb002b6496a3eba2d5f16c06cb483ab172",
+      "url": "https://raw.githubusercontent.com/ezhevichka338/partik-plugins/main/Partik-TV-2.1.115.apk"
     },
     "setup": {
-      "version": "2.6.102",
-      "name": "Partik-Setup-2.6.102.exe",
-      "size": 35885568,
-      "sha256": "0cecd0736d064d8ac055176a45d4d8a3a6410a5ac3399c2216bd924d07271864",
-      "url": "https://github.com/ezhevichka338/partik-plugins/releases/download/v2.6.102/Partik-Setup-2.6.102.exe"
+      "version": "2.6.103",
+      "name": "Partik-Setup-2.6.103.exe",
+      "size": 36393984,
+      "sha256": "b6919b67fc21a563ac089d5bbef6d2fcf71080015ee2c1e5648ce62bf529d2fd",
+      "url": "https://github.com/ezhevichka338/partik-plugins/releases/download/v2.6.103/Partik-Setup-2.6.103.exe"
     }
   },
-  "signature": "EQPjz8ufsZShGU2JPeOBodqRTRx3r3W7o+5kK+ClWB5rwJt4mM3Ik1ScQklOwNIfUjz+LUakpHmDh55FPDLJCQ=="
+  "signature": "IX+TdZEHEyo/iF/JzD4YQTSEgZ01BUtdaoXnxsR5WJD8PFBNaJjkcFgia4NdCVXY8ZYc94jl0sn4eE5KEIQkWg=="
 }
