@@ -1,18 +1,18 @@
 {
-  "version": "2.6.105",
-  "publishedAt": "2026-12-16T15:09:38.879Z",
-  "notes": "Удалённый экран: динамический битрейт через ICodecAPI (MeanBitRate) вместе с AIMD по fps",
+  "version": "2.6.106",
+  "publishedAt": "2026-12-16T15:14:04.799Z",
+  "notes": "Удалённый экран: форсированный keyframe (ICodecAPI ForceKeyFrame) при подключении нового зрителя",
   "publisher": {
     "name": "Partik",
     "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEJD/cinhCzW14VYK2zJniS5mRJWs6eNRILAYUS1QLk08rOoylAlwg7iZfHgJivHUTpWSVqHIxn6E/8js8paixnA=="
   },
   "files": {
     "pc": {
-      "version": "2.6.105",
-      "name": "Partik-PC-2.6.105.zip",
-      "size": 36366506,
-      "sha256": "84987e9aa21f0f276721b3815f0a2059aeceeeec0640dfd2c66c732822a1c643",
-      "url": "https://github.com/ezhevichka338/partik-plugins/releases/download/v2.6.105/Partik-PC-2.6.105.zip"
+      "version": "2.6.106",
+      "name": "Partik-PC-2.6.106.zip",
+      "size": 36366644,
+      "sha256": "138166cc05a0601b3a40bb3e82beb4f6959db0bce275bc5c9cf7551bdb62d961",
+      "url": "https://github.com/ezhevichka338/partik-plugins/releases/download/v2.6.106/Partik-PC-2.6.106.zip"
     },
     "android": {
       "version": "2.1.116",
@@ -29,12 +29,12 @@
       "url": "https://raw.githubusercontent.com/ezhevichka338/partik-plugins/main/Partik-TV-2.1.116.apk"
     },
     "setup": {
-      "version": "2.6.105",
-      "name": "Partik-Setup-2.6.105.exe",
-      "size": 36392960,
-      "sha256": "2e23d6b8b82f6224b565f0d2a4a3265c0843323f7ed9b535d9c0071af0c0b794",
-      "url": "https://github.com/ezhevichka338/partik-plugins/releases/download/v2.6.105/Partik-Setup-2.6.105.exe"
+      "version": "2.6.106",
+      "name": "Partik-Setup-2.6.106.exe",
+      "size": 36393472,
+      "sha256": "a2ea2811fef73766e70c754ce86e6ddf5fe280263e9a7d4eba469258c76b0fff",
+      "url": "https://github.com/ezhevichka338/partik-plugins/releases/download/v2.6.106/Partik-Setup-2.6.106.exe"
     }
   },
-  "signature": "ktdqN2yP0Mc8/egoA/Hjut5koUoSr85vsfzDevqF1JdwqSitp9awpE+8dAOXrRFdlE6ZYgG/VWMQurWI9WdYWQ=="
+  "signature": "d1Yxbx8lq+wKLTyeGUtmhLvi90gTeyYMSGwjOoznvMuicZMiMNrgyLqhMlBHpyNxQoom6gUnoc9+k3REm0o61Q=="
 }
