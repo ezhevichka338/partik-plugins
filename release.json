@@ -1,18 +1,18 @@
 {
-  "version": "2.6.110",
-  "publishedAt": "2026-12-18T16:36:34.295Z",
-  "notes": "Обязательное обновление официальных плагинов: проверка подписанного каталога, блокировка устаревшей версии, безопасная замена с сохранением настроек и отзыв версии. Для Android добавлена кнопка обновления плагина. ТВ остаётся на 2.1.117.",
+  "version": "2.6.111",
+  "publishedAt": "2026-12-18T16:59:37.301Z",
+  "notes": "Удалённый экран 3.5.5: подтверждение подключения на ПК, отказ и режим «Только просмотр». Новая схема работает через HTTPS-релей. APK телефона и ТВ остаются прежними.",
   "publisher": {
     "name": "Partik",
     "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEJD/cinhCzW14VYK2zJniS5mRJWs6eNRILAYUS1QLk08rOoylAlwg7iZfHgJivHUTpWSVqHIxn6E/8js8paixnA=="
   },
   "files": {
     "pc": {
-      "version": "2.6.110",
-      "name": "Partik-PC-2.6.110.zip",
-      "size": 36401718,
-      "sha256": "a6021b62e50e21da3e1174e3b15d380ecc54dba9474c48650037a3c3825c8fb4",
-      "url": "https://github.com/ezhevichka338/partik-plugins/releases/download/v2.6.110/Partik-PC-2.6.110.zip"
+      "version": "2.6.111",
+      "name": "Partik-PC-2.6.111.zip",
+      "size": 36406657,
+      "sha256": "8af9a613a2fdce29ce40dffda25f4df3fa1ce4d3150888c1be8f02a678b5e9f9",
+      "url": "https://github.com/ezhevichka338/partik-plugins/releases/download/v2.6.111/Partik-PC-2.6.111.zip"
     },
     "android": {
       "version": "2.1.119",
@@ -29,12 +29,12 @@
       "url": "https://raw.githubusercontent.com/ezhevichka338/partik-plugins/main/Partik-TV-2.1.117.apk"
     },
     "setup": {
-      "version": "2.6.110",
-      "name": "Partik-Setup-2.6.110.exe",
-      "size": 36428288,
-      "sha256": "984219ea73378339e6431c4f09f04d30005f9b1f571ca70c9d1a1cd1a89399ab",
-      "url": "https://github.com/ezhevichka338/partik-plugins/releases/download/v2.6.110/Partik-Setup-2.6.110.exe"
+      "version": "2.6.111",
+      "name": "Partik-Setup-2.6.111.exe",
+      "size": 36433408,
+      "sha256": "b3b20ddc32297ffbaa2b412c4a19c97c193b24081511c515ee9884e88abbaa15",
+      "url": "https://github.com/ezhevichka338/partik-plugins/releases/download/v2.6.111/Partik-Setup-2.6.111.exe"
     }
   },
-  "signature": "Mx/KAsSEkQ/sdmzAa/65iOnKDzMkDLWhbqD9ZybI92bDgikLoC096DZ74EdBqxKPK75kYl8dYW58MN/ZwHKbKQ=="
+  "signature": "dLxwGrgjf16t6S8MF0QEhh6nZ38G7xeOMmsLophpAi1DOydCDfwvHuV38Yn638qHUdIuUK8l6zDmDSwuOP8nyw=="
 }
