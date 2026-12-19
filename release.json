@@ -1,7 +1,7 @@
 {
   "version": "2.6.112",
-  "publishedAt": "2026-12-18T17:23:28.082Z",
-  "notes": "Удалённый экран 3.5.6: восстановление через релей в том же сеансе, новое подтверждение после завершения на ПК. Исправлена преждевременная перезагрузка окна во время обновления.",
+  "publishedAt": "2026-12-19T16:18:12.684Z",
+  "notes": "Android 2.1.121: остановка удалённого видеопотока при выходе из просмотра.",
   "publisher": {
     "name": "Partik",
     "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEJD/cinhCzW14VYK2zJniS5mRJWs6eNRILAYUS1QLk08rOoylAlwg7iZfHgJivHUTpWSVqHIxn6E/8js8paixnA=="
@@ -15,11 +15,11 @@
       "url": "https://github.com/ezhevichka338/partik-plugins/releases/download/v2.6.112/Partik-PC-2.6.112.zip"
     },
     "android": {
-      "version": "2.1.120",
-      "name": "Partik-Phone-2.1.120.apk",
-      "size": 399852,
-      "sha256": "d1b5d99c6c88c0cca1350494302509d36d9a03b12e3f5d8f5136758c38011895",
-      "url": "https://github.com/ezhevichka338/partik-plugins/releases/download/v2.6.112/Partik-Phone-2.1.120.apk"
+      "version": "2.1.121",
+      "name": "Partik-Phone-2.1.121.apk",
+      "size": 371102,
+      "sha256": "87a5c8819cf6f38212e271624d46e450ef29bfdb5bacf6341f7d6bed0336a864",
+      "url": "https://github.com/ezhevichka338/partik-plugins/releases/download/v2.6.112/Partik-Phone-2.1.121.apk"
     },
     "tv": {
       "version": "2.1.117",
@@ -36,5 +36,5 @@
       "url": "https://github.com/ezhevichka338/partik-plugins/releases/download/v2.6.112/Partik-Setup-2.6.112.exe"
     }
   },
-  "signature": "pbZSM3CX8tdEI+B9jc0PnBP+t45/uBSjHCQOwuu9RkEp3KvpIS9X1lr856IVjaPXXXQ0Rok4eoSzicWyo0Plrg=="
+  "signature": "VnUpTgwtpRCsEf+6fm1HM6jJ7k0deKXziIAf0QkXF693jS3D3+emhGU02VjCxDvrgj9vYNOsf+b/iR72HMbVkQ=="
 }
