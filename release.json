@@ -19,7 +19,7 @@
       "name": "Partik-Phone-2.1.121.apk",
       "size": 371102,
       "sha256": "87a5c8819cf6f38212e271624d46e450ef29bfdb5bacf6341f7d6bed0336a864",
-      "url": "https://github.com/ezhevichka338/partik-plugins/releases/download/v2.6.112/Partik-Phone-2.1.121.apk"
+      "url": "https://raw.githubusercontent.com/ezhevichka338/partik-plugins/8b2c0d36b3642f0e1741d7ccc9154d1b8b1168ba/Partik-Phone-2.1.121.apk"
     },
     "tv": {
       "version": "2.1.117",
@@ -36,5 +36,5 @@
       "url": "https://github.com/ezhevichka338/partik-plugins/releases/download/v2.6.112/Partik-Setup-2.6.112.exe"
     }
   },
-  "signature": "VnUpTgwtpRCsEf+6fm1HM6jJ7k0deKXziIAf0QkXF693jS3D3+emhGU02VjCxDvrgj9vYNOsf+b/iR72HMbVkQ=="
+  "signature": "YrsgqgDGMTYFJ8Xx7yPr+ZQTrbZGBdikQKDjVDNAeB4aQueympdGYNEepgOXY1zrKKMYKLsEHDWbNkGDgoEPkg=="
 }
