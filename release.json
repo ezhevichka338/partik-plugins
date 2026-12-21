@@ -1,25 +1,25 @@
 {
-  "version": "2.6.113",
-  "publishedAt": "2026-12-20T11:31:56.638Z",
-  "notes": "Windows 2.6.113 и Android 2.1.122. Улучшено освобождение видеопотока удалённого экрана при выходе, в том числе на статичном экране. Исправлена обработка Windows-прокси и кадра после ввода. Полный Windows-комплект устанавливайте вручную через Partik-Setup-2.6.113.exe, чтобы обновить защищённый RemoteHost в ProgramData. Android — штатный пакет с прежней подписью. Аппаратный H.264, 1920×1080 и лимит 60 FPS сохранены. Поддержка подтверждения WSS/POST зависит от версии и настроек relay; текущая публикация обновляет только клиенты. ТВ 2.1.117 без изменения. Проверено на одном Windows-ПК; межмашинный тест отложен.",
+  "version": "2.6.116",
+  "publishedAt": "2026-12-21T08:51:35.308Z",
+  "notes": "Windows 2.6.116 и Android 2.1.127 (161), плагин удалённого экрана 3.5.6. Исправлены зависание локального API Android при задержке видео, запись буфера после пересоздания окна, ожидание выхода из сеанса и буфер обмена в Windows WebView2. Поддержка viewer-cancel на relay включается для явно разрешённых агентов. Windows установите через Partik-Setup-2.6.116.exe, чтобы обновить RemoteHost. Android устанавливается поверх обычного Partik с прежней подписью. ТВ 2.1.117 без изменений. Android проверен на realme, Windows → Windows — двумя изолированными клиентами на одном ПК, не на двух физических компьютерах. Низкий FPS и влияние VPN не исправлялись.",
   "publisher": {
     "name": "Partik",
     "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEJD/cinhCzW14VYK2zJniS5mRJWs6eNRILAYUS1QLk08rOoylAlwg7iZfHgJivHUTpWSVqHIxn6E/8js8paixnA=="
   },
   "files": {
     "pc": {
-      "version": "2.6.113",
-      "name": "Partik-PC-2.6.113.zip",
-      "size": 37513678,
-      "sha256": "f7a53d5a4b407ab58355602c62060311476089958da003ff16a36b5a6ce1cdab",
-      "url": "https://github.com/ezhevichka338/partik-plugins/releases/download/v2.6.113/Partik-PC-2.6.113.zip"
+      "version": "2.6.116",
+      "name": "Partik-PC-2.6.116.zip",
+      "size": 36419182,
+      "sha256": "d782faae95fc2d9cdedf80aaca520e89a6d9118aa4c50a86430257397f3f15a2",
+      "url": "https://github.com/ezhevichka338/partik-plugins/releases/download/v2.6.116/Partik-PC-2.6.116.zip"
     },
     "android": {
-      "version": "2.1.122",
-      "name": "Partik-Phone-2.1.122.apk",
-      "size": 375277,
-      "sha256": "8e4cc2c323b950a5f4bd4d6881f282e4f501a33e18dd9baecf920ee637b4b97c",
-      "url": "https://raw.githubusercontent.com/ezhevichka338/partik-plugins/9bafef88da3520a5ea9b8b9c81325f5a0afa705b/Partik-Phone-2.1.122.apk"
+      "version": "2.1.127",
+      "name": "Partik-Phone-2.1.127.apk",
+      "size": 383543,
+      "sha256": "573d807cb41c980ca14119304bfd05eff3de120d1febcd651a1811b6f845d5e2",
+      "url": "https://raw.githubusercontent.com/ezhevichka338/partik-plugins/0c88a06ee4ab41c5e00323580a8cb2004987d527/Partik-Phone-2.1.127.apk"
     },
     "tv": {
       "version": "2.1.117",
@@ -29,12 +29,12 @@
       "url": "https://raw.githubusercontent.com/ezhevichka338/partik-plugins/main/Partik-TV-2.1.117.apk"
     },
     "setup": {
-      "version": "2.6.113",
-      "name": "Partik-Setup-2.6.113.exe",
-      "size": 37540352,
-      "sha256": "93ebee75a35de6be1b50ec4b6ba59021b228b00b006afb32b04135daebd8fc7d",
-      "url": "https://github.com/ezhevichka338/partik-plugins/releases/download/v2.6.113/Partik-Setup-2.6.113.exe"
+      "version": "2.6.116",
+      "name": "Partik-Setup-2.6.116.exe",
+      "size": 36445696,
+      "sha256": "3a3f2355e491e7a213985e0338e0c4a4a3438711be5bedbf65393c0c6e0dcf49",
+      "url": "https://github.com/ezhevichka338/partik-plugins/releases/download/v2.6.116/Partik-Setup-2.6.116.exe"
     }
   },
-  "signature": "cGaRxMcULGGK5GAhm92CWGFBmAXgiEdD2iAAM8vUHf0B4eUvCAMp1TCwxEphjcCKq97VK/ciFWCVQLIIUKXKqw=="
+  "signature": "4J26pasHyGzcNO4EFEidxXkV5VmtckkP/amCNxaF5p+eQ7rJqncRIx34j3OBZDlbRYMjHVymRZxq1MP9ij4q9g=="
 }
