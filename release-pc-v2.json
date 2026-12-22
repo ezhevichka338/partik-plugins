@@ -1,18 +1,18 @@
 {
-  "version": "2.6.118",
-  "publishedAt": "2026-12-22T14:05:40.684Z",
-  "notes": "Windows 2.6.118 — сменяемый аппаратный H.264, исходное разрешение, до 60 FPS; сохранён интерфейс Control Center.\n\nПереход с 2.6.117 и более ранних: один раз установите Partik-Setup-2.6.118.exe поверх существующей программы. Не накладывайте ZIP вручную. Старый клиент не может безопасно заменить защищённый RemoteHost.\n\nНовый клиент использует отдельно подписанный PC-feed: проверка подписи, SHA всех файлов, предварительный isolated Core health, резервное дерево и откат при ошибках. Изменение защищённого хоста требует Setup.\n\nПри необходимости legacy: остановите приём экрана, укажите legacy в data/encoder-mode.txt и запустите приём снова.\n\nПроверено в изолированных профилях: H.264, смены процессов, WAN, 54/54 регрессий, установка/откат LAB и блокировки реальных файлов. Настоящий Setup в отдельной Windows не проверялся.\n\nAndroid 2.1.128, ТВ 2.1.117, рабочий relay и старый release.json без изменений.",
+  "version": "2.6.119",
+  "publishedAt": "2026-12-22T14:20:46.210Z",
+  "notes": "Windows 2.6.119 — исправлена ошибка установки 2.6.118: конфликт имени переменной PowerShell $Host при регистрации задач RemoteHost.\n\nИсправленный скрипт обеих задач проверен под правами администратора с Unicode-путём, диагностические задачи удалены без запуска.\n\nДля первого перехода используйте Partik-Setup-2.6.119.exe поверх предыдущей установки. Не накладывайте ZIP вручную. Установившие 2.6.118 могут обновиться через новый подписанный PC-feed: RemoteHost и защищённые DLL побайтно прежние.\n\nАппаратный H.264, Control Center, все функции 2.6.118 сохранены. Android 2.1.128, ТВ 2.1.117, рабочий relay и старый release.json не изменены.",
   "publisher": {
     "name": "Partik",
     "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEJD/cinhCzW14VYK2zJniS5mRJWs6eNRILAYUS1QLk08rOoylAlwg7iZfHgJivHUTpWSVqHIxn6E/8js8paixnA=="
   },
   "files": {
     "pc": {
-      "version": "2.6.118",
-      "name": "Partik-PC-2.6.118.zip",
+      "version": "2.6.119",
+      "name": "Partik-PC-2.6.119.zip",
       "size": 36298553,
-      "sha256": "1cd865c86ca0156f22de9c8092bcf15c86aae1ec4aacca0d87333d19dad9bc2e",
-      "url": "https://github.com/ezhevichka338/partik-plugins/releases/download/v2.6.118/Partik-PC-2.6.118.zip"
+      "sha256": "7718b2600f3d62a53be36d638700b1d11275f15deae6e9fdc6ed497a33f4c4ac",
+      "url": "https://github.com/ezhevichka338/partik-plugins/releases/download/v2.6.119/Partik-PC-2.6.119.zip"
     },
     "android": {
       "version": "2.1.128",
@@ -29,12 +29,12 @@
       "url": "https://raw.githubusercontent.com/ezhevichka338/partik-plugins/main/Partik-TV-2.1.117.apk"
     },
     "setup": {
-      "version": "2.6.118",
-      "name": "Partik-Setup-2.6.118.exe",
-      "size": 36333056,
-      "sha256": "4c1d78482f1b323b40f5611c37a90340028ed40b2f17504e49431aa7a237dc7f",
-      "url": "https://github.com/ezhevichka338/partik-plugins/releases/download/v2.6.118/Partik-Setup-2.6.118.exe"
+      "version": "2.6.119",
+      "name": "Partik-Setup-2.6.119.exe",
+      "size": 36334080,
+      "sha256": "95e3db30a8a4ac1f1c7b649adcb8742779ec9a3689bc5a468bd2221d585ed6e3",
+      "url": "https://github.com/ezhevichka338/partik-plugins/releases/download/v2.6.119/Partik-Setup-2.6.119.exe"
     }
   },
-  "signature": "PIGcWDAPeUUbWtz6siWigN9N+b5KqpFszdgQGEOhHaBhrHnqxupiRCfiLMsjE4SOs0pYyE/CxCDbi11L2PI3SQ=="
+  "signature": "SCe1UC+3MKsy1PjC16hY2fijGywq533fzRAIZ5Av3Yugqd4dEu4atFdhNZ3Zf/2chlBQXZKxEeBrOHZSFLRWdw=="
 }
