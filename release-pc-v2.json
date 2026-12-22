@@ -1,0 +1,40 @@
+{
+  "version": "2.6.118",
+  "publishedAt": "2026-12-22T14:05:40.684Z",
+  "notes": "Windows 2.6.118 — сменяемый аппаратный H.264, исходное разрешение, до 60 FPS; сохранён интерфейс Control Center.\n\nПереход с 2.6.117 и более ранних: один раз установите Partik-Setup-2.6.118.exe поверх существующей программы. Не накладывайте ZIP вручную. Старый клиент не может безопасно заменить защищённый RemoteHost.\n\nНовый клиент использует отдельно подписанный PC-feed: проверка подписи, SHA всех файлов, предварительный isolated Core health, резервное дерево и откат при ошибках. Изменение защищённого хоста требует Setup.\n\nПри необходимости legacy: остановите приём экрана, укажите legacy в data/encoder-mode.txt и запустите приём снова.\n\nПроверено в изолированных профилях: H.264, смены процессов, WAN, 54/54 регрессий, установка/откат LAB и блокировки реальных файлов. Настоящий Setup в отдельной Windows не проверялся.\n\nAndroid 2.1.128, ТВ 2.1.117, рабочий relay и старый release.json без изменений.",
+  "publisher": {
+    "name": "Partik",
+    "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEJD/cinhCzW14VYK2zJniS5mRJWs6eNRILAYUS1QLk08rOoylAlwg7iZfHgJivHUTpWSVqHIxn6E/8js8paixnA=="
+  },
+  "files": {
+    "pc": {
+      "version": "2.6.118",
+      "name": "Partik-PC-2.6.118.zip",
+      "size": 36298553,
+      "sha256": "1cd865c86ca0156f22de9c8092bcf15c86aae1ec4aacca0d87333d19dad9bc2e",
+      "url": "https://github.com/ezhevichka338/partik-plugins/releases/download/v2.6.118/Partik-PC-2.6.118.zip"
+    },
+    "android": {
+      "version": "2.1.128",
+      "name": "Partik-Phone-2.1.128.apk",
+      "size": 334952,
+      "sha256": "1c5d50808f79bb8e3403a8394c5532a5616836571f01a934d3032e1c77227f8b",
+      "url": "https://raw.githubusercontent.com/ezhevichka338/partik-plugins/e2bf537cbd63eb867304a093cda25b09b9b57497/Partik-Phone-2.1.128.apk"
+    },
+    "tv": {
+      "version": "2.1.117",
+      "name": "Partik-TV-2.1.117.apk",
+      "size": 362760,
+      "sha256": "6c78ebfebe2f227cfe603bceb09d48c019c4b7cbbf8f728e5fb4a885727c715a",
+      "url": "https://raw.githubusercontent.com/ezhevichka338/partik-plugins/main/Partik-TV-2.1.117.apk"
+    },
+    "setup": {
+      "version": "2.6.118",
+      "name": "Partik-Setup-2.6.118.exe",
+      "size": 36333056,
+      "sha256": "4c1d78482f1b323b40f5611c37a90340028ed40b2f17504e49431aa7a237dc7f",
+      "url": "https://github.com/ezhevichka338/partik-plugins/releases/download/v2.6.118/Partik-Setup-2.6.118.exe"
+    }
+  },
+  "signature": "PIGcWDAPeUUbWtz6siWigN9N+b5KqpFszdgQGEOhHaBhrHnqxupiRCfiLMsjE4SOs0pYyE/CxCDbi11L2PI3SQ=="
+}
