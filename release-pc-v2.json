@@ -1,25 +1,25 @@
 {
-  "version": "2.6.119",
-  "publishedAt": "2026-12-22T14:20:46.210Z",
-  "notes": "Windows 2.6.119 — исправлена ошибка установки 2.6.118: конфликт имени переменной PowerShell $Host при регистрации задач RemoteHost.\n\nИсправленный скрипт обеих задач проверен под правами администратора с Unicode-путём, диагностические задачи удалены без запуска.\n\nДля первого перехода используйте Partik-Setup-2.6.119.exe поверх предыдущей установки. Не накладывайте ZIP вручную. Установившие 2.6.118 могут обновиться через новый подписанный PC-feed: RemoteHost и защищённые DLL побайтно прежние.\n\nАппаратный H.264, Control Center, все функции 2.6.118 сохранены. Android 2.1.128, ТВ 2.1.117, рабочий relay и старый release.json не изменены.",
+  "version": "2.6.120",
+  "publishedAt": "2026-12-24T19:48:01.621Z",
+  "notes": "Partik Windows 2.6.120 и Android 2.1.129 — исправления безопасности и стабильности, защиты данных, файлов, парности и USB-зеркала.\n\nНовый плагин «Связь с телефоном» 2.1.1 требует обновить оба устройства, затем заново выполнить сопряжение. Только подписанный официальный каталог.\n\nWindows 2.6.118/119: подписанное автообновление; более старые версии Windows — один раз вручную установить Partik-Setup-2.6.120.exe поверх прежнего приложения. Не накладывайте ZIP вручную. Android — штатное обновление.\n\nПроверены 89/89 регрессий, изолированное обновление Windows 2.6.119→2.6.120 и точный откат, Android на физическом телефоне (тестовый APK, системный установщик/отмена, сохранение файла, USB-зеркало), отдельный relay TLS/WSS и WAN. Полноценная установка production Setup на другой Windows не проверена.\n\nАппаратный H.264 и исходное разрешение/предел 60 FPS сохранены; RemoteHost и GPU DLL побайтно прежние. Intel чёрный экран отдельно. ТВ 2.1.117 без изменения.\n\nРабочий relay пока прежний: новый relay проверен отдельно, для включения его полной защиты требуется отдельная согласованная миграция ключей агентов. Клиентские исправления публикуются сейчас.",
   "publisher": {
     "name": "Partik",
     "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEJD/cinhCzW14VYK2zJniS5mRJWs6eNRILAYUS1QLk08rOoylAlwg7iZfHgJivHUTpWSVqHIxn6E/8js8paixnA=="
   },
   "files": {
     "pc": {
-      "version": "2.6.119",
-      "name": "Partik-PC-2.6.119.zip",
-      "size": 36298553,
-      "sha256": "7718b2600f3d62a53be36d638700b1d11275f15deae6e9fdc6ed497a33f4c4ac",
-      "url": "https://github.com/ezhevichka338/partik-plugins/releases/download/v2.6.119/Partik-PC-2.6.119.zip"
+      "version": "2.6.120",
+      "name": "Partik-PC-2.6.120.zip",
+      "size": 36316612,
+      "sha256": "4a6fcff8f165a0fe84f7a38521daea009e027518ac8cf9b36e0358d219ddf9b4",
+      "url": "https://github.com/ezhevichka338/partik-plugins/releases/download/v2.6.120/Partik-PC-2.6.120.zip"
     },
     "android": {
-      "version": "2.1.128",
-      "name": "Partik-Phone-2.1.128.apk",
-      "size": 334952,
-      "sha256": "1c5d50808f79bb8e3403a8394c5532a5616836571f01a934d3032e1c77227f8b",
-      "url": "https://raw.githubusercontent.com/ezhevichka338/partik-plugins/e2bf537cbd63eb867304a093cda25b09b9b57497/Partik-Phone-2.1.128.apk"
+      "version": "2.1.129",
+      "name": "Partik-Phone-2.1.129.apk",
+      "size": 355583,
+      "sha256": "06a845ec81c793431f3fa9c94563720ee180d6c0257f29ad7a1a07ded467785d",
+      "url": "https://github.com/ezhevichka338/partik-plugins/releases/download/v2.6.120/Partik-Phone-2.1.129.apk"
     },
     "tv": {
       "version": "2.1.117",
@@ -29,12 +29,12 @@
       "url": "https://raw.githubusercontent.com/ezhevichka338/partik-plugins/main/Partik-TV-2.1.117.apk"
     },
     "setup": {
-      "version": "2.6.119",
-      "name": "Partik-Setup-2.6.119.exe",
-      "size": 36334080,
-      "sha256": "95e3db30a8a4ac1f1c7b649adcb8742779ec9a3689bc5a468bd2221d585ed6e3",
-      "url": "https://github.com/ezhevichka338/partik-plugins/releases/download/v2.6.119/Partik-Setup-2.6.119.exe"
+      "version": "2.6.120",
+      "name": "Partik-Setup-2.6.120.exe",
+      "size": 36352000,
+      "sha256": "e3e291656fd87649dca391890c18461060c9292be6aa4f9b2c3864a5265e7842",
+      "url": "https://github.com/ezhevichka338/partik-plugins/releases/download/v2.6.120/Partik-Setup-2.6.120.exe"
     }
   },
-  "signature": "SCe1UC+3MKsy1PjC16hY2fijGywq533fzRAIZ5Av3Yugqd4dEu4atFdhNZ3Zf/2chlBQXZKxEeBrOHZSFLRWdw=="
+  "signature": "VE2Q1BhhAPfRrZSAIU8d/dF65rc7jxCAY6HvqeK1BHSPREYZnLb7yTlD3yJNtz0X+pZSTaldeGt+kmw/ihXgpA=="
 }

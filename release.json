@@ -1,7 +1,7 @@
 {
   "version": "2.6.117",
-  "publishedAt": "2026-12-21T15:10:40.722Z",
-  "notes": "Новый интерфейс Partik: Центр управления на Windows и Android. На Windows ядро больше не зависит от таймеров свёрнутого окна и закрывается вместе с приложением. Исправлена проверка разрешения управления до запуска видео. Удалённое управление проверено владельцем на физических устройствах без VPN. Remote 3.5.6 и ТВ 2.1.117 без изменений. Для полной установки Windows используйте Partik-Setup-2.6.117.exe, Android устанавливайте поверх штатного Partik. Windows Setup, как и предыдущая версия, без Authenticode.",
+  "publishedAt": "2026-12-24T19:48:01.622Z",
+  "notes": "Новый интерфейс Partik: Центр управления на Windows и Android. На Windows ядро больше не зависит от таймеров свёрнутого окна и закрывается вместе с приложением. Исправлена проверка разрешения управления до запуска видео. Удалённое управление проверено владельцем на физических устройствах без VPN. Remote 3.5.6 и ТВ 2.1.117 без изменений. Для полной установки Windows используйте Partik-Setup-2.6.117.exe, Android устанавливайте поверх штатного Partik. Windows Setup, как и предыдущая версия, без Authenticode.\n\nAndroid 2.1.129: обновление безопасности. Для Windows 2.6.118+ используется отдельный подписанный PC-feed; более ранние Windows — ручная установка новой версии.",
   "publisher": {
     "name": "Partik",
     "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEJD/cinhCzW14VYK2zJniS5mRJWs6eNRILAYUS1QLk08rOoylAlwg7iZfHgJivHUTpWSVqHIxn6E/8js8paixnA=="
@@ -15,11 +15,11 @@
       "url": "https://github.com/ezhevichka338/partik-plugins/releases/download/v2.6.117/Partik-PC-2.6.117.zip"
     },
     "android": {
-      "version": "2.1.128",
-      "name": "Partik-Phone-2.1.128.apk",
-      "size": 334952,
-      "sha256": "1c5d50808f79bb8e3403a8394c5532a5616836571f01a934d3032e1c77227f8b",
-      "url": "https://raw.githubusercontent.com/ezhevichka338/partik-plugins/e2bf537cbd63eb867304a093cda25b09b9b57497/Partik-Phone-2.1.128.apk"
+      "version": "2.1.129",
+      "name": "Partik-Phone-2.1.129.apk",
+      "size": 355583,
+      "sha256": "06a845ec81c793431f3fa9c94563720ee180d6c0257f29ad7a1a07ded467785d",
+      "url": "https://github.com/ezhevichka338/partik-plugins/releases/download/v2.6.120/Partik-Phone-2.1.129.apk"
     },
     "tv": {
       "version": "2.1.117",
@@ -36,5 +36,5 @@
       "url": "https://github.com/ezhevichka338/partik-plugins/releases/download/v2.6.117/Partik-Setup-2.6.117.exe"
     }
   },
-  "signature": "moBVn6vSZGjzb4UMCNSKzVhXRTydwTTiOmEKTif+Mo1EbwjbeGyWA/V9jHIHZaltWEA96aybyuW2xcBDqYNVwQ=="
+  "signature": "Ae9bpvnjpgqkdQBvqgj8Q7B4405WkvmqZRl/+OImL7fNIuxkXThGnXoQbHWyuLahKXM+/u9Blm+GvEu0B0toVQ=="
 }
